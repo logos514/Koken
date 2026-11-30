@@ -14,33 +14,42 @@ npx expo start          # QR kodu Expo Go ile okut
 
 ## Nasıl çalışır?
 
-- **Rastgele ama tekrarsız:** İlk açılışta cihaza özel bir tohum (seed) üretilir. Kelimeler bu tohumla karıştırılır; liste bitmeden hiçbir kelime tekrar etmez, bitince yeni bir karışık sırayla devam eder.
-- **Bildirimler:** Sunucu gerekmez. Uygulama, önümüzdeki 60 günün her biri için o günün kelimesini başlığında taşıyan yerel bildirimler kurar (iOS'un 64 bekleyen bildirim sınırının altında). Uygulama her açıldığında pencere ileri kayar.
+- **Kelime havuzu:** `data/words.json`. Her hafta 7 yeni kelime eklenir. Uygulama her açılışta bu dosyanın güncel hâlini depodan indirir (`src/lib/remote.ts`), yani yeni kelimeler için uygulamayı güncellemeye gerek yoktur. İnternet yoksa gömülü ve önbellekteki kelimelerle çalışır.
+- **Rastgele ama tekrarsız:** Her güne atanan kelime telefonda saklanır. Gelecek günler, henüz gösterilmemiş kelimelerden rastgele seçilir; yeni eklenen kelimeler hemen ertesi günlere karışır. Bütün kelimeler gösterildiyse son gösterilenleri atlayarak yeni bir tur başlar.
+- **Bildirimler:** Sunucu gerekmez. Uygulama önümüzdeki 60 günün her biri için o günün kelimesini başlığında taşıyan yerel bildirimler kurar (iOS'un 64 bekleyen bildirim sınırının altında). Uygulama her açıldığında pencere ileri kayar.
 - **Bildirime dokununca** o günün kelimesi açılır.
 - **Ayarlar:** bildirimi aç/kapat, saat seçimi (15 dk adımlarla), deneme bildirimi.
 
 ## Yeni kelime eklemek
 
-`src/data/words.ts` dosyasındaki `WORDS` dizisine yeni bir nesne ekle:
+`data/words.json` dosyasına yeni bir nesne ekle ve doğrula:
 
-```ts
+```json
 {
-  id: 'de-ornek',          // benzersiz
-  word: 'Beispiel',
-  lang: 'de',              // 'tr' | 'en' | 'de'
-  meaning: 'Örnek.',
-  path: ['Eski Yüksek Almanca bīspel', 'Almanca Beispiel'],
-  story: 'Kökenin hikâyesi…',
+  "id": "de-beispiel",
+  "word": "Beispiel",
+  "lang": "de",
+  "meaning": "Örnek.",
+  "path": ["Orta Yüksek Almanca bīspel", "Almanca Beispiel"],
+  "story": "Kökenin hikâyesi…"
 }
 ```
+
+```bash
+node scripts/validate-words.mjs
+```
+
+`main` dalına gönderildiği anda tüm kullanıcıların uygulamasına bir sonraki açılışta ulaşır.
 
 ## Dosyalar
 
 | Dosya | Görev |
 |---|---|
 | `App.tsx` | Ekranlar: Bugün, Geçmiş, Ayarlar |
-| `src/data/words.ts` | Kelime veritabanı (şu an 51 kelime) |
-| `src/lib/daily.ts` | Güne göre kelime seçimi (tohumlu karıştırma) |
+| `data/words.json` | Kelime veritabanı |
+| `scripts/validate-words.mjs` | Kelime dosyasını denetler |
+| `src/lib/daily.ts` | Günlük kelime planı (tekrarsız rastgele seçim) |
+| `src/lib/remote.ts` | Yeni kelimeleri depodan indirme ve önbellek |
 | `src/lib/notifications.ts` | İzin, Android kanalı, bildirim planlama |
-| `src/lib/storage.ts` | Ayarların AsyncStorage'da saklanması |
+| `src/lib/storage.ts` | Ayarların, planın ve önbelleğin saklanması |
 | `src/components/WordView.tsx` | Kelime kartı ve köken zaman çizelgesi |

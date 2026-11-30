@@ -1,34 +1,34 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { dateKey } from './daily';
+import type { Word } from '../data/words';
+import type { Plan } from './daily';
 
 export interface Settings {
-  seed: number;
-  startKey: string;
   enabled: boolean;
   hour: number;
   minute: number;
 }
 
-const KEY = 'koken:settings:v1';
+const SETTINGS_KEY = 'koken:settings:v2';
+const PLAN_KEY = 'koken:plan:v2';
+const WORDS_KEY = 'koken:remoteWords:v1';
+
+async function getJSON<T>(key: string): Promise<T | null> {
+  try {
+    const raw = await AsyncStorage.getItem(key);
+    return raw ? (JSON.parse(raw) as T) : null;
+  } catch {
+    return null;
+  }
+}
 
 export async function loadSettings(): Promise<Settings> {
-  try {
-    const raw = await AsyncStorage.getItem(KEY);
-    if (raw) return JSON.parse(raw) as Settings;
-  } catch {
-    // bozuk veri: yeniden oluştur
-  }
-  const fresh: Settings = {
-    seed: Math.floor(Math.random() * 2 ** 31),
-    startKey: dateKey(new Date()),
-    enabled: true,
-    hour: 9,
-    minute: 0,
-  };
-  await saveSettings(fresh);
-  return fresh;
+  return (await getJSON<Settings>(SETTINGS_KEY)) ?? { enabled: true, hour: 9, minute: 0 };
 }
 
-export async function saveSettings(s: Settings) {
-  await AsyncStorage.setItem(KEY, JSON.stringify(s));
-}
+export const saveSettings = (s: Settings) => AsyncStorage.setItem(SETTINGS_KEY, JSON.stringify(s));
+
+export const loadPlan = async () => (await getJSON<Plan>(PLAN_KEY)) ?? {};
+export const savePlan = (p: Plan) => AsyncStorage.setItem(PLAN_KEY, JSON.stringify(p));
+
+export const loadCachedWords = async () => (await getJSON<Word[]>(WORDS_KEY)) ?? [];
+export const saveCachedWords = (w: Word[]) => AsyncStorage.setItem(WORDS_KEY, JSON.stringify(w));

@@ -1,4 +1,7 @@
-import { WORDS, Word } from '../data/words';
+import type { Word } from '../data/words';
+
+/** Gün → kelime id eşlemesi. Geçmiş günler sabit kalır; gelecek günler yeniden planlanabilir. */
+export type Plan = Record<string, string>;
 
 /** Yerel saate göre YYYY-MM-DD */
 export function dateKey(d: Date): string {
@@ -13,61 +16,68 @@ export function parseKey(key: string): Date {
   return new Date(y, m - 1, d);
 }
 
-/** İki yerel tarih arasındaki gün farkı (saat dilimi/yaz saati güvenli) */
-export function daysBetween(fromKey: string, to: Date): number {
-  const a = parseKey(fromKey);
-  const utcA = Date.UTC(a.getFullYear(), a.getMonth(), a.getDate());
-  const utcB = Date.UTC(to.getFullYear(), to.getMonth(), to.getDate());
-  return Math.round((utcB - utcA) / 86_400_000);
+export function addDays(d: Date, n: number): Date {
+  return new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
 }
 
-function mulberry32(seed: number) {
-  let a = seed >>> 0;
-  return () => {
-    a = (a + 0x6d2b79f5) >>> 0;
-    let t = a;
-    t = Math.imul(t ^ (t >>> 15), t | 1);
-    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
-}
-
-const orderCache = new Map<number, number[]>();
-
-/** Her döngü için kelimelerin karıştırılmış (ama tekrarlanabilir) sırası */
-function orderFor(seed: number, cycle: number): number[] {
-  const key = seed * 1000 + cycle;
-  const cached = orderCache.get(key);
-  if (cached) return cached;
-  const rand = mulberry32(seed ^ Math.imul(cycle + 1, 0x9e3779b1));
-  const idx = WORDS.map((_, i) => i);
-  for (let i = idx.length - 1; i > 0; i--) {
-    const j = Math.floor(rand() * (i + 1));
-    [idx[i], idx[j]] = [idx[j], idx[i]];
+function shuffle<T>(arr: T[]): T[] {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
   }
-  orderCache.set(key, idx);
-  return idx;
+  return a;
 }
 
 /**
- * Belirli bir günün kelimesi. Tüm kelimeler bitmeden hiçbiri tekrar etmez;
- * liste bitince yeni bir rastgele sırayla baştan başlar.
+ * Bugün ve önümüzdeki `daysAhead` gün için kelime planı yapar.
+ * - Bugün ve öncesi değişmez (bugünün kelimesi zaten görülmüş/bildirilmiş olabilir).
+ * - Yarından itibaren, henüz hiç gösterilmemiş kelimeler rastgele sırayla dağıtılır.
+ *   Böylece depoya yeni kelime eklendiğinde hemen ertesi günlere karışır.
+ * - Hiç gösterilmemiş kelime kalmazsa, son günlerde gösterilmeyenlerden yeni bir tur başlar.
  */
-export function wordForDate(seed: number, startKey: string, date: Date): Word {
-  const n = WORDS.length;
-  const dayIndex = Math.max(0, daysBetween(startKey, date));
-  const cycle = Math.floor(dayIndex / n);
-  return WORDS[orderFor(seed, cycle)[dayIndex % n]];
+export function buildPlan(words: Word[], prev: Plan, today: Date, daysAhead: number): Plan {
+  if (words.length === 0) return prev;
+  const todayKey = dateKey(today);
+  const ids = new Set(words.map((w) => w.id));
+
+  const plan: Plan = {};
+  for (const [k, id] of Object.entries(prev)) {
+    if (k <= todayKey) plan[k] = id;
+  }
+
+  const shownOrdered = Object.keys(plan)
+    .sort()
+    .map((k) => plan[k]);
+  const shown = new Set(shownOrdered);
+  let pool = shuffle(words.map((w) => w.id).filter((id) => !shown.has(id)));
+  const recent = [...shownOrdered];
+
+  const nextId = (): string => {
+    if (pool.length === 0) {
+      // Yeni tur: en son gösterilen kelimeleri hemen tekrar etme
+      const avoid = new Set(recent.slice(-Math.min(30, Math.floor(words.length / 2))));
+      pool = shuffle(words.map((w) => w.id).filter((id) => !avoid.has(id)));
+    }
+    const id = pool.pop()!;
+    recent.push(id);
+    return id;
+  };
+
+  for (let i = 0; i <= daysAhead; i++) {
+    const key = dateKey(addDays(today, i));
+    if (i === 0 && plan[key] && ids.has(plan[key])) continue;
+    plan[key] = nextId();
+  }
+  return plan;
 }
 
-/** Başlangıçtan bugüne kadar gösterilmiş günler (en yeni en üstte) */
-export function history(seed: number, startKey: string, today: Date) {
-  const total = Math.max(0, daysBetween(startKey, today));
-  const items: { key: string; word: Word }[] = [];
-  for (let i = total; i >= 0; i--) {
-    const d = parseKey(startKey);
-    d.setDate(d.getDate() + i);
-    items.push({ key: dateKey(d), word: wordForDate(seed, startKey, d) });
-  }
-  return items;
+/** Bugüne kadar gösterilmiş günler (en yeni en üstte) */
+export function history(plan: Plan, byId: Map<string, Word>, today: Date) {
+  const todayKey = dateKey(today);
+  return Object.keys(plan)
+    .filter((k) => k <= todayKey && byId.has(plan[k]))
+    .sort()
+    .reverse()
+    .map((key) => ({ key, word: byId.get(plan[key])! }));
 }

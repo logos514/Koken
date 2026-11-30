@@ -1,12 +1,12 @@
 import { Platform } from 'react-native';
 import * as Notifications from 'expo-notifications';
 import { LANG_FLAG, LANG_LABEL, Word } from '../data/words';
-import { dateKey, wordForDate } from './daily';
+import { dateKey, Plan } from './daily';
 import type { Settings } from './storage';
 
 const CHANNEL_ID = 'daily-word';
 /** iOS en fazla 64 bekleyen bildirime izin verir */
-const DAYS_AHEAD = 60;
+export const DAYS_AHEAD = 60;
 
 export const notificationsSupported = Platform.OS !== 'web';
 
@@ -41,25 +41,27 @@ function bodyFor(w: Word): string {
 }
 
 /**
- * Önümüzdeki günler için her güne kendi kelimesini içeren ayrı bir bildirim kurar.
+ * Plandaki her gün için o günün kelimesini içeren ayrı bir bildirim kurar.
  * Uygulama her açıldığında yeniden çağrılır, böylece pencere hep ileri kayar.
  */
-export async function rescheduleAll(s: Settings): Promise<number> {
+export async function rescheduleAll(s: Settings, plan: Plan, byId: Map<string, Word>): Promise<number> {
   if (!notificationsSupported) return 0;
   await Notifications.cancelAllScheduledNotificationsAsync();
   if (!s.enabled) return 0;
 
   const now = new Date();
   let count = 0;
-  for (let i = 0; i < DAYS_AHEAD; i++) {
+  for (let i = 0; i <= DAYS_AHEAD && count < 60; i++) {
     const fire = new Date(now.getFullYear(), now.getMonth(), now.getDate() + i, s.hour, s.minute, 0);
     if (fire.getTime() <= now.getTime() + 5_000) continue;
-    const w = wordForDate(s.seed, s.startKey, fire);
+    const key = dateKey(fire);
+    const w = byId.get(plan[key]);
+    if (!w) continue;
     await Notifications.scheduleNotificationAsync({
       content: {
         title: `${LANG_FLAG[w.lang]} Günün kelimesi: ${w.word}`,
         body: bodyFor(w),
-        data: { dateKey: dateKey(fire) },
+        data: { dateKey: key },
       },
       trigger: {
         type: Notifications.SchedulableTriggerInputTypes.DATE,
@@ -72,9 +74,8 @@ export async function rescheduleAll(s: Settings): Promise<number> {
   return count;
 }
 
-export async function sendTestNotification(s: Settings) {
+export async function sendTestNotification(w: Word) {
   if (!notificationsSupported) return;
-  const w = wordForDate(s.seed, s.startKey, new Date());
   await Notifications.scheduleNotificationAsync({
     content: {
       title: `${LANG_FLAG[w.lang]} Günün kelimesi: ${w.word}`,

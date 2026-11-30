@@ -1,13 +1,15 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { AppState, Pressable, ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import { SafeAreaProvider, useSafeAreaInsets } from 'react-native-safe-area-context';
 import * as Notifications from 'expo-notifications';
 
-import { LANG_FLAG, LANG_LABEL, WORDS } from './src/data/words';
-import { dateKey, history, parseKey, wordForDate } from './src/lib/daily';
-import { loadSettings, saveSettings, Settings } from './src/lib/storage';
+import { BUNDLED_WORDS, LANG_FLAG, LANG_LABEL, Word } from './src/data/words';
+import { buildPlan, dateKey, history, Plan } from './src/lib/daily';
+import { loadPlan, loadSettings, savePlan, saveSettings, Settings } from './src/lib/storage';
+import { fetchRemoteWords, loadLocalWords, merge } from './src/lib/remote';
 import {
+  DAYS_AHEAD,
   ensurePermission,
   notificationsSupported,
   rescheduleAll,
@@ -30,32 +32,66 @@ function Main() {
   const t = useTheme();
   const insets = useSafeAreaInsets();
   const [settings, setSettings] = useState<Settings | null>(null);
+  const [words, setWords] = useState<Word[]>(BUNDLED_WORDS);
+  const [plan, setPlan] = useState<Plan>({});
   const [tab, setTab] = useState<Tab>('today');
   const [openKey, setOpenKey] = useState<string | null>(null);
   const [today, setToday] = useState(() => new Date());
   const [permission, setPermission] = useState<boolean | null>(null);
+  const settingsRef = useRef<Settings | null>(null);
+  settingsRef.current = settings;
 
-  // İlk açılış: ayarları yükle, izin iste, bildirimleri kur
+  const byId = useMemo(() => new Map(words.map((w) => [w.id, w])), [words]);
+
+  /** Planı güncelle, kaydet ve bildirimleri yeniden kur */
+  const sync = useCallback(async (s: Settings, list: Word[]) => {
+    const now = new Date();
+    const next = buildPlan(list, await loadPlan(), now, DAYS_AHEAD);
+    await savePlan(next);
+    setWords(list);
+    setPlan(next);
+    setToday(now);
+    const map = new Map(list.map((w) => [w.id, w]));
+    if (s.enabled) {
+      const ok = await ensurePermission();
+      setPermission(ok);
+      if (ok) await rescheduleAll(s, next, map);
+    } else {
+      await rescheduleAll(s, next, map); // hepsini iptal eder
+    }
+  }, []);
+
+  /** Önce yerel kelimelerle hemen aç, sonra depodan yeni kelimeleri çek */
+  const refresh = useCallback(
+    async (s: Settings) => {
+      const local = await loadLocalWords();
+      await sync(s, local);
+      const remote = await fetchRemoteWords();
+      if (!remote) return;
+      const merged = merge(BUNDLED_WORDS, remote);
+      const localIds = new Set(local.map((w) => w.id));
+      if (merged.some((w) => !localIds.has(w.id))) await sync(s, merged);
+      else setWords(merged);
+    },
+    [sync],
+  );
+
+  // İlk açılış
   useEffect(() => {
     (async () => {
       const s = await loadSettings();
       setSettings(s);
-      const ok = await ensurePermission();
-      setPermission(ok);
-      if (ok) await rescheduleAll(s);
+      await refresh(s);
     })();
-  }, []);
+  }, [refresh]);
 
-  // Uygulama öne geldiğinde günü güncelle ve bildirim penceresini ileri kaydır
+  // Uygulama öne geldiğinde: günü güncelle, yeni kelimeleri çek, bildirimleri ileri kaydır
   useEffect(() => {
     const sub = AppState.addEventListener('change', (state) => {
-      if (state === 'active') {
-        setToday(new Date());
-        if (settings && permission) rescheduleAll(settings);
-      }
+      if (state === 'active' && settingsRef.current) refresh(settingsRef.current);
     });
     return () => sub.remove();
-  }, [settings, permission]);
+  }, [refresh]);
 
   // Bildirime dokunulunca o günün kelimesini aç
   const lastResponse = notificationsSupported ? Notifications.useLastNotificationResponse() : null;
@@ -73,22 +109,16 @@ function Main() {
       const next = { ...settings, ...patch };
       setSettings(next);
       await saveSettings(next);
-      if (next.enabled) {
-        const ok = await ensurePermission();
-        setPermission(ok);
-        if (ok) await rescheduleAll(next);
-      } else {
-        await rescheduleAll(next); // hepsini iptal eder
-      }
+      await sync(next, words);
     },
-    [settings],
+    [settings, words, sync],
   );
-
-  if (!settings) return <View style={{ flex: 1, backgroundColor: t.bg }} />;
 
   const todayKey = dateKey(today);
   const shownKey = openKey ?? todayKey;
-  const shownWord = wordForDate(settings.seed, settings.startKey, openKey ? parseKey(openKey) : today);
+  const shownWord = byId.get(plan[shownKey]);
+
+  if (!settings || !shownWord) return <View style={{ flex: 1, backgroundColor: t.bg }} />;
 
   return (
     <View style={{ flex: 1, backgroundColor: t.bg, paddingTop: insets.top }}>
@@ -107,7 +137,8 @@ function Main() {
 
         {tab === 'archive' && (
           <ArchiveList
-            settings={settings}
+            plan={plan}
+            byId={byId}
             today={today}
             onOpen={(k) => {
               setOpenKey(k === todayKey ? null : k);
@@ -117,7 +148,13 @@ function Main() {
         )}
 
         {tab === 'settings' && (
-          <SettingsView settings={settings} permission={permission} update={update} />
+          <SettingsView
+            settings={settings}
+            permission={permission}
+            update={update}
+            todayWord={shownWord}
+            wordCount={words.length}
+          />
         )}
       </ScrollView>
 
@@ -155,22 +192,24 @@ function Main() {
 }
 
 function ArchiveList({
-  settings,
+  plan,
+  byId,
   today,
   onOpen,
 }: {
-  settings: Settings;
+  plan: Plan;
+  byId: Map<string, Word>;
   today: Date;
   onOpen: (key: string) => void;
 }) {
   const t = useTheme();
-  const items = useMemo(() => history(settings.seed, settings.startKey, today), [settings, today]);
+  const items = useMemo(() => history(plan, byId, today), [plan, byId, today]);
 
   return (
     <View>
       <Text style={[styles.h1, { color: t.text }]}>Geçmiş kelimeler</Text>
       <Text style={[styles.sub, { color: t.muted }]}>
-        {items.length} / {WORDS.length} kelime keşfedildi
+        {new Set(items.map((i) => i.word.id)).size} / {byId.size} kelime keşfedildi
       </Text>
       {items.map(({ key, word }) => (
         <Pressable
@@ -199,10 +238,14 @@ function SettingsView({
   settings,
   permission,
   update,
+  todayWord,
+  wordCount,
 }: {
   settings: Settings;
   permission: boolean | null;
   update: (p: Partial<Settings>) => void;
+  todayWord: Word;
+  wordCount: number;
 }) {
   const t = useTheme();
   const pad = (n: number) => String(n).padStart(2, '0');
@@ -251,7 +294,7 @@ function SettingsView({
 
       {notificationsSupported && (
         <Pressable
-          onPress={() => sendTestNotification(settings)}
+          onPress={() => sendTestNotification(todayWord)}
           style={({ pressed }) => [styles.button, { backgroundColor: t.accent, opacity: pressed ? 0.8 : 1 }]}
         >
           <Text style={styles.buttonText}>Deneme bildirimi gönder (5 sn)</Text>
@@ -260,7 +303,9 @@ function SettingsView({
 
       <Text style={[styles.note, { color: t.muted }]}>
         Her gün Türkçe, İngilizce ya da Almanca rastgele bir kelime seçilir. Tüm kelimeler bitmeden
-        hiçbiri tekrar etmez. Uygulamayı açtıkça önümüzdeki 60 günün bildirimleri yenilenir.
+        hiçbiri tekrar etmez. Kelime havuzu her hafta büyür ve uygulama yeni kelimeleri kendisi
+        indirir (şu an {wordCount} kelime). Uygulamayı açtıkça önümüzdeki 60 günün bildirimleri
+        yenilenir.
       </Text>
     </View>
   );
