@@ -697,5 +697,90 @@
       "Almanca Hängematte"
     ],
     "story": "Hamak, Karayiplerdeki Taíno halkının sözcüğüdür ve İspanyollar aracılığıyla Avrupa'ya geldi. Hollandacada yabancı \"hamaca\", kulağa anlamlı gelen \"hangmat\" (asılı hasır) biçimine dönüştürüldü. Almanca da bunu \"asılı hasır\" diye benimsedi; yani kelime, anlamlı görünen bir halk etimolojisi kılığına girmiş bir Amerika yerlisi kelimesidir."
+  },
+  {
+    "id": "tr-lahana",
+    "word": "lahana",
+    "lang": "tr",
+    "meaning": "Yaprakları sıkı baş oluşturan bir sebze.",
+    "path": [
+      "láchanon (Eski Yunanca, 'yeşillik, sebze')",
+      "láchana (çoğul, 'sebzeler')",
+      "lahana"
+    ],
+    "story": "Kelime Yunancada tek bir bitkiyi değil, genel olarak yenebilen yeşillikleri ve sebzeleri anlatıyordu. Türkçeye çoğul biçimi 'láchana' ile geçti ve anlamı daralarak yalnızca bu sebzenin adı oldu. Yani lahana, adını bir zamanlar 'sebzeler' demek olan bir kelimeden alıyor."
+  },
+  {
+    "id": "tr-iskele",
+    "word": "iskele",
+    "lang": "tr",
+    "meaning": "Gemilerin yanaştığı yapı; inşaatta kurulan geçici platform.",
+    "path": [
+      "scala (Latince, 'merdiven')",
+      "scala (İtalyanca)",
+      "iskele"
+    ],
+    "story": "Latince 'scala' merdiven demekti; denizcilikte gemiye inip binmek için kullanılan basamaklı yapı da bu adla anıldı. Türkçe söz başında 'sk-' ünsüz kümesini sevmediği için kelimenin başına bir 'i' eklendi. İngilizcedeki 'scale' (ölçek) ve 'escalator' (yürüyen merdiven) da aynı Latince köke uzanır."
+  },
+  {
+    "id": "tr-fener",
+    "word": "fener",
+    "lang": "tr",
+    "meaning": "İçinde ışık kaynağı bulunan, korunaklı aydınlatma aracı.",
+    "path": [
+      "phanós (Eski Yunanca, 'meşale, ışık')",
+      "phanárion (Bizans Yunancası, 'küçük lamba')",
+      "fener"
+    ],
+    "story": "Kelime Yunanca 'ışık saçan' anlamındaki bir kökten gelir ve Bizans Yunancasında küçültme ekiyle 'phanárion' biçimini almıştır. Türkçeye denizcilik ve gündelik yaşam yoluyla geçti. İstanbul'daki Fener semti de adını eskiden orada bulunan bir fenerden alır."
+  },
+  {
+    "id": "en-sad",
+    "word": "sad",
+    "lang": "en",
+    "meaning": "Üzgün, kederli.",
+    "path": [
+      "sæd (Eski İngilizce, 'doymuş, bıkmış')",
+      "sad (Orta İngilizce, 'ağırbaşlı, ciddi')",
+      "sad"
+    ],
+    "story": "Eski İngilizcede 'sæd' karnı tok, bir şeye doymuş ya da ondan bıkmış kişiyi anlatırdı; Latince 'satis' (yeterli) ile akrabadır. Zamanla 'yerleşik, ağırbaşlı, ciddi' anlamına kaydı. Ciddi ve ağır yüz ifadesinden de bugünkü 'üzgün' anlamı doğdu."
+  },
+  {
+    "id": "en-jeans",
+    "word": "jeans",
+    "lang": "en",
+    "meaning": "Kot pantolon.",
+    "path": [
+      "Genua (Latince, Cenova)",
+      "Gênes / Jannes (Orta Fransızca)",
+      "jean fustian (İngilizce, 'Cenova pamuklusu')",
+      "jeans"
+    ],
+    "story": "Kelime aslında bir şehir adıdır: İtalya'daki Cenova. Bu limandan gelen dayanıklı pamuklu kumaşa İngilizcede 'jean fustian', yani 'Cenova kumaşı' denirdi; zamanla yalnızca 'jean' kaldı. Bu kumaştan yapılan pantolonlar da 'jeans' adını aldı."
+  },
+  {
+    "id": "de-hochzeit",
+    "word": "Hochzeit",
+    "lang": "de",
+    "meaning": "Düğün.",
+    "path": [
+      "hôhgezît (Eski Yüksek Almanca, 'yüksek zaman')",
+      "hôchgezît (Orta Yüksek Almanca, 'bayram, şenlik')",
+      "Hochzeit"
+    ],
+    "story": "Kelime kelimesine 'yüksek zaman' demektir. Başlangıçta büyük dini bayramları ve her türlü önemli şenliği anlatırdı. Orta Çağ'da anlamı giderek daraldı ve yalnızca evlilik şenliği, yani düğün için kullanılır oldu."
+  },
+  {
+    "id": "de-elend",
+    "word": "Elend",
+    "lang": "de",
+    "meaning": "Sefalet, perişanlık.",
+    "path": [
+      "elilenti (Eski Yüksek Almanca, 'yabancı ülke, sürgün')",
+      "ellende (Orta Yüksek Almanca)",
+      "Elend"
+    ],
+    "story": "Kelime 'başka' ve 'ülke' anlamındaki iki parçadan oluşur; ilk anlamı 'yabancı ülkede bulunmak, sürgün'dü. Yurdundan uzakta, korumasız yaşamanın getirdiği yoksulluk ve çaresizlik zamanla kelimenin asıl anlamı oldu. Böylece 'gurbet' sözcüğü 'sefalet' sözcüğüne dönüştü."
   }
 ]
