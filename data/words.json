@@ -610,5 +610,92 @@
       "Almanca Stinktier"
     ],
     "story": "Kelimesi kelimesine \"kokan hayvan\". Türkçedeki \"kokarca\" da aynı mantıkla, \"kokmak\" fiilinden türetilmiştir. İki dil aynı hayvana aynı gözle bakmış!"
+  },
+  {
+    "id": "tr-pastirma",
+    "word": "pastırma",
+    "lang": "tr",
+    "meaning": "Tuzlanıp preslenerek kurutulan ve çemenle kaplanan et.",
+    "path": [
+      "Türkçe bas- + -tır- + -ma (bastırma)",
+      "Türkçe pastırma",
+      "Rumence pastramă, Yidiş pastrame",
+      "Amerikan İngilizcesi pastrami"
+    ],
+    "story": "Adını yapılış biçiminden alır: et tuzlanıp ağırlık altında \"bastırılarak\" suyu çıkarılır. Kelime Balkanlara ve Doğu Avrupa'ya yayıldı; Romanya'dan göç eden Yahudilerle New York'a ulaştı ve orada \"pastrami\" adıyla ünlü sandviçlere girdi. Yani Amerikan şarküterisinin yıldızı aslında Türkçe bir fiilden doğmuştur."
+  },
+  {
+    "id": "tr-turkuaz",
+    "word": "turkuaz",
+    "lang": "tr",
+    "meaning": "Mavi-yeşil renkli değerli taş; bu taşın rengi.",
+    "path": [
+      "Eski Fransızca turqueise (Türk taşı)",
+      "Fransızca turquoise",
+      "Türkçe turkuaz"
+    ],
+    "story": "Fransızca \"Türk'e ait (taş)\" demektir. Taş aslında çoğunlukla İran'da çıkarılıyordu, fakat Avrupa'ya Türklerin yaşadığı topraklar üzerinden geldiği için bu adı aldı. Osmanlıcada bu taşa Farsça kökenli \"firuze\" denirdi; kelime Türkçeye Fransızca üzerinden adeta geri döndü."
+  },
+  {
+    "id": "tr-palavra",
+    "word": "palavra",
+    "lang": "tr",
+    "meaning": "Abartılı, boş ve gerçek dışı söz.",
+    "path": [
+      "Grekçe parabolē (karşılaştırma, benzetme)",
+      "Latince parabola",
+      "İspanyolca/Portekizce palabra, palavra (söz)",
+      "Türkçe palavra"
+    ],
+    "story": "İspanyolca ve Portekizcede yalnızca \"söz, kelime\" anlamına gelir. Türkçeye muhtemelen Akdeniz limanlarının denizci dili aracılığıyla geçti ve yolda anlamı \"boş laf, yalan\" yönüne kaydı. Kökü Latince parabola'dır; matematikteki \"parabol\" ile akrabadır."
+  },
+  {
+    "id": "en-horde",
+    "word": "horde",
+    "lang": "en",
+    "meaning": "Kalabalık, düzensiz insan sürüsü; göçebe topluluk.",
+    "path": [
+      "Türkçe ordu / orda (karargâh, hükümdar çadırı)",
+      "Lehçe horda",
+      "İngilizce horde (16. yüzyıl)"
+    ],
+    "story": "Türk ve Moğol dillerinde \"orda\" hükümdarın çadırı, karargâhı demekti; Altın Orda devleti de adını buradan alır. Kelime Lehçe üzerinden Avrupa dillerine geçerken başına bir h sesi aldı. İngilizcede anlamı zamanla \"saldırgan, düzensiz kalabalık\" oldu; Türkçedeki \"ordu\" kelimesiyle aynı kökü paylaşır."
+  },
+  {
+    "id": "en-candidate",
+    "word": "candidate",
+    "lang": "en",
+    "meaning": "Aday.",
+    "path": [
+      "Latince candidus (parlak beyaz)",
+      "Latince candidatus (beyaz giysili)",
+      "İngilizce candidate (17. yüzyıl)"
+    ],
+    "story": "Antik Roma'da bir göreve talip olanlar, tebeşirle ağartılmış bembeyaz togalar giyerek halkın arasında dolaşırdı. Bu yüzden onlara \"beyazlar giymiş\" anlamında candidatus denirdi. Aynı \"parlamak\" kökü, İngilizcedeki candle (mum) ve candid (açık sözlü) kelimelerinde de yaşar."
+  },
+  {
+    "id": "de-maulwurf",
+    "word": "Maulwurf",
+    "lang": "de",
+    "meaning": "Köstebek.",
+    "path": [
+      "Eski Yüksek Almanca multwurf (toprak atan)",
+      "Orta Yüksek Almanca moltwerf, mulwerf",
+      "Almanca Maulwurf"
+    ],
+    "story": "Kelime ilk bakışta \"ağız (Maul) ile atan\" gibi görünür, ama bu bir halk etimolojisidir. Asıl ilk parça, \"toprak\" anlamına gelen eski bir kelimeden (molt) gelir; yani köstebek \"toprak atan\" hayvandır. Bu eski kelime unutulunca konuşanlar onu tanıdık \"Maul\" ile değiştirdi."
+  },
+  {
+    "id": "de-haengematte",
+    "word": "Hängematte",
+    "lang": "de",
+    "meaning": "Hamak.",
+    "path": [
+      "Taíno dili hamaca",
+      "İspanyolca hamaca",
+      "Hollandaca hangmat",
+      "Almanca Hängematte"
+    ],
+    "story": "Hamak, Karayiplerdeki Taíno halkının sözcüğüdür ve İspanyollar aracılığıyla Avrupa'ya geldi. Hollandacada yabancı \"hamaca\", kulağa anlamlı gelen \"hangmat\" (asılı hasır) biçimine dönüştürüldü. Almanca da bunu \"asılı hasır\" diye benimsedi; yani kelime, anlamlı görünen bir halk etimolojisi kılığına girmiş bir Amerika yerlisi kelimesidir."
   }
 ]
