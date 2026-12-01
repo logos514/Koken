@@ -63,15 +63,19 @@ function wordHTML(w, key) {
   const c = `var(--${w.lang})`;
   return `
     <p class="date">${esc(formatDate(key))}</p>
-    <article class="card" style="--c:${c}">
+    <article class="hero" style="--h:var(--${w.lang}-hero)">
       <span class="chip">${FLAG[w.lang]}&nbsp; ${LABEL[w.lang]}</span>
       <h2 class="word">${esc(w.word)}</h2>
       <p class="meaning">${esc(w.meaning)}</p>
     </article>
-    <h3 class="section">KÖKENİN YOLCULUĞU</h3>
-    <ol class="path" style="--c:${c}">${w.path.map((p) => `<li>${esc(p)}</li>`).join('')}</ol>
-    <h3 class="section">HİKÂYESİ</h3>
-    <p class="story">${esc(w.story)}</p>`;
+    <section class="panel">
+      <h3 class="section">Kökenin yolculuğu</h3>
+      <ol class="path" style="--c:${c}">${w.path.map((p) => `<li>${esc(p)}</li>`).join('')}</ol>
+    </section>
+    <section class="panel">
+      <h3 class="section">Hikâyesi</h3>
+      <p class="story">${esc(w.story)}</p>
+    </section>`;
 }
 
 function renderToday() {
@@ -101,9 +105,9 @@ function renderArchive() {
       .map((k) => {
         const w = state.words.get(state.schedule[k]);
         return `<button class="row" data-open="${k}" style="--c:var(--${w.lang})">
-          <span class="bar"></span>
-          <span><span class="w">${esc(w.word)}</span>
-          <span class="m">${FLAG[w.lang]} ${LABEL[w.lang]} · ${esc(formatDate(k))}</span></span>
+          <span class="badge" aria-hidden="true">${FLAG[w.lang]}</span>
+          <span class="txt"><span class="w">${esc(w.word)}</span>
+          <span class="m">${LABEL[w.lang]} · ${esc(formatDate(k))}</span></span>
           <span class="chev">›</span></button>`;
       })
       .join('')}`;
