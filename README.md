@@ -12,6 +12,19 @@ npx expo start          # QR kodu Expo Go ile okut
 > Not: Android'de Expo Go bildirim desteğini kısıtlayabilir. Tam deneyim için development build kullan:
 > `npx expo run:android` / `npx expo run:ios` ya da `npx eas-cli@latest build --profile development`.
 
+## Telefona kurmak
+
+Ücretsiz bir Expo hesabı (expo.dev) gerekir.
+
+```bash
+npm install
+npx eas-cli@latest login
+npx eas-cli@latest build -p android --profile preview   # Android: kurulabilir .apk
+npx eas-cli@latest build -p ios --profile preview       # iPhone: Apple Developer hesabı gerekir
+```
+
+Derleme bulutta yapılır (10-20 dk); bitince verilen bağlantıyı/QR kodu telefonda açıp kur.
+
 ## Nasıl çalışır?
 
 - **Kelime havuzu:** `data/words.json`. Her hafta 7 yeni kelime eklenir. Uygulama her açılışta bu dosyanın güncel hâlini depodan indirir (`src/lib/remote.ts`), yani yeni kelimeler için uygulamayı güncellemeye gerek yoktur. İnternet yoksa gömülü ve önbellekteki kelimelerle çalışır.
