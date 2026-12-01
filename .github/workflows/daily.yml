@@ -5,6 +5,10 @@ on:
     # 06:05 UTC = 09:05 Türkiye. GitHub zamanlanmış işleri bazen gecikebilir.
     - cron: '5 6 * * *'
   workflow_dispatch: {}
+  # Deneme bildirimi: bu dosya değişince iş hemen çalışır
+  push:
+    branches: [main]
+    paths: ['.github/push-test.txt']
 
 permissions:
   contents: write
