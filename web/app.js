@@ -1,4 +1,4 @@
-// Köken web uygulaması (GitHub Pages)
+// Köken web uygulaması
 const DATA = 'https://raw.githubusercontent.com/logos514/Koken/main/data/';
 const VAPID_PUBLIC_KEY =
   'BIH16StucixBqmmmRr52e5qYovB_XZflVpIGhgvhXd5wNWglBcThipppHPjIGWMbDwDKHinnfU6dyBh4M_1gX3E';
