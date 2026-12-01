@@ -1,0 +1,61 @@
+// Günün kelimesini kayıtlı telefona Web Push bildirimi olarak gönderir.
+// Ortam değişkenleri (GitHub Secrets):
+//   VAPID_PRIVATE_KEY  – sunucu imza anahtarı
+//   PUSH_SUBSCRIPTION  – uygulamanın "Bildirimler" sekmesinde verdiği JSON
+//                        (birden çok cihaz için JSON dizisi de olabilir)
+// Kelime kayıtlara yazdırılmaz.
+import { readFileSync } from 'node:fs';
+import webpush from 'web-push';
+
+const LABEL = { tr: 'Türkçe', en: 'İngilizce', de: 'Almanca' };
+const FLAG = { tr: '🇹🇷', en: '🇬🇧', de: '🇩🇪' };
+
+const data = new URL('../../data/', import.meta.url);
+const words = JSON.parse(readFileSync(new URL('words.json', data), 'utf8'));
+const schedule = JSON.parse(readFileSync(new URL('schedule.json', data), 'utf8'));
+
+const key = new Intl.DateTimeFormat('en-CA', {
+  timeZone: 'Europe/Istanbul',
+  year: 'numeric',
+  month: '2-digit',
+  day: '2-digit',
+}).format(new Date());
+const word = words.find((w) => w.id === schedule[key]);
+if (!word) {
+  console.error(`${key} için seçilmiş kelime yok.`);
+  process.exit(1);
+}
+
+const { VAPID_PRIVATE_KEY, PUSH_SUBSCRIPTION } = process.env;
+if (!VAPID_PRIVATE_KEY || !PUSH_SUBSCRIPTION) {
+  console.log('VAPID_PRIVATE_KEY veya PUSH_SUBSCRIPTION tanımlı değil; bildirim atlanıyor.');
+  process.exit(0);
+}
+
+const publicKey = readFileSync(new URL('vapid-public.txt', import.meta.url), 'utf8').trim();
+webpush.setVapidDetails('https://logos514.github.io/Koken/', publicKey, VAPID_PRIVATE_KEY.trim());
+
+let subs = JSON.parse(PUSH_SUBSCRIPTION);
+if (!Array.isArray(subs)) subs = [subs];
+
+const payload = JSON.stringify({
+  title: `${FLAG[word.lang]} Günün kelimesi: ${word.word}`,
+  body: `${LABEL[word.lang]} · ${word.meaning} Kökenini öğrenmek için dokun.`,
+  date: key,
+});
+
+let failed = 0;
+for (const [i, sub] of subs.entries()) {
+  try {
+    await webpush.sendNotification(sub, payload, { TTL: 12 * 3600, urgency: 'high' });
+    console.log(`Cihaz ${i + 1}: gönderildi.`);
+  } catch (e) {
+    failed++;
+    const gone = e.statusCode === 404 || e.statusCode === 410;
+    console.error(
+      `Cihaz ${i + 1}: gönderilemedi (HTTP ${e.statusCode ?? '?'}).` +
+        (gone ? ' Abonelik geçersiz; uygulamadan bildirimleri yeniden açıp PUSH_SUBSCRIPTION\'ı güncelle.' : ''),
+    );
+  }
+}
+if (failed === subs.length) process.exit(1);

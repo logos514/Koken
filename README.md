@@ -12,7 +12,20 @@ npx expo start          # QR kodu Expo Go ile okut
 > Not: Android'de Expo Go bildirim desteğini kısıtlayabilir. Tam deneyim için development build kullan:
 > `npx expo run:android` / `npx expo run:ios` ya da `npx eas-cli@latest build --profile development`.
 
-## Telefona kurmak
+## Web sürümü (ücretsiz, iPhone dahil)
+
+Adres: https://logos514.github.io/Koken/
+
+- `web/`: bağımlılıksız PWA (ana ekrana eklenebilir, çevrimdışı çalışır).
+- `.github/workflows/daily.yml`: her gün 09:05'te (Türkiye) `scripts/daily.mjs` ile günün kelimesini seçip `data/schedule.json`'a yazar, ardından `scripts/push/send.mjs` ile Web Push bildirimi gönderir. Gelecek günler önceden seçilmez.
+- `.github/workflows/pages.yml`: `web/` klasörünü GitHub Pages'e yayınlar.
+
+**Bir kerelik kurulum (GitHub ayarları):**
+1. Settings → Pages → Source: **GitHub Actions**.
+2. Settings → Secrets and variables → Actions → **New repository secret**: `VAPID_PRIVATE_KEY`.
+3. Telefonda uygulamayı ana ekrana ekle → Bildirimler → **Bildirimleri aç** → çıkan kodu `PUSH_SUBSCRIPTION` adıyla secret olarak kaydet.
+
+## Telefona kurmak (yerel uygulama)
 
 Ücretsiz bir Expo hesabı (expo.dev) gerekir.
 
