@@ -11,6 +11,10 @@ export interface Word {
   path: string[];
   /** Kökenin hikâyesi */
   story: string;
+  /** Kelime türü: isim, fiil, sıfat, zarf, ünlem */
+  pos?: string;
+  /** Bilinen en eski kök */
+  root?: { form: string; lang: string; meaning: string; note: string };
 }
 
 export const LANG_LABEL: Record<Lang, string> = {

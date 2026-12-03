@@ -3,64 +3,100 @@
     "id": "tr-kitap",
     "word": "kitap",
     "lang": "tr",
+    "pos": "isim",
     "meaning": "Ciltlenmiş, basılı ya da yazılı eser.",
     "path": [
       "Arapça kitāb",
       "Osmanlıca kitâb",
       "Türkçe kitap"
     ],
-    "story": "Arapçada \"yazmak\" anlamındaki k-t-b kökünden gelir. Aynı kökten kâtip (yazan), mektup (yazılmış şey) ve mektep (yazının öğretildiği yer) de türemiştir. Yani kitap, mektup ve kâtip aslında akrabadır."
+    "story": "Arapçada \"yazmak\" anlamındaki k-t-b kökünden gelir. Aynı kökten kâtip (yazan), mektup (yazılmış şey) ve mektep (yazının öğretildiği yer) de türemiştir. Yani kitap, mektup ve kâtip aslında akrabadır.",
+    "root": {
+      "form": "k-t-b",
+      "lang": "Arapça (Sami kökü)",
+      "meaning": "yazmak; muhtemelen daha önce \"bir araya getirmek\"",
+      "note": "Arapçada kelimeler üç ünsüzden oluşan köklere ünlü kalıpları yerleştirilerek üretilir. k-t-b kökünden kataba (yazdı), kitāb (yazılmış şey), kātib (yazan), maktab (yazı öğretilen yer) ve maktūb (yazılmış, mektup) doğar. Kökün en eski anlamının \"parçaları bir araya getirmek, dikmek\" olduğu öne sürülür; harfleri yan yana dizmek de bir tür birleştirmedir. Bu son açıklama kesin değildir."
+    }
   },
   {
     "id": "tr-pazar",
     "word": "pazar",
     "lang": "tr",
+    "pos": "isim",
     "meaning": "Alışveriş yapılan açık yer; haftanın yedinci günü.",
     "path": [
       "Orta Farsça wāzār",
       "Farsça bāzār",
       "Türkçe pazar"
     ],
-    "story": "Farsça bāzār \"çarşı, alışveriş yeri\" demektir. Haftanın günü olarak \"pazar\", o gün kurulan pazar yerinden adını alır. Aynı kelime Avrupa dillerine de \"bazaar\" olarak geçti."
+    "story": "Farsça bāzār \"çarşı, alışveriş yeri\" demektir. Haftanın günü olarak \"pazar\", o gün kurulan pazar yerinden adını alır. Aynı kelime Avrupa dillerine de \"bazaar\" olarak geçti.",
+    "root": {
+      "form": "*wahā-čarana-",
+      "lang": "Eski İranca (yeniden kurulmuş biçim)",
+      "meaning": "muhtemelen \"fiyatların dolaştığı yer\"",
+      "note": "Orta Farsça wāzār biçiminin arkasında, \"değer, fiyat\" ve \"dolaşmak, gidip gelmek\" anlamlı iki parçadan oluşan bir Eski İranca bileşik olduğu düşünülür. Yani pazar, malların ve fiyatların el değiştirip dolaştığı yerdir. Bu yeniden kurulum dilciler arasında kesinlik kazanmış değildir."
+    }
   },
   {
     "id": "tr-cicek",
     "word": "çiçek",
     "lang": "tr",
+    "pos": "isim",
     "meaning": "Bitkilerin renkli, genellikle güzel kokulu üreme organı.",
     "path": [
       "Eski Türkçe çeçek",
       "Türkçe çiçek"
     ],
-    "story": "Eski Türkçe metinlerde \"çeçek\" biçiminde geçer ve öz Türkçedir. Çiçek hastalığına bu adın verilmesi, deride çıkan kabarcıkların çiçek açmış gibi görünmesindendir."
+    "story": "Eski Türkçe metinlerde \"çeçek\" biçiminde geçer ve öz Türkçedir. Çiçek hastalığına bu adın verilmesi, deride çıkan kabarcıkların çiçek açmış gibi görünmesindendir.",
+    "root": {
+      "form": "çeçek",
+      "lang": "Eski Türkçe",
+      "meaning": "çiçek",
+      "note": "Kelime 11. yüzyıl Türkçe metinlerinde bugünkü anlamıyla geçer ve Türk dillerinin çoğunda benzer biçimlerde yaşar. Bundan daha eski bir köke güvenilir biçimde bağlanamamıştır. Yani çiçek, bilinen en eski hâlinde de çiçekti."
+    }
   },
   {
     "id": "tr-bilgisayar",
     "word": "bilgisayar",
     "lang": "tr",
+    "pos": "isim",
     "meaning": "Verileri işleyen elektronik makine.",
     "path": [
       "bilgi + say- + -ar",
       "Türkçe bilgisayar (1970'ler)"
     ],
-    "story": "İngilizce \"computer\" yerine önerilmiş yeni bir türetmedir; Prof. Aydın Köksal'a atfedilir. \"Bilgi sayan\" anlamını taşır. Aynı dönemde \"informatics\" karşılığı olarak \"bilişim\" kelimesi de türetildi."
+    "story": "İngilizce \"computer\" yerine önerilmiş yeni bir türetmedir; Prof. Aydın Köksal'a atfedilir. \"Bilgi sayan\" anlamını taşır. Aynı dönemde \"informatics\" karşılığı olarak \"bilişim\" kelimesi de türetildi.",
+    "root": {
+      "form": "bil- + sa-",
+      "lang": "Eski Türkçe",
+      "meaning": "\"bilmek\" + \"saymak, hesaplamak\"",
+      "note": "bil- Orhun yazıtlarında da geçen en eski Türkçe fiillerden biridir; bilge, bilgi, bilim ve bilinç hep bu köktendir. Eski Türkçede sa- ve sana- \"saymak, hesap etmek\" anlamındaydı; bugünkü \"sanmak\" fiilinin de aynı aileden geldiği düşünülür. Yani bilgisayar iki çok eski Türkçe fiilin yeni bir buluşmasıdır."
+    }
   },
   {
     "id": "tr-okul",
     "word": "okul",
     "lang": "tr",
+    "pos": "isim",
     "meaning": "Eğitim ve öğretim yapılan kurum.",
     "path": [
       "oku- + -l",
       "Fransızca école etkisi",
       "Türkçe okul (1930'lar)"
     ],
-    "story": "Dil Devrimi döneminde \"mektep\" yerine türetildi. \"Okumak\" fiiline eklenen -l ekiyle yapılmıştır, ancak sesçe Fransızca \"école\" kelimesine benzetilerek seçildiği de bilinir. Yani hem Türkçe hem Fransızca kokan bir kelimedir."
+    "story": "Dil Devrimi döneminde \"mektep\" yerine türetildi. \"Okumak\" fiiline eklenen -l ekiyle yapılmıştır, ancak sesçe Fransızca \"école\" kelimesine benzetilerek seçildiği de bilinir. Yani hem Türkçe hem Fransızca kokan bir kelimedir.",
+    "root": {
+      "form": "okı-",
+      "lang": "Eski Türkçe",
+      "meaning": "çağırmak, seslenmek",
+      "note": "Eski Türkçede okı- önce \"seslenmek, çağırmak, davet etmek\" demekti. Metinler yüksek sesle okunduğu için anlam \"sesli okumak\"a, oradan bugünkü \"okumak\"a kaydı. Anadolu ağızlarında düğün davetiyesine hâlâ \"okuntu\" denmesi ve \"dua okumak\" deyimi bu eski anlamın izleridir."
+    }
   },
   {
     "id": "tr-kahve",
     "word": "kahve",
     "lang": "tr",
+    "pos": "isim",
     "meaning": "Kahve ağacının çekirdeklerinden yapılan içecek.",
     "path": [
       "Arapça qahwa",
@@ -68,24 +104,38 @@
       "İtalyanca caffè",
       "Avrupa dilleri"
     ],
-    "story": "Arapça qahwa aslında bir tür şarap için de kullanılan bir kelimeydi. Osmanlı'da \"kahve\" oldu ve Venedikli tüccarlar aracılığıyla İtalyancaya \"caffè\" olarak geçti. Avrupa'daki coffee, Kaffee, café kelimelerinin hepsi bu Türkçe aracılığın torunlarıdır."
+    "story": "Arapça qahwa aslında bir tür şarap için de kullanılan bir kelimeydi. Osmanlı'da \"kahve\" oldu ve Venedikli tüccarlar aracılığıyla İtalyancaya \"caffè\" olarak geçti. Avrupa'daki coffee, Kaffee, café kelimelerinin hepsi bu Türkçe aracılığın torunlarıdır.",
+    "root": {
+      "form": "qahwa",
+      "lang": "Arapça",
+      "meaning": "muhtemelen \"iştahı kesen\"",
+      "note": "Klasik Arap sözlükçüleri qahwa kelimesini \"iştahı olmamak, bir şeyden el çekmek\" anlamındaki bir fiile bağlar. Kelime önce şarap için kullanılmıştı, çünkü şarabın yemek isteğini azalttığına inanılırdı. Etiyopya'daki Kaffa bölgesinin adından geldiği de anlatılır, ama bu açıklama dilciler tarafından genellikle kabul görmez."
+    }
   },
   {
     "id": "tr-yogurt",
     "word": "yoğurt",
     "lang": "tr",
+    "pos": "isim",
     "meaning": "Sütün mayalanmasıyla elde edilen besin.",
     "path": [
       "Türkçe yoğur- / yoğ- ",
       "Türkçe yoğurt",
       "Avrupa dilleri (yogurt, Joghurt)"
     ],
-    "story": "Kökü \"koyulaştırmak, yoğunlaştırmak\" anlamındaki yoğ- ile bağlantılıdır; \"yoğun\" ve \"yoğurmak\" da aynı ailedendir. Türkçeden dünyanın hemen her diline geçen en ünlü kelimelerden biridir."
+    "story": "Kökü \"koyulaştırmak, yoğunlaştırmak\" anlamındaki yoğ- ile bağlantılıdır; \"yoğun\" ve \"yoğurmak\" da aynı ailedendir. Türkçeden dünyanın hemen her diline geçen en ünlü kelimelerden biridir.",
+    "root": {
+      "form": "yoğ- / yoğur-",
+      "lang": "Eski Türkçe",
+      "meaning": "koyulaşmak, sıkıştırmak, yoğurmak",
+      "note": "Kök \"koyulaştırmak, bir araya bastırıp yoğunlaştırmak\" fikrini taşır. yoğun, yoğurmak ve yoğurt aynı ailedendir: süt mayalanınca koyulaşır, yani \"yoğunlaşmış\" olur. Kelime 11. yüzyılda Kâşgarlı Mahmud'un sözlüğünde de geçer."
+    }
   },
   {
     "id": "tr-tercuman",
     "word": "tercüman",
     "lang": "tr",
+    "pos": "isim",
     "meaning": "Bir dilden başka dile çeviri yapan kimse.",
     "path": [
       "Aramice targmānā",
@@ -93,58 +143,93 @@
       "Osmanlıca tercümân",
       "İtalyanca dragomanno"
     ],
-    "story": "Kelime Aramiceden Arapçaya geçti, oradan Osmanlıcaya. Akdeniz ticaretinde İtalyancaya \"dragomanno\" olarak girdi ve İngilizcede elçiliklerin çevirmenlerine \"dragoman\" dendi."
+    "story": "Kelime Aramiceden Arapçaya geçti, oradan Osmanlıcaya. Akdeniz ticaretinde İtalyancaya \"dragomanno\" olarak girdi ve İngilizcede elçiliklerin çevirmenlerine \"dragoman\" dendi.",
+    "root": {
+      "form": "targumannu",
+      "lang": "Akadca",
+      "meaning": "çevirmen, sözcü",
+      "note": "Kelime Mezopotamya'nın Akadca metinlerinde tanıklanır. Daha da eskiye, Anadolu'nun Hitit ve Luvi dillerindeki \"açıklamak, ilan etmek\" anlamlı tarkummai- fiiline dayandığı öne sürülür; bu kesin değildir. Yahudilerin İbranice kutsal metinlerin Aramice çevirilerine verdiği \"Targum\" adı da aynı köktendir."
+    }
   },
   {
     "id": "tr-cay",
     "word": "çay",
     "lang": "tr",
+    "pos": "isim",
     "meaning": "Çay bitkisinin kurutulmuş yapraklarından yapılan içecek.",
     "path": [
       "Çince chá",
       "Farsça chāy",
       "Türkçe çay"
     ],
-    "story": "Çay kelimesi dünyaya iki yoldan yayıldı: kara yoluyla giden Kuzey Çince \"chá\" biçimi (Türkçe çay, Rusça chai, Hintçe chāy) ve deniz yoluyla giden Min dilindeki \"te\" biçimi (İngilizce tea, Almanca Tee). Bir dilin \"çay\" mı \"tea\" mı dediği, çayın oraya hangi yoldan ulaştığını gösterir."
+    "story": "Çay kelimesi dünyaya iki yoldan yayıldı: kara yoluyla giden Kuzey Çince \"chá\" biçimi (Türkçe çay, Rusça chai, Hintçe chāy) ve deniz yoluyla giden Min dilindeki \"te\" biçimi (İngilizce tea, Almanca Tee). Bir dilin \"çay\" mı \"tea\" mı dediği, çayın oraya hangi yoldan ulaştığını gösterir.",
+    "root": {
+      "form": "茶 (chá)",
+      "lang": "Orta Çince",
+      "meaning": "çay bitkisi",
+      "note": "Bu Çince işaret, eskiden \"acı ot\" anlamında kullanılan 荼 (tú) işaretinden bir çizgi eksiltilerek türetildi. Kuzey Çincede \"cha\", güneydeki Min dilinde \"te\" diye okundu. Dünyanın bütün çay kelimeleri bu iki okunuştan birine dayanır."
+    }
   },
   {
     "id": "tr-deniz",
     "word": "deniz",
     "lang": "tr",
+    "pos": "isim",
     "meaning": "Yeryüzünün büyük tuzlu su kütlesi.",
     "path": [
       "Eski Türkçe teŋiz",
       "Türkçe deniz"
     ],
-    "story": "Eski Türkçede \"teŋiz\" biçimindeydi; büyük göller için de kullanılırdı. Moğolca \"tenggis\" ile akrabadır ve \"Cengiz\" (Çinggis) adının da bu kelimeyle bağlantılı olduğu, \"deniz gibi geniş, evrensel\" anlamına geldiği öne sürülür."
+    "story": "Eski Türkçede \"teŋiz\" biçimindeydi; büyük göller için de kullanılırdı. Moğolca \"tenggis\" ile akrabadır ve \"Cengiz\" (Çinggis) adının da bu kelimeyle bağlantılı olduğu, \"deniz gibi geniş, evrensel\" anlamına geldiği öne sürülür.",
+    "root": {
+      "form": "teŋiz",
+      "lang": "Eski Türkçe",
+      "meaning": "deniz; büyük göl",
+      "note": "Eski Türkçede büyük su kütlelerinin hepsine teŋiz denirdi; Orta Asya'daki bazı büyük göllerin adlarında bu kullanım hâlâ görülür. Moğolcadaki tenggis ile akrabadır, ama hangi dilin hangisinden aldığı tartışmalıdır. Daha eski kökü bilinmiyor."
+    }
   },
   {
     "id": "tr-otobus",
     "word": "otobüs",
     "lang": "tr",
+    "pos": "isim",
     "meaning": "Çok sayıda yolcu taşıyan motorlu taşıt.",
     "path": [
       "Yunanca autos + Latince omnibus",
       "Fransızca autobus",
       "Türkçe otobüs"
     ],
-    "story": "Latince \"omnibus\" \"herkes için\" demektir; at arabalı toplu taşıtlara bu ad verildi. Motorlu olanlara \"auto-\" (Yunanca \"kendi\") eklenip \"autobus\" dendi. Bugün kullandığımız \"bus\" aslında Latince bir hâl ekinin (-ibus) kalıntısıdır!"
+    "story": "Latince \"omnibus\" \"herkes için\" demektir; at arabalı toplu taşıtlara bu ad verildi. Motorlu olanlara \"auto-\" (Yunanca \"kendi\") eklenip \"autobus\" dendi. Bugün kullandığımız \"bus\" aslında Latince bir hâl ekinin (-ibus) kalıntısıdır!",
+    "root": {
+      "form": "omnis",
+      "lang": "Latince",
+      "meaning": "her, bütün",
+      "note": "Latince omnis \"bütün, her\" demektir; omnibus onun \"herkese, herkes için\" anlamındaki çoğul hâlidir. 1820'lerde Fransa'nın Nantes kentindeki ilk toplu at arabası hattının adını bir şapkacının \"Omnès Omnibus\" yazan tabelasından aldığı anlatılır. Yunanca autos (\"kendi\") ise otomobil, otomatik ve otonom kelimelerinde de yaşar."
+    }
   },
   {
     "id": "tr-merhaba",
     "word": "merhaba",
     "lang": "tr",
+    "pos": "ünlem",
     "meaning": "Selamlaşma sözü.",
     "path": [
       "Arapça marḥaban",
       "Türkçe merhaba"
     ],
-    "story": "Arapça r-ḥ-b \"genişlik, ferahlık\" kökünden gelir. \"Marḥaban\" kabaca \"geniş ve rahat bir yere geldin, hoş geldin\" demektir. Yani birine merhaba dediğinizde ona \"burada ferahsın\" diyorsunuz."
+    "story": "Arapça r-ḥ-b \"genişlik, ferahlık\" kökünden gelir. \"Marḥaban\" kabaca \"geniş ve rahat bir yere geldin, hoş geldin\" demektir. Yani birine merhaba dediğinizde ona \"burada ferahsın\" diyorsunuz.",
+    "root": {
+      "form": "r-ḥ-b",
+      "lang": "Arapça (Sami kökü)",
+      "meaning": "geniş olmak, ferah olmak",
+      "note": "Kök genişliği ve ferahlığı anlatır: raḥb \"geniş\", raḥaba \"meydan, avlu\". Marḥaban kalıplaşmış bir selamdır ve \"geniş, rahat bir yere geldin\" demektir. Arapçadaki \"ahlan ve sahlan\" selamı da benzer bir imge taşır: \"aileye ve düz, kolay bir yere geldin\"."
+    }
   },
   {
     "id": "tr-cakal",
     "word": "çakal",
     "lang": "tr",
+    "pos": "isim",
     "meaning": "Köpekgillerden yabani bir hayvan; argoda kurnaz kimse.",
     "path": [
       "Sanskritçe sṛgāla",
@@ -152,46 +237,74 @@
       "Türkçe çakal",
       "İngilizce jackal"
     ],
-    "story": "Sanskritçeden Farsçaya, oradan Türkçeye geçti. İngilizcedeki \"jackal\" kelimesi de 17. yüzyılda Türkçe \"çakal\" aracılığıyla Avrupa dillerine ulaştı."
+    "story": "Sanskritçeden Farsçaya, oradan Türkçeye geçti. İngilizcedeki \"jackal\" kelimesi de 17. yüzyılda Türkçe \"çakal\" aracılığıyla Avrupa dillerine ulaştı.",
+    "root": {
+      "form": "sṛgāla",
+      "lang": "Sanskritçe",
+      "meaning": "çakal",
+      "note": "Kelime eski Hint metinlerinde çakal anlamında geçer. Sanskritçeden daha eskiye, Hint-Avrupa ana diline bağlanamamıştır; Hindistan'daki daha eski bir dilden alınmış olabileceği düşünülür. Kesin olan, kelimenin Hint'ten İran'a, oradan Türkçeye ve Avrupa'ya uzanan uzun bir yol yürüdüğüdür."
+    }
   },
   {
     "id": "tr-hamam",
     "word": "hamam",
     "lang": "tr",
+    "pos": "isim",
     "meaning": "Yıkanmak için yapılmış sıcak sulu yapı.",
     "path": [
       "Arapça ḥammām",
       "Türkçe hamam"
     ],
-    "story": "Arapça ḥ-m-m \"ısıtmak, ısınmak\" kökünden gelir. Aynı kökten \"hummâ\" (ateşli hastalık) da türemiştir. Hamam, kelimenin tam anlamıyla \"ısınılan yer\"dir."
+    "story": "Arapça ḥ-m-m \"ısıtmak, ısınmak\" kökünden gelir. Aynı kökten \"hummâ\" (ateşli hastalık) da türemiştir. Hamam, kelimenin tam anlamıyla \"ısınılan yer\"dir.",
+    "root": {
+      "form": "ḥ-m-m",
+      "lang": "Arapça (Sami kökü)",
+      "meaning": "ısınmak, ısıtmak",
+      "note": "Bu kökten \"sıcak su\" (ḥamīm), \"ateşli hastalık\" (ḥummā) ve \"yıkanma yeri\" (ḥammām) türemiştir. Yani hamam kelimesinin özünde su değil, sıcaklık vardır. Türkçedeki \"hummalı çalışma\" deyimi de aynı kökten, ateşli bir hâli anlatır."
+    }
   },
   {
     "id": "tr-papagan",
     "word": "papağan",
     "lang": "tr",
+    "pos": "isim",
     "meaning": "Konuşmaları taklit edebilen renkli kuş.",
     "path": [
       "Arapça babbaghā",
       "Türkçe papağan",
       "Eski Fransızca papegai"
     ],
-    "story": "Arapçadan Türkçeye ve Akdeniz ticaretiyle Avrupa dillerine yayıldı. Eski İngilizcedeki \"popinjay\" ve Almancadaki \"Papagei\" da aynı kökten gelir; muhtemelen kuşun sesini taklit eden bir kelimedir."
+    "story": "Arapçadan Türkçeye ve Akdeniz ticaretiyle Avrupa dillerine yayıldı. Eski İngilizcedeki \"popinjay\" ve Almancadaki \"Papagei\" da aynı kökten gelir; muhtemelen kuşun sesini taklit eden bir kelimedir.",
+    "root": {
+      "form": "babbaghā",
+      "lang": "Arapça",
+      "meaning": "papağan",
+      "note": "Arapça kelimenin daha eski kaynağı belli değildir; Farsçaya ya da bir Hint diline dayandığı öne sürülür. Kuşun çıkardığı sesi taklit eden ses yansımalı bir kelime olması da muhtemeldir. Avrupa'daki papagei ve popinjay gibi biçimler bu Arapça kelimeden türemiştir."
+    }
   },
   {
     "id": "tr-gozluk",
     "word": "gözlük",
     "lang": "tr",
+    "pos": "isim",
     "meaning": "Görmeyi düzeltmek ya da gözü korumak için takılan araç.",
     "path": [
       "göz + -lük",
       "Türkçe gözlük"
     ],
-    "story": "-lık/-lük eki \"bir şey için olan\" anlamı katar: tuzluk tuz için, kulaklık kulak için, gözlük göz içindir. Türkçenin ek sistemiyle ne kadar şeffaf kelimeler yarattığının güzel bir örneğidir."
+    "story": "-lık/-lük eki \"bir şey için olan\" anlamı katar: tuzluk tuz için, kulaklık kulak için, gözlük göz içindir. Türkçenin ek sistemiyle ne kadar şeffaf kelimeler yarattığının güzel bir örneğidir.",
+    "root": {
+      "form": "köz",
+      "lang": "Eski Türkçe",
+      "meaning": "göz",
+      "note": "Eski Türkçede \"göz\" köz biçimindeydi; Türkçedeki \"k > g\" değişimiyle bugünkü hâlini aldı. Göz kelimesi zamanla mecazlar da kazandı: suyun çıktığı yer (su gözü), çekmecenin bölmesi (çekmece gözü), \"göz göz\" delik. -lük eki ise eski Türkçeden beri \"bir şey için olan\" anlamını verir."
+    }
   },
   {
     "id": "en-salary",
     "word": "salary",
     "lang": "en",
+    "pos": "isim",
     "meaning": "Maaş.",
     "path": [
       "Latince sal (tuz)",
@@ -199,12 +312,19 @@
       "Eski Fransızca salaire",
       "İngilizce salary"
     ],
-    "story": "Latince \"salarium\" tuz anlamındaki \"sal\" kelimesiyle bağlantılıdır. \"Roma askerlerine maaş olarak tuz verilirdi\" hikâyesi çok yaygındır ama tarihî kanıtı zayıftır; büyük olasılıkla tuz almak için verilen bir ödenek ya da tuz yoluyla ilgili bir ad söz konusuydu."
+    "story": "Latince \"salarium\" tuz anlamındaki \"sal\" kelimesiyle bağlantılıdır. \"Roma askerlerine maaş olarak tuz verilirdi\" hikâyesi çok yaygındır ama tarihî kanıtı zayıftır; büyük olasılıkla tuz almak için verilen bir ödenek ya da tuz yoluyla ilgili bir ad söz konusuydu.",
+    "root": {
+      "form": "*sal-",
+      "lang": "Hint-Avrupa ana dili",
+      "meaning": "tuz",
+      "note": "Bu kök, Hint-Avrupa dillerinin çoğunda tuzun adı olarak yaşar: Latince sal, Yunanca hals, İngilizce salt, Almanca Salz. Salata (\"tuzlanmış\"), sos ve salam kelimeleri de aynı kökten gelir. Yani maaş, salata ve salam uzak akrabadır."
+    }
   },
   {
     "id": "en-muscle",
     "word": "muscle",
     "lang": "en",
+    "pos": "isim",
     "meaning": "Kas.",
     "path": [
       "Latince mus (fare)",
@@ -212,12 +332,19 @@
       "Fransızca muscle",
       "İngilizce muscle"
     ],
-    "story": "Latince \"musculus\" \"küçük fare\" demektir. Romalılar deri altında kasılıp gevşeyen kasları kıpırdayan küçük farelere benzetmişlerdir."
+    "story": "Latince \"musculus\" \"küçük fare\" demektir. Romalılar deri altında kasılıp gevşeyen kasları kıpırdayan küçük farelere benzetmişlerdir.",
+    "root": {
+      "form": "*mūs-",
+      "lang": "Hint-Avrupa ana dili",
+      "meaning": "fare",
+      "note": "Bu kök fare anlamında İngilizce mouse ve Almanca Maus kelimelerine dönüştü. Eski Yunancada mys kelimesi hem \"fare\" hem \"kas\" anlamına geliyordu; yani bu benzetme Yunanlılarda da vardı. Deri altında kıpırdayan kasın küçük bir hayvana benzetilmesi çok eski bir imgedir."
+    }
   },
   {
     "id": "en-disaster",
     "word": "disaster",
     "lang": "en",
+    "pos": "isim",
     "meaning": "Felaket.",
     "path": [
       "İtalyanca dis- + astro",
@@ -225,36 +352,57 @@
       "Fransızca désastre",
       "İngilizce disaster"
     ],
-    "story": "Kelimenin içinde bir yıldız saklıdır: \"astro\" yıldız, \"dis-\" kötü demektir. Felaket, astrolojide \"yıldızların kötü konumu\"ndan kaynaklanan talihsizlik olarak düşünülüyordu."
+    "story": "Kelimenin içinde bir yıldız saklıdır: \"astro\" yıldız, \"dis-\" kötü demektir. Felaket, astrolojide \"yıldızların kötü konumu\"ndan kaynaklanan talihsizlik olarak düşünülüyordu.",
+    "root": {
+      "form": "*h₂stḗr",
+      "lang": "Hint-Avrupa ana dili",
+      "meaning": "yıldız",
+      "note": "Aynı kökten İngilizce star, Almanca Stern, Latince astrum ve Yunanca astēr doğdu. Astronomi, astroloji ve asteroit kelimeleri de bu ailedendir. Felaketin \"kötü yıldız\" olarak görülmesi, insanların kaderi gökyüzüne bağladığı çağlardan kalmadır."
+    }
   },
   {
     "id": "en-nice",
     "word": "nice",
     "lang": "en",
+    "pos": "sıfat",
     "meaning": "Hoş, güzel, kibar.",
     "path": [
       "Latince nescius (bilgisiz)",
       "Eski Fransızca nice (aptal)",
       "İngilizce nice"
     ],
-    "story": "Latince \"nescius\" \"bilmeyen, cahil\" demektir. İngilizceye \"aptal\" anlamıyla girdi; zamanla \"titiz\", \"ince\", \"hoş\" anlamlarına kaydı. Yüzyıllar içinde hakaretten iltifata dönüşmüş bir kelimedir."
+    "story": "Latince \"nescius\" \"bilmeyen, cahil\" demektir. İngilizceye \"aptal\" anlamıyla girdi; zamanla \"titiz\", \"ince\", \"hoş\" anlamlarına kaydı. Yüzyıllar içinde hakaretten iltifata dönüşmüş bir kelimedir.",
+    "root": {
+      "form": "*skei-",
+      "lang": "Hint-Avrupa ana dili",
+      "meaning": "kesmek, ayırmak",
+      "note": "Bu kökten Latince scire (\"bilmek\") türedi; bilmek, şeyleri birbirinden ayırt edebilmek olarak düşünülmüştü. nescius, ne- (\"değil\") ile \"bilen\"in birleşimidir: bilmeyen. İngilizce science (bilim) ve conscience (vicdan) aynı \"ayırt etmek\" fikrinden gelir."
+    }
   },
   {
     "id": "en-robot",
     "word": "robot",
     "lang": "en",
+    "pos": "isim",
     "meaning": "Robot, otomatik makine.",
     "path": [
       "Çekçe robota (angarya)",
       "Çapek, R.U.R. (1920)",
       "İngilizce robot"
     ],
-    "story": "Çek yazar Karel Čapek'in 1920 tarihli \"R.U.R.\" oyunuyla dünyaya yayıldı; kelimeyi ona kardeşi Josef önerdi. Çekçe \"robota\" \"zorla çalışma, angarya\" demektir."
+    "story": "Çek yazar Karel Čapek'in 1920 tarihli \"R.U.R.\" oyunuyla dünyaya yayıldı; kelimeyi ona kardeşi Josef önerdi. Çekçe \"robota\" \"zorla çalışma, angarya\" demektir.",
+    "root": {
+      "form": "*orbъ",
+      "lang": "Ortak Slavca (yeniden kurulmuş)",
+      "meaning": "köle, hizmetkâr; muhtemelen yetim",
+      "note": "Kök daha eskiye, Hint-Avrupa ana dilinde \"statü değiştirmek, öksüz kalmak\" anlamı önerilen *h₃erbʰ- köküne bağlanır. Almanca Arbeit (\"iş\") ve İngilizce orphan (\"yetim\") da bu aileden sayılır. İmge şudur: yetim kalan çocuk başkasının yanında ağır işlere koşulurdu."
+    }
   },
   {
     "id": "en-tulip",
     "word": "tulip",
     "lang": "en",
+    "pos": "isim",
     "meaning": "Lale.",
     "path": [
       "Farsça dulband",
@@ -262,72 +410,114 @@
       "Yeni Latince tulipa",
       "İngilizce tulip"
     ],
-    "story": "16. yüzyılda Avrupalılar laleyi Osmanlı'dan tanıdı. Çiçeğin şekli sarığa benzetildi ve \"tülbent\" kelimesinden \"tulipa\" adı türetildi. Yani İngilizce \"tulip\" aslında \"sarık\" demektir!"
+    "story": "16. yüzyılda Avrupalılar laleyi Osmanlı'dan tanıdı. Çiçeğin şekli sarığa benzetildi ve \"tülbent\" kelimesinden \"tulipa\" adı türetildi. Yani İngilizce \"tulip\" aslında \"sarık\" demektir!",
+    "root": {
+      "form": "dulband",
+      "lang": "Farsça",
+      "meaning": "sarık, sarılan bez",
+      "note": "Kelimenin ikinci parçası band \"bağ, bant\"tır ve Hint-Avrupa *bʰendʰ- \"bağlamak\" kökünden gelir. İngilizce bind ve band, Almanca binden de aynı köktendir. Kelimenin ilk parçasının kökeni ise kesin değildir."
+    }
   },
   {
     "id": "en-sabotage",
     "word": "sabotage",
     "lang": "en",
+    "pos": "isim",
     "meaning": "Sabotaj, kasıtlı baltalama.",
     "path": [
       "Fransızca sabot (tahta takunya)",
       "Fransızca saboter",
       "İngilizce sabotage"
     ],
-    "story": "Fransızca \"sabot\" tahta takunyadır; \"saboter\" önce \"takunyayla gürültüyle yürümek, işi baştan savma yapmak\" anlamına geliyordu. \"İşçiler makinelere takunya fırlattı\" hikâyesi popülerdir ama büyük olasılıkla sonradan uydurulmuştur."
+    "story": "Fransızca \"sabot\" tahta takunyadır; \"saboter\" önce \"takunyayla gürültüyle yürümek, işi baştan savma yapmak\" anlamına geliyordu. \"İşçiler makinelere takunya fırlattı\" hikâyesi popülerdir ama büyük olasılıkla sonradan uydurulmuştur.",
+    "root": {
+      "form": "sabot",
+      "lang": "Fransızca",
+      "meaning": "tahta takunya",
+      "note": "sabot kelimesinin kendi kökeni belirsizdir. Eski Fransızcadaki savate (\"eski ayakkabı\") ile bot (\"çizme\") kelimelerinin karışmasından doğmuş olabilir. savate kelimesinin ise Doğu kökenli bir ayakkabı adından geldiği öne sürülür; ama bu da kesin değildir."
+    }
   },
   {
     "id": "en-quarantine",
     "word": "quarantine",
     "lang": "en",
+    "pos": "isim",
     "meaning": "Karantina.",
     "path": [
       "Venedikçe quaranta giorni (40 gün)",
       "İtalyanca quarantena",
       "İngilizce quarantine"
     ],
-    "story": "14. yüzyılda veba salgınları sırasında Venedik'e gelen gemiler limana yanaşmadan önce 40 gün bekletilirdi. \"Kırk günlük\" anlamındaki bu uygulama bütün dünyaya kelimesiyle birlikte yayıldı."
+    "story": "14. yüzyılda veba salgınları sırasında Venedik'e gelen gemiler limana yanaşmadan önce 40 gün bekletilirdi. \"Kırk günlük\" anlamındaki bu uygulama bütün dünyaya kelimesiyle birlikte yayıldı.",
+    "root": {
+      "form": "*kʷetwóres",
+      "lang": "Hint-Avrupa ana dili",
+      "meaning": "dört",
+      "note": "Latince quattuor (dört) ve quadraginta (kırk) bu kökten gelir. İngilizce four, Almanca vier, quarter (çeyrek) ve square (kare) de aynı ailedendir. Yani karantina kelimesinin özünde \"dört\" vardır: kırk, dörtlerin onlusudur."
+    }
   },
   {
     "id": "en-sincere",
     "word": "sincere",
     "lang": "en",
+    "pos": "sıfat",
     "meaning": "İçten, samimi.",
     "path": [
       "Latince sincerus (saf, katışıksız)",
       "Fransızca sincère",
       "İngilizce sincere"
     ],
-    "story": "Sık anlatılan bir hikâyeye göre \"sine cera\" yani \"balmumu olmadan\" demekmiş: heykeltıraşlar çatlakları mumla gizlemezmiş. Güzel ama halk etimolojisi! Gerçek kökeni Latince \"sincerus\" yani \"saf, temiz, katışıksız\"dır."
+    "story": "Sık anlatılan bir hikâyeye göre \"sine cera\" yani \"balmumu olmadan\" demekmiş: heykeltıraşlar çatlakları mumla gizlemezmiş. Güzel ama halk etimolojisi! Gerçek kökeni Latince \"sincerus\" yani \"saf, temiz, katışıksız\"dır.",
+    "root": {
+      "form": "sincerus",
+      "lang": "Latince",
+      "meaning": "saf, katışıksız, temiz",
+      "note": "En çok kabul gören açıklamaya göre kelime, \"bir, tek\" anlamındaki sem- ile Latince crescere (\"büyümek\") fiilinin kökünün birleşimidir. Yani \"tek parça büyümüş, başka bir şeyle karışmamış\" demektir. Bu açıklama da tamamen kesin değildir, ama \"balmumu olmadan\" hikâyesinden çok daha sağlam temellere dayanır."
+    }
   },
   {
     "id": "en-companion",
     "word": "companion",
     "lang": "en",
+    "pos": "isim",
     "meaning": "Yoldaş, arkadaş.",
     "path": [
       "Latince com- (ile) + panis (ekmek)",
       "Geç Latince companio",
       "İngilizce companion"
     ],
-    "story": "Kelimenin tam anlamı \"ekmeğini paylaştığın kişi\"dir. \"Company\" (şirket) de aynı kökten gelir; yani şirket, ekmeği birlikte bölüşen insanlar topluluğudur."
+    "story": "Kelimenin tam anlamı \"ekmeğini paylaştığın kişi\"dir. \"Company\" (şirket) de aynı kökten gelir; yani şirket, ekmeği birlikte bölüşen insanlar topluluğudur.",
+    "root": {
+      "form": "*peh₂-",
+      "lang": "Hint-Avrupa ana dili",
+      "meaning": "korumak, beslemek, otlatmak",
+      "note": "Latince panis (\"ekmek\") bu \"beslemek\" kökünden gelir. Aynı kökten pastor (çoban; papaz), pasture (mera) ve İngilizce food (yiyecek) ile fodder (yem) de türemiştir. Yani yoldaşın kökeninde, birini beslemek ve korumak fikri yatar."
+    }
   },
   {
     "id": "en-clue",
     "word": "clue",
     "lang": "en",
+    "pos": "isim",
     "meaning": "İpucu.",
     "path": [
       "Eski İngilizce cliwen (yumak)",
       "İngilizce clew",
       "İngilizce clue"
     ],
-    "story": "\"Clew\" bir iplik yumağıydı. Yunan mitolojisinde Theseus, Ariadne'nin verdiği ip yumağı sayesinde labirentten çıkışını bulur. Yolunu bulmanı sağlayan şey anlamıyla \"clue\" doğdu. Türkçedeki \"ipucu\" da tam olarak aynı imgeyi taşır!"
+    "story": "\"Clew\" bir iplik yumağıydı. Yunan mitolojisinde Theseus, Ariadne'nin verdiği ip yumağı sayesinde labirentten çıkışını bulur. Yolunu bulmanı sağlayan şey anlamıyla \"clue\" doğdu. Türkçedeki \"ipucu\" da tam olarak aynı imgeyi taşır!",
+    "root": {
+      "form": "*gleu-",
+      "lang": "Hint-Avrupa ana dili",
+      "meaning": "bir topak hâline getirmek",
+      "note": "Bu kök, bir şeyi top hâline getirme, yumaklama fikrini taşır. clew (yumak) bu köktendir; İngilizce cloud (bulut) kelimesinin de \"toplanmış kütle\" anlamıyla aynı aileden geldiği öne sürülür. İpucu kelimesinin özü, ucundan çekilince açılan bir yumaktır."
+    }
   },
   {
     "id": "en-avocado",
     "word": "avocado",
     "lang": "en",
+    "pos": "isim",
     "meaning": "Avokado.",
     "path": [
       "Nahuatl āhuacatl",
@@ -335,48 +525,76 @@
       "İspanyolca avocado (halk etimolojisi)",
       "İngilizce avocado"
     ],
-    "story": "Aztek dili Nahuatl'da \"āhuacatl\" meyvenin adıydı. İspanyollar bunu \"aguacate\" yaptı, sonra kulağa tanıdık gelen \"avocado\" (avukat) kelimesine benzettiler. Yani meyvenin avukatlarla hiçbir ilgisi yok!"
+    "story": "Aztek dili Nahuatl'da \"āhuacatl\" meyvenin adıydı. İspanyollar bunu \"aguacate\" yaptı, sonra kulağa tanıdık gelen \"avocado\" (avukat) kelimesine benzettiler. Yani meyvenin avukatlarla hiçbir ilgisi yok!",
+    "root": {
+      "form": "āhuacatl",
+      "lang": "Nahuatl (Aztek dili)",
+      "meaning": "avokado; mecazen \"testis\"",
+      "note": "Aztekler bu kelimeyi meyve için kullanıyordu, ama aynı kelime şeklinin benzerliği yüzünden \"testis\" anlamına da geliyordu. \"Guacamole\" da Nahuatl āhuacamōlli, yani \"avokado sosu\"ndan gelir. Daha eski kökü bilinmiyor."
+    }
   },
   {
     "id": "en-lunatic",
     "word": "lunatic",
     "lang": "en",
+    "pos": "sıfat",
     "meaning": "Deli, kaçık.",
     "path": [
       "Latince luna (ay)",
       "Geç Latince lunaticus",
       "İngilizce lunatic"
     ],
-    "story": "Eskiden akıl hastalıklarının Ay'ın evrelerine göre arttığına inanılırdı. \"Lunaticus\" kabaca \"Ay'ın etkisinde kalmış\" demektir. Kurt adam efsanelerinin dolunayla ilişkilendirilmesi de aynı inançtan beslenir."
+    "story": "Eskiden akıl hastalıklarının Ay'ın evrelerine göre arttığına inanılırdı. \"Lunaticus\" kabaca \"Ay'ın etkisinde kalmış\" demektir. Kurt adam efsanelerinin dolunayla ilişkilendirilmesi de aynı inançtan beslenir.",
+    "root": {
+      "form": "*leuk-",
+      "lang": "Hint-Avrupa ana dili",
+      "meaning": "ışık; parlamak",
+      "note": "Latince luna \"parlayan (gök cismi)\" anlamındaki eski bir biçimden gelir. Aynı kökten İngilizce light, Almanca Licht, Latince lux ve lucid (berrak) türemiştir. Yani Ay, Latincede \"parlayan şey\"dir; deliliğin adı da bu ışıktan gelir."
+    }
   },
   {
     "id": "en-silly",
     "word": "silly",
     "lang": "en",
+    "pos": "sıfat",
     "meaning": "Saçma, aptalca.",
     "path": [
       "Eski İngilizce sǣlig (kutsanmış, mutlu)",
       "Orta İngilizce seely (masum)",
       "İngilizce silly"
     ],
-    "story": "Başlangıçta \"kutsanmış, mutlu\" demekti; Almanca \"selig\" (mübarek) ile akrabadır. Anlam \"masum\" → \"saf\" → \"aptal\" diye adım adım kaydı. \"Nice\" kelimesinin tam tersi bir yolculuk!"
+    "story": "Başlangıçta \"kutsanmış, mutlu\" demekti; Almanca \"selig\" (mübarek) ile akrabadır. Anlam \"masum\" → \"saf\" → \"aptal\" diye adım adım kaydı. \"Nice\" kelimesinin tam tersi bir yolculuk!",
+    "root": {
+      "form": "*sēligaz",
+      "lang": "Ortak Germence (yeniden kurulmuş)",
+      "meaning": "mutlu, talihli, iyi durumda",
+      "note": "Bu kökten Almanca selig (\"mübarek, mutlu\") ve Gotça sēls (\"iyi, nazik\") doğdu. Anlam İngilizcede yüzyıllar içinde \"mutlu\" → \"kutsanmış\" → \"masum\" → \"saf\" → \"aptal\" diye kaydı. Kelime anlam kaymalarının en ünlü örneklerinden biridir."
+    }
   },
   {
     "id": "en-goodbye",
     "word": "goodbye",
     "lang": "en",
+    "pos": "ünlem",
     "meaning": "Hoşça kal.",
     "path": [
       "God be with ye",
       "godbwye (1570'ler)",
       "İngilizce goodbye"
     ],
-    "story": "\"God be with ye\" (Tanrı seninle olsun) ifadesinin kısalmasıdır. \"Good day\", \"good night\" gibi kalıpların etkisiyle \"God\" zamanla \"good\"a dönüştü. Türkçedeki \"Allaha ısmarladık\" ile şaşırtıcı derecede benzer!"
+    "story": "\"God be with ye\" (Tanrı seninle olsun) ifadesinin kısalmasıdır. \"Good day\", \"good night\" gibi kalıpların etkisiyle \"God\" zamanla \"good\"a dönüştü. Türkçedeki \"Allaha ısmarladık\" ile şaşırtıcı derecede benzer!",
+    "root": {
+      "form": "*ǵʰutós",
+      "lang": "Hint-Avrupa ana dili (yeniden kurulmuş)",
+      "meaning": "muhtemelen \"çağrılan\" ya da \"adak sunulan\"",
+      "note": "İngilizce God, Almanca Gott ve Ortak Germence *gudą bu biçime bağlanır. \"Çağırmak, seslenmek\" ya da \"dökmek, adak sunmak\" anlamlı iki farklı köke dayandığı öne sürülür; yani Tanrı ya \"kendisine seslenilen\" ya da \"kendisine adak dökülen\"dir. Hangisinin doğru olduğu tartışmalıdır."
+    }
   },
   {
     "id": "en-kiosk",
     "word": "kiosk",
     "lang": "en",
+    "pos": "isim",
     "meaning": "Büfe, küçük satış kulübesi.",
     "path": [
       "Farsça kušk",
@@ -384,23 +602,37 @@
       "Fransızca kiosque",
       "İngilizce kiosk"
     ],
-    "story": "Osmanlı bahçelerindeki zarif, açık köşkler Avrupalıları büyüledi ve Fransızcaya \"kiosque\" olarak geçti. Zamanla anlamı küçüldü: saraydaki bahçe köşkünden sokak köşesindeki gazete büfesine!"
+    "story": "Osmanlı bahçelerindeki zarif, açık köşkler Avrupalıları büyüledi ve Fransızcaya \"kiosque\" olarak geçti. Zamanla anlamı küçüldü: saraydaki bahçe köşkünden sokak köşesindeki gazete büfesine!",
+    "root": {
+      "form": "kōšk",
+      "lang": "Orta Farsça",
+      "meaning": "saray, kasır, köşk",
+      "note": "Kelime Orta Farsçada büyük, süslü yapıları anlatıyordu. Daha eski İranca kökü kesin değildir. Türkçede bahçe içindeki zarif yapılara, Avrupa'da ise sokak büfelerine dönüşmesi, kelimenin küçülerek yolculuk ettiğini gösterir."
+    }
   },
   {
     "id": "en-berserk",
     "word": "berserk",
     "lang": "en",
+    "pos": "sıfat",
     "meaning": "Çılgına dönmüş, gözü dönmüş.",
     "path": [
       "Eski İskandinavca berserkr",
       "İngilizce berserk (19. yy)"
     ],
-    "story": "İskandinav sagalarında savaşta kendinden geçen korkunç savaşçılardır. Adın en yaygın açıklaması \"ayı gömlekli\" (ber + serkr) olmasıdır; yani ayı postu giyen savaşçılar."
+    "story": "İskandinav sagalarında savaşta kendinden geçen korkunç savaşçılardır. Adın en yaygın açıklaması \"ayı gömlekli\" (ber + serkr) olmasıdır; yani ayı postu giyen savaşçılar.",
+    "root": {
+      "form": "bjǫrn + serkr",
+      "lang": "Eski İskandinavca",
+      "meaning": "ayı + gömlek",
+      "note": "Ayının Germen dillerindeki adı (bear, Bär, bjǫrn) Hint-Avrupa *bʰer- \"kahverengi, parlak\" kökünden gelir. Kuzey halkları ayının asıl adını söylemekten korktukları için ona \"kahverengi olan\" diyorlardı; yani ayının bugünkü adı bir lakaptır. Berserk kelimesinin \"çıplak (berr) gömlekli\", yani zırhsız savaşan anlamına geldiği de öne sürülür."
+    }
   },
   {
     "id": "en-coffee",
     "word": "coffee",
     "lang": "en",
+    "pos": "isim",
     "meaning": "Kahve.",
     "path": [
       "Arapça qahwa",
@@ -408,47 +640,75 @@
       "Felemenkçe koffie",
       "İngilizce coffee"
     ],
-    "story": "İngilizceye 1590'larda girdi. Arapça kelime Türkçe \"kahve\" üzerinden Avrupa'ya ulaştı; İngilizce biçim büyük olasılıkla Felemenkçe \"koffie\" aracılığıyla geldi."
+    "story": "İngilizceye 1590'larda girdi. Arapça kelime Türkçe \"kahve\" üzerinden Avrupa'ya ulaştı; İngilizce biçim büyük olasılıkla Felemenkçe \"koffie\" aracılığıyla geldi.",
+    "root": {
+      "form": "qahwa",
+      "lang": "Arapça",
+      "meaning": "muhtemelen \"iştahı kesen\"",
+      "note": "Arap sözlükçüleri kelimeyi \"iştahsız olmak, bir şeyden el çekmek\" anlamlı bir fiile bağlar; kelime önceleri şarap için kullanılmıştı. İngilizceye 16. yüzyılın sonunda girdi; bugünkü coffee biçimi Felemenkçe koffie ile yerleşti. Etiyopya'daki Kaffa bölgesi açıklaması ise genellikle kabul görmez."
+    }
   },
   {
     "id": "de-kindergarten",
     "word": "Kindergarten",
     "lang": "de",
+    "pos": "isim",
     "meaning": "Anaokulu.",
     "path": [
       "Kinder (çocuklar) + Garten (bahçe)",
       "Fröbel (1840)",
       "Dünya dilleri"
     ],
-    "story": "Pedagog Friedrich Fröbel 1840'ta kurduğu okula bu adı verdi: çocuklar, bahçıvanın özenle büyüttüğü bitkiler gibi yetişmeliydi. İngilizce dahil pek çok dile çevrilmeden geçti."
+    "story": "Pedagog Friedrich Fröbel 1840'ta kurduğu okula bu adı verdi: çocuklar, bahçıvanın özenle büyüttüğü bitkiler gibi yetişmeliydi. İngilizce dahil pek çok dile çevrilmeden geçti.",
+    "root": {
+      "form": "*ǵenh₁- + *gʰer-",
+      "lang": "Hint-Avrupa ana dili",
+      "meaning": "\"doğurmak\" + \"çevirmek, kuşatmak\"",
+      "note": "Kind (\"çocuk\") \"doğurmak\" kökünden gelir; aynı kökten Latince genus, gen, genetik ve İngilizce kin (akraba) doğdu. Garten (\"bahçe\") ise \"etrafını çevirmek\" kökündendir; İngilizce garden ve yard, Latince hortus da bu ailedendir. Yani bahçe, aslında \"çevrili alan\"dır."
+    }
   },
   {
     "id": "de-handschuh",
     "word": "Handschuh",
     "lang": "de",
+    "pos": "isim",
     "meaning": "Eldiven.",
     "path": [
       "Hand (el) + Schuh (ayakkabı)",
       "Almanca Handschuh"
     ],
-    "story": "Almancada eldiven kelimenin tam anlamıyla \"el ayakkabısı\"dır. Almanca karmaşık kavramları gündelik kelimeleri birleştirerek anlatmayı çok sever."
+    "story": "Almancada eldiven kelimenin tam anlamıyla \"el ayakkabısı\"dır. Almanca karmaşık kavramları gündelik kelimeleri birleştirerek anlatmayı çok sever.",
+    "root": {
+      "form": "*handuz + *skōhaz",
+      "lang": "Ortak Germence",
+      "meaning": "\"el\" + \"ayakkabı\"",
+      "note": "Hand kelimesinin Gotçadaki \"yakalamak, ele geçirmek\" anlamlı bir fiille akraba olduğu, yani elin \"kavrayan\" olarak adlandırıldığı düşünülür; bu kesin değildir. Schuh ise muhtemelen \"örtmek\" anlamlı eski bir köke bağlanır: ayakkabı, ayağı örten şeydir. İngilizce hand ve shoe aynı kelimelerdir."
+    }
   },
   {
     "id": "de-schadenfreude",
     "word": "Schadenfreude",
     "lang": "de",
+    "pos": "isim",
     "meaning": "Başkasının talihsizliğinden duyulan sevinç.",
     "path": [
       "Schaden (zarar) + Freude (sevinç)",
       "Almanca Schadenfreude",
       "İngilizce Schadenfreude"
     ],
-    "story": "\"Zarar sevinci\" demektir. Bu duygu için tek kelimelik karşılığı olmayan İngilizce, kelimeyi olduğu gibi ödünç aldı. Türkçedeki \"oh olsun!\" duygusunun adıdır."
+    "story": "\"Zarar sevinci\" demektir. Bu duygu için tek kelimelik karşılığı olmayan İngilizce, kelimeyi olduğu gibi ödünç aldı. Türkçedeki \"oh olsun!\" duygusunun adıdır.",
+    "root": {
+      "form": "*preyH-",
+      "lang": "Hint-Avrupa ana dili",
+      "meaning": "sevmek, hoşlanmak",
+      "note": "Freude (\"sevinç\") bu \"sevmek\" kökünden gelir. Aynı kökten Almanca Freund (\"arkadaş\") ve frei (\"özgür\"), İngilizce friend ve free doğdu. \"Özgür\" kelimesinin ilk anlamı \"sevilenlere, ailenin içindekilere ait\" olandı; kölelerin aksine."
+    }
   },
   {
     "id": "de-kartoffel",
     "word": "Kartoffel",
     "lang": "de",
+    "pos": "isim",
     "meaning": "Patates.",
     "path": [
       "Latince terrae tuber",
@@ -456,91 +716,147 @@
       "Almanca Tartoffel",
       "Almanca Kartoffel"
     ],
-    "story": "Patates Avrupa'ya geldiğinde, toprak altında yetişen yumrusu trüf mantarına benzetildi ve İtalyanca \"tartufolo\" adını aldı. Almancada \"Tartoffel\" oldu, sonra ilk ses değişerek \"Kartoffel\"e dönüştü."
+    "story": "Patates Avrupa'ya geldiğinde, toprak altında yetişen yumrusu trüf mantarına benzetildi ve İtalyanca \"tartufolo\" adını aldı. Almancada \"Tartoffel\" oldu, sonra ilk ses değişerek \"Kartoffel\"e dönüştü.",
+    "root": {
+      "form": "terra + tuber",
+      "lang": "Latince",
+      "meaning": "\"toprak\" + \"yumru, şişlik\"",
+      "note": "terra, Hint-Avrupa *ters- \"kurumak\" kökünden gelir: toprak, \"kuru olan yer\"dir. İngilizce thirst ve Almanca Durst (\"susuzluk\") da aynı köktendir. tuber ise \"şişmek\" anlamlı bir köke dayanır; trüf mantarı ve patates bu \"topraktaki şişlik\" imgesini paylaşır."
+    }
   },
   {
     "id": "de-fernseher",
     "word": "Fernseher",
     "lang": "de",
+    "pos": "isim",
     "meaning": "Televizyon.",
     "path": [
       "fern (uzak) + sehen (görmek) + -er",
       "Almanca Fernseher"
     ],
-    "story": "\"Uzağı gören\" demektir. Yunanca \"tele\" (uzak) ve Latince \"visio\" (görme) birleşimi olan \"Television\" kelimesinin birebir Almanca çevirisidir (kalk). Telefon da Almancada bir zamanlar \"Fernsprecher\" (uzak konuşucu) diye anılırdı."
+    "story": "\"Uzağı gören\" demektir. Yunanca \"tele\" (uzak) ve Latince \"visio\" (görme) birleşimi olan \"Television\" kelimesinin birebir Almanca çevirisidir (kalk). Telefon da Almancada bir zamanlar \"Fernsprecher\" (uzak konuşucu) diye anılırdı.",
+    "root": {
+      "form": "*per- + *sekʷ-",
+      "lang": "Hint-Avrupa ana dili",
+      "meaning": "\"ileri, öte\" + \"takip etmek\"",
+      "note": "fern \"ileri, öte\" anlamlı kökten gelir; İngilizce far da aynı kelimedir. sehen \"görmek\" ise muhtemelen \"izlemek, takip etmek\" anlamlı bir köke dayanır; görmek, gözle bir şeyi izlemek olarak düşünülmüştür. İngilizce see ile aynı kelimedir."
+    }
   },
   {
     "id": "de-gluehbirne",
     "word": "Glühbirne",
     "lang": "de",
+    "pos": "isim",
     "meaning": "Ampul.",
     "path": [
       "glühen (kızmak, akkor olmak) + Birne (armut)",
       "Almanca Glühbirne"
     ],
-    "story": "Almancada ampul \"kızgın armut\"tur. Şekli armuda benzer ve içindeki tel akkor hâline gelerek ışık verir."
+    "story": "Almancada ampul \"kızgın armut\"tur. Şekli armuda benzer ve içindeki tel akkor hâline gelerek ışık verir.",
+    "root": {
+      "form": "*ǵʰel-",
+      "lang": "Hint-Avrupa ana dili",
+      "meaning": "parlamak; sarı, yeşil renk",
+      "note": "glühen (\"akkor hâlinde parlamak\") bu kökten gelir. Aynı kökten İngilizce glow (parıltı), gold (altın), yellow (sarı) ve Almanca gelb doğdu. Birne ise Latince pirum (armut) kelimesinden alınmıştır."
+    }
   },
   {
     "id": "de-gift",
     "word": "Gift",
     "lang": "de",
+    "pos": "isim",
     "meaning": "Zehir.",
     "path": [
       "Eski Yüksek Almanca gift (verilen şey)",
       "Almanca Gift"
     ],
-    "story": "Eskiden \"verilen şey, armağan\" anlamındaydı; İngilizce \"gift\" (hediye) ile aynı köktendir. Almancada \"verilen bir doz ilaç\" anlamı üzerinden \"zehir\"e kaydı. Yani bir İngiliz'e \"gift\" vermek iyidir, bir Alman'a vermek ise hiç değil!"
+    "story": "Eskiden \"verilen şey, armağan\" anlamındaydı; İngilizce \"gift\" (hediye) ile aynı köktendir. Almancada \"verilen bir doz ilaç\" anlamı üzerinden \"zehir\"e kaydı. Yani bir İngiliz'e \"gift\" vermek iyidir, bir Alman'a vermek ise hiç değil!",
+    "root": {
+      "form": "*gʰebʰ-",
+      "lang": "Hint-Avrupa ana dili",
+      "meaning": "vermek, almak",
+      "note": "Almanca geben ve İngilizce give (\"vermek\") bu köktendir. Gift, \"verilen şey\" demektir. Almancada aynı kökten gelen Mitgift (\"çeyiz\", gelinle birlikte verilen) kelimesi, eski \"armağan\" anlamını bugün de taşır."
+    }
   },
   {
     "id": "de-fernweh",
     "word": "Fernweh",
     "lang": "de",
+    "pos": "isim",
     "meaning": "Uzak yerlere gitme özlemi.",
     "path": [
       "fern (uzak) + Weh (acı)",
       "Heimweh örneğinden",
       "Almanca Fernweh"
     ],
-    "story": "\"Heimweh\" (sıla özlemi, \"ev acısı\") kelimesinin tersi olarak türetildi: \"uzak acısı\". Hiç görmediğin yerlere duyulan özlemdir."
+    "story": "\"Heimweh\" (sıla özlemi, \"ev acısı\") kelimesinin tersi olarak türetildi: \"uzak acısı\". Hiç görmediğin yerlere duyulan özlemdir.",
+    "root": {
+      "form": "*wai",
+      "lang": "Hint-Avrupa ana dili",
+      "meaning": "\"vay!\" (acı ünlemi)",
+      "note": "Weh (\"acı\") aslında bir çığlıktan, acı karşısında çıkan \"vay!\" ünleminden doğmuş bir kelimedir. İngilizce woe (\"keder\") ve Latince vae (\"vay hâline!\") aynı ünlemdir. Yani Fernweh, kelimenin tam anlamıyla \"uzaklar için ah çekmek\"tir."
+    }
   },
   {
     "id": "de-zeitgeist",
     "word": "Zeitgeist",
     "lang": "de",
+    "pos": "isim",
     "meaning": "Bir dönemin ruhu.",
     "path": [
       "Zeit (zaman) + Geist (ruh)",
       "Herder, Hegel (18.–19. yy)",
       "İngilizce zeitgeist"
     ],
-    "story": "Bir çağın düşünce ve duygu iklimini anlatır. 18. yüzyıl sonunda Herder gibi düşünürlerle şekillendi, Hegel felsefesiyle yaygınlaştı. Bugün İngilizcede de olduğu gibi kullanılır."
+    "story": "Bir çağın düşünce ve duygu iklimini anlatır. 18. yüzyıl sonunda Herder gibi düşünürlerle şekillendi, Hegel felsefesiyle yaygınlaştı. Bugün İngilizcede de olduğu gibi kullanılır.",
+    "root": {
+      "form": "*deh₂- + *ǵʰeys-",
+      "lang": "Hint-Avrupa ana dili",
+      "meaning": "\"bölmek, paylaştırmak\" + \"ürpermek, heyecanlanmak\"",
+      "note": "Zeit \"bölmek\" kökünden gelir: zaman, parçalara ayrılmış bir şey olarak düşünülmüştür; İngilizce time ve tide (gelgit) de bu ailedendir. Geist ise \"ürperti, heyecan\" anlamlı bir köke dayanır; İngilizce ghost (hayalet) ve aghast (dehşete düşmüş) ile akrabadır. Yani ruh, insanı ürperten şeydir."
+    }
   },
   {
     "id": "de-kummerspeck",
     "word": "Kummerspeck",
     "lang": "de",
+    "pos": "isim",
     "meaning": "Üzüntüden yemek yiyerek alınan kilolar.",
     "path": [
       "Kummer (keder) + Speck (domuz yağı)",
       "Almanca Kummerspeck"
     ],
-    "story": "Kelimesi kelimesine \"keder yağı\". Ayrılık acısıyla dondurma kutusuna sarılanların kazandığı fazlalıkların esprili adıdır."
+    "story": "Kelimesi kelimesine \"keder yağı\". Ayrılık acısıyla dondurma kutusuna sarılanların kazandığı fazlalıkların esprili adıdır.",
+    "root": {
+      "form": "kumber",
+      "lang": "Orta Aşağı Almanca",
+      "meaning": "enkaz, moloz, yük",
+      "note": "Kummer (\"keder\") önce \"yığın, moloz, yük\" anlamındaydı; dert, insanın üzerine yığılan bir ağırlık olarak görüldü. İngilizce encumber (\"yük olmak, engellemek\") kelimesiyle akraba olduğu düşünülür. Speck (\"domuz yağı\") ise İngilizce speck ile ilgisiz, eski bir Germen kelimesidir."
+    }
   },
   {
     "id": "de-handy",
     "word": "Handy",
     "lang": "de",
+    "pos": "isim",
     "meaning": "Cep telefonu.",
     "path": [
       "İngilizce handy (kullanışlı)",
       "Almanca Handy (1990'lar)"
     ],
-    "story": "İngilizce gibi görünür ama İngilizcede cep telefonuna \"handy\" denmez! Almanca konuşanların uydurduğu bir \"sahte İngilizce\" kelimedir. \"Hand\" (el) kelimesiyle bağlantı kurmak da kolaydır."
+    "story": "İngilizce gibi görünür ama İngilizcede cep telefonuna \"handy\" denmez! Almanca konuşanların uydurduğu bir \"sahte İngilizce\" kelimedir. \"Hand\" (el) kelimesiyle bağlantı kurmak da kolaydır.",
+    "root": {
+      "form": "hand",
+      "lang": "İngilizce",
+      "meaning": "el",
+      "note": "handy, İngilizce hand (\"el\") kelimesine -y eki getirilerek yapılmıştır: \"ele uygun, elde duran\". hand kelimesinin kendisinin \"kavramak, ele geçirmek\" anlamlı bir fiile bağlandığı düşünülür. Almanların cep telefonuna bu adı vermesi, \"elde taşınan\" fikrine çok uygun düştü."
+    }
   },
   {
     "id": "de-dolmetscher",
     "word": "Dolmetscher",
     "lang": "de",
+    "pos": "isim",
     "meaning": "Sözlü çevirmen.",
     "path": [
       "Eski Türkçe tılmaç",
@@ -548,24 +864,38 @@
       "Orta Yüksek Almanca tolmetsche",
       "Almanca Dolmetscher"
     ],
-    "story": "Kökü Türkçedir! Eski Türkçe \"tılmaç\" (çevirmen), Macarca ve Slav dilleri aracılığıyla Almancaya ulaştı. Türkçede bugün \"dilmaç\" olarak da bilinir."
+    "story": "Kökü Türkçedir! Eski Türkçe \"tılmaç\" (çevirmen), Macarca ve Slav dilleri aracılığıyla Almancaya ulaştı. Türkçede bugün \"dilmaç\" olarak da bilinir.",
+    "root": {
+      "form": "tıl + -maç",
+      "lang": "Eski Türkçe",
+      "meaning": "\"dil\" + yapan ya da ilgilenen",
+      "note": "Eski Türkçe tılmaç kelimesinin \"dil\" anlamındaki tıl (bugünkü dil) kelimesinden türediği düşünülür; yani çevirmen \"dil işini yapan\" kişidir. Kelime Macarca tolmács ve Slav dilleri üzerinden Almancaya geçti. Türkçe \"dilmaç\" ise aynı kelimenin bizde yaşayan hâlidir."
+    }
   },
   {
     "id": "de-ohrwurm",
     "word": "Ohrwurm",
     "lang": "de",
+    "pos": "isim",
     "meaning": "Kafaya takılıp çıkmayan şarkı.",
     "path": [
       "Ohr (kulak) + Wurm (kurt, solucan)",
       "Almanca Ohrwurm",
       "İngilizce earworm"
     ],
-    "story": "Kelimenin tam anlamı \"kulak kurdu\"dur. İngilizcedeki \"earworm\" bu Almanca kelimenin birebir çevirisidir."
+    "story": "Kelimenin tam anlamı \"kulak kurdu\"dur. İngilizcedeki \"earworm\" bu Almanca kelimenin birebir çevirisidir.",
+    "root": {
+      "form": "*h₂ṓws- + *wŕ̥mis",
+      "lang": "Hint-Avrupa ana dili",
+      "meaning": "\"kulak\" + \"kurt, solucan\"",
+      "note": "Ohr \"kulak\" kökünden gelir; İngilizce ear ve Latince auris (kulak) aynı köktendir. Wurm ise İngilizce worm ve Latince vermis ile aynı köktendir; vermicelli (tel şehriye, \"küçük solucanlar\") de buradan gelir. Eskiden Ohrwurm kulağa girdiğine inanılan kulağakaçan böceğinin adıydı."
+    }
   },
   {
     "id": "de-zucker",
     "word": "Zucker",
     "lang": "de",
+    "pos": "isim",
     "meaning": "Şeker.",
     "path": [
       "Sanskritçe śarkarā (çakıl, kum)",
@@ -574,47 +904,75 @@
       "İtalyanca zucchero",
       "Almanca Zucker"
     ],
-    "story": "Sanskritçede \"çakıl, kum taneleri\" anlamındaydı; şeker kristallerinin görünüşünden. Farsça \"şeker\" Türkçeye, Arapça \"sukkar\" ise İtalyanca üzerinden Almancaya geçti. Türkçe \"şeker\" ile Almanca \"Zucker\" kuzendir."
+    "story": "Sanskritçede \"çakıl, kum taneleri\" anlamındaydı; şeker kristallerinin görünüşünden. Farsça \"şeker\" Türkçeye, Arapça \"sukkar\" ise İtalyanca üzerinden Almancaya geçti. Türkçe \"şeker\" ile Almanca \"Zucker\" kuzendir.",
+    "root": {
+      "form": "śarkarā",
+      "lang": "Sanskritçe",
+      "meaning": "çakıl, kum tanesi",
+      "note": "Kelime önce çakıl ve kum taneleri için kullanılıyordu; kristal şeker de taneli göründüğü için bu adı aldı. Aynı Hint kaynağından İngilizce candy (şekerleme) de gelir: Sanskritçe khaṇḍa \"parça\", Arapça qand üzerinden."
+    }
   },
   {
     "id": "de-kitsch",
     "word": "Kitsch",
     "lang": "de",
+    "pos": "isim",
     "meaning": "Zevksiz, ucuz, abartılı sanat; kiç.",
     "path": [
       "Münih sanat piyasası (1860–70'ler)",
       "Almanca Kitsch",
       "Türkçe kiç"
     ],
-    "story": "İlk kez 19. yüzyılda Münih'teki sanatçı ve satıcılar arasında ucuz tablolar için kullanıldı. Kökeni kesin değil; en çok kabul gören görüş, \"sokaktaki çamuru sıvamak\" anlamındaki lehçe \"kitschen\" fiiliyle bağlantılı olduğudur."
+    "story": "İlk kez 19. yüzyılda Münih'teki sanatçı ve satıcılar arasında ucuz tablolar için kullanıldı. Kökeni kesin değil; en çok kabul gören görüş, \"sokaktaki çamuru sıvamak\" anlamındaki lehçe \"kitschen\" fiiliyle bağlantılı olduğudur.",
+    "root": {
+      "form": "kitschen",
+      "lang": "Güney Almanca ağızları",
+      "meaning": "muhtemelen \"çamuru sıvamak, toplamak\"",
+      "note": "En çok kabul gören görüşe göre kelime, sokaktaki çamuru kazıyıp toplamak ya da sıvamak anlamındaki bir ağız fiiline dayanır. Başka bir görüşe göre İngilizce sketch (\"taslak\") kelimesinin bozulmuş hâlidir. Kökeni bugün de tartışmalıdır."
+    }
   },
   {
     "id": "de-angst",
     "word": "Angst",
     "lang": "de",
+    "pos": "isim",
     "meaning": "Korku, kaygı.",
     "path": [
       "Hint-Avrupa *anĝh- (daraltmak)",
       "Eski Yüksek Almanca angust",
       "Almanca Angst"
     ],
-    "story": "\"Dar, sıkışık\" anlamına gelen eski bir kökten gelir; Almanca \"eng\" (dar) ve Latince \"angustus\" (dar) ile akrabadır. Kaygı, göğsün daraldığı his olarak adlandırılmıştır. Türkçedeki \"içim daraldı\" ifadesine ne kadar benziyor!"
+    "story": "\"Dar, sıkışık\" anlamına gelen eski bir kökten gelir; Almanca \"eng\" (dar) ve Latince \"angustus\" (dar) ile akrabadır. Kaygı, göğsün daraldığı his olarak adlandırılmıştır. Türkçedeki \"içim daraldı\" ifadesine ne kadar benziyor!",
+    "root": {
+      "form": "*h₂enǵʰ-",
+      "lang": "Hint-Avrupa ana dili",
+      "meaning": "sıkmak, daraltmak, boğmak",
+      "note": "Bu kökten Almanca eng (\"dar\"), Latince angustus (\"dar\") ve angina (boğaz ağrısı) doğdu. İngilizce anger (öfke) ve anxiety (kaygı) da aynı ailedendir. Korku, öfke ve kaygı, bu dillerde hep \"boğazın sıkışması\" hissiyle adlandırılmıştır."
+    }
   },
   {
     "id": "de-stinktier",
     "word": "Stinktier",
     "lang": "de",
+    "pos": "isim",
     "meaning": "Kokarca.",
     "path": [
       "stinken (kötü kokmak) + Tier (hayvan)",
       "Almanca Stinktier"
     ],
-    "story": "Kelimesi kelimesine \"kokan hayvan\". Türkçedeki \"kokarca\" da aynı mantıkla, \"kokmak\" fiilinden türetilmiştir. İki dil aynı hayvana aynı gözle bakmış!"
+    "story": "Kelimesi kelimesine \"kokan hayvan\". Türkçedeki \"kokarca\" da aynı mantıkla, \"kokmak\" fiilinden türetilmiştir. İki dil aynı hayvana aynı gözle bakmış!",
+    "root": {
+      "form": "*dʰewes-",
+      "lang": "Hint-Avrupa ana dili",
+      "meaning": "nefes almak, buhar, duman",
+      "note": "Tier (\"hayvan\") bu kökten gelir: hayvan \"nefes alan canlı\"dır. İngilizcede aynı kelime deer (geyik) oldu; anlamı \"hayvan\"dan tek bir türe daraldı. stinken ise Eski İngilizcede hem güzel hem kötü koku için kullanılan bir fiildi; olumsuz anlam zamanla ağır bastı."
+    }
   },
   {
     "id": "tr-pastirma",
     "word": "pastırma",
     "lang": "tr",
+    "pos": "isim",
     "meaning": "Tuzlanıp preslenerek kurutulan ve çemenle kaplanan et.",
     "path": [
       "Türkçe bas- + -tır- + -ma (bastırma)",
@@ -622,24 +980,38 @@
       "Rumence pastramă, Yidiş pastrame",
       "Amerikan İngilizcesi pastrami"
     ],
-    "story": "Adını yapılış biçiminden alır: et tuzlanıp ağırlık altında \"bastırılarak\" suyu çıkarılır. Kelime Balkanlara ve Doğu Avrupa'ya yayıldı; Romanya'dan göç eden Yahudilerle New York'a ulaştı ve orada \"pastrami\" adıyla ünlü sandviçlere girdi. Yani Amerikan şarküterisinin yıldızı aslında Türkçe bir fiilden doğmuştur."
+    "story": "Adını yapılış biçiminden alır: et tuzlanıp ağırlık altında \"bastırılarak\" suyu çıkarılır. Kelime Balkanlara ve Doğu Avrupa'ya yayıldı; Romanya'dan göç eden Yahudilerle New York'a ulaştı ve orada \"pastrami\" adıyla ünlü sandviçlere girdi. Yani Amerikan şarküterisinin yıldızı aslında Türkçe bir fiilden doğmuştur.",
+    "root": {
+      "form": "bas-",
+      "lang": "Eski Türkçe",
+      "meaning": "bastırmak, üzerine çökmek, ezmek",
+      "note": "bas- en eski Türkçe metinlerde \"üzerine çökmek, baskı uygulamak, ezmek\" ve \"baskın yapmak\" anlamlarıyla geçer. Baskı, baskın, basamak, basınç ve basık hep bu köktendir. Pastırmanın adı da bu fiilin -tır- (ettirgen) ve -ma ekleriyle yapılmış hâlidir: \"bastırılmış (et)\"."
+    }
   },
   {
     "id": "tr-turkuaz",
     "word": "turkuaz",
     "lang": "tr",
+    "pos": "isim",
     "meaning": "Mavi-yeşil renkli değerli taş; bu taşın rengi.",
     "path": [
       "Eski Fransızca turqueise (Türk taşı)",
       "Fransızca turquoise",
       "Türkçe turkuaz"
     ],
-    "story": "Fransızca \"Türk'e ait (taş)\" demektir. Taş aslında çoğunlukla İran'da çıkarılıyordu, fakat Avrupa'ya Türklerin yaşadığı topraklar üzerinden geldiği için bu adı aldı. Osmanlıcada bu taşa Farsça kökenli \"firuze\" denirdi; kelime Türkçeye Fransızca üzerinden adeta geri döndü."
+    "story": "Fransızca \"Türk'e ait (taş)\" demektir. Taş aslında çoğunlukla İran'da çıkarılıyordu, fakat Avrupa'ya Türklerin yaşadığı topraklar üzerinden geldiği için bu adı aldı. Osmanlıcada bu taşa Farsça kökenli \"firuze\" denirdi; kelime Türkçeye Fransızca üzerinden adeta geri döndü.",
+    "root": {
+      "form": "türk",
+      "lang": "Eski Türkçe",
+      "meaning": "yaygın açıklamaya göre \"güçlü, kuvvetli; olgun\"",
+      "note": "Türk adı Orhun yazıtlarında geçer. En yaygın açıklamaya göre \"güç, kuvvet\" ya da \"olgunluk çağı\" anlamına gelir; ama bu konuda dilciler arasında tam bir uzlaşma yoktur. Kesin olan, turkuaz kelimesinin bu halk adından türemiş olduğudur."
+    }
   },
   {
     "id": "tr-palavra",
     "word": "palavra",
     "lang": "tr",
+    "pos": "isim",
     "meaning": "Abartılı, boş ve gerçek dışı söz.",
     "path": [
       "Grekçe parabolē (karşılaştırma, benzetme)",
@@ -647,48 +1019,76 @@
       "İspanyolca/Portekizce palabra, palavra (söz)",
       "Türkçe palavra"
     ],
-    "story": "İspanyolca ve Portekizcede yalnızca \"söz, kelime\" anlamına gelir. Türkçeye muhtemelen Akdeniz limanlarının denizci dili aracılığıyla geçti ve yolda anlamı \"boş laf, yalan\" yönüne kaydı. Kökü Latince parabola'dır; matematikteki \"parabol\" ile akrabadır."
+    "story": "İspanyolca ve Portekizcede yalnızca \"söz, kelime\" anlamına gelir. Türkçeye muhtemelen Akdeniz limanlarının denizci dili aracılığıyla geçti ve yolda anlamı \"boş laf, yalan\" yönüne kaydı. Kökü Latince parabola'dır; matematikteki \"parabol\" ile akrabadır.",
+    "root": {
+      "form": "para + ballein",
+      "lang": "Eski Yunanca",
+      "meaning": "\"yanına\" + \"atmak\"",
+      "note": "parabolē, iki şeyi yan yana atmak, yani karşılaştırmak demekti. Aynı ballein (\"atmak\") fiilinden problem (\"öne atılan şey\"), sembol (\"bir araya atılan\") ve diabolos (\"araya atan, iftiracı\", yani şeytan) doğdu. Parabol, parabol anten ve palavra bu yüzden kardeştir."
+    }
   },
   {
     "id": "en-horde",
     "word": "horde",
     "lang": "en",
+    "pos": "isim",
     "meaning": "Kalabalık, düzensiz insan sürüsü; göçebe topluluk.",
     "path": [
       "Türkçe ordu / orda (karargâh, hükümdar çadırı)",
       "Lehçe horda",
       "İngilizce horde (16. yüzyıl)"
     ],
-    "story": "Türk ve Moğol dillerinde \"orda\" hükümdarın çadırı, karargâhı demekti; Altın Orda devleti de adını buradan alır. Kelime Lehçe üzerinden Avrupa dillerine geçerken başına bir h sesi aldı. İngilizcede anlamı zamanla \"saldırgan, düzensiz kalabalık\" oldu; Türkçedeki \"ordu\" kelimesiyle aynı kökü paylaşır."
+    "story": "Türk ve Moğol dillerinde \"orda\" hükümdarın çadırı, karargâhı demekti; Altın Orda devleti de adını buradan alır. Kelime Lehçe üzerinden Avrupa dillerine geçerken başına bir h sesi aldı. İngilizcede anlamı zamanla \"saldırgan, düzensiz kalabalık\" oldu; Türkçedeki \"ordu\" kelimesiyle aynı kökü paylaşır.",
+    "root": {
+      "form": "ordu / orda",
+      "lang": "Eski Türkçe",
+      "meaning": "hükümdarın karargâhı, saray çadırı",
+      "note": "Kelime önce kağanın oturduğu merkezi, sarayı anlatıyordu; ordu anlamı sonradan geldi. Aynı kelime Farsça üzerinden Hindistan'a da gitti: Urdu dilinin adı, \"ordu dili\" anlamındaki zabān-i urdū ifadesinden gelir. Daha eski kökü bilinmiyor."
+    }
   },
   {
     "id": "en-candidate",
     "word": "candidate",
     "lang": "en",
+    "pos": "isim",
     "meaning": "Aday.",
     "path": [
       "Latince candidus (parlak beyaz)",
       "Latince candidatus (beyaz giysili)",
       "İngilizce candidate (17. yüzyıl)"
     ],
-    "story": "Antik Roma'da bir göreve talip olanlar, tebeşirle ağartılmış bembeyaz togalar giyerek halkın arasında dolaşırdı. Bu yüzden onlara \"beyazlar giymiş\" anlamında candidatus denirdi. Aynı \"parlamak\" kökü, İngilizcedeki candle (mum) ve candid (açık sözlü) kelimelerinde de yaşar."
+    "story": "Antik Roma'da bir göreve talip olanlar, tebeşirle ağartılmış bembeyaz togalar giyerek halkın arasında dolaşırdı. Bu yüzden onlara \"beyazlar giymiş\" anlamında candidatus denirdi. Aynı \"parlamak\" kökü, İngilizcedeki candle (mum) ve candid (açık sözlü) kelimelerinde de yaşar.",
+    "root": {
+      "form": "*(s)kand-",
+      "lang": "Hint-Avrupa ana dili",
+      "meaning": "parlamak, ışıldamak",
+      "note": "Latince candere (\"parlamak, beyaz ışıkla yanmak\") bu köktendir. Aynı aileden candle (mum), incandescent (akkor) ve incendiary (yangın çıkaran) doğdu. Aday, kelimenin özünde \"parlayan, ışıl ışıl beyaz olan\"dır."
+    }
   },
   {
     "id": "de-maulwurf",
     "word": "Maulwurf",
     "lang": "de",
+    "pos": "isim",
     "meaning": "Köstebek.",
     "path": [
       "Eski Yüksek Almanca multwurf (toprak atan)",
       "Orta Yüksek Almanca moltwerf, mulwerf",
       "Almanca Maulwurf"
     ],
-    "story": "Kelime ilk bakışta \"ağız (Maul) ile atan\" gibi görünür, ama bu bir halk etimolojisidir. Asıl ilk parça, \"toprak\" anlamına gelen eski bir kelimeden (molt) gelir; yani köstebek \"toprak atan\" hayvandır. Bu eski kelime unutulunca konuşanlar onu tanıdık \"Maul\" ile değiştirdi."
+    "story": "Kelime ilk bakışta \"ağız (Maul) ile atan\" gibi görünür, ama bu bir halk etimolojisidir. Asıl ilk parça, \"toprak\" anlamına gelen eski bir kelimeden (molt) gelir; yani köstebek \"toprak atan\" hayvandır. Bu eski kelime unutulunca konuşanlar onu tanıdık \"Maul\" ile değiştirdi.",
+    "root": {
+      "form": "molta + werfen",
+      "lang": "Eski Yüksek Almanca",
+      "meaning": "\"toprak, toz\" + \"atmak\"",
+      "note": "molta \"toprak, toz\" anlamındaydı ve muhtemelen \"öğütmek, ufalamak\" anlamlı Hint-Avrupa *mel- köküne bağlanır; toprak \"ufalanmış şey\"dir. Aynı kökten Almanca Mehl (un), İngilizce meal ve mill (değirmen) doğdu. werfen (\"atmak\") ise \"çevirmek, döndürmek\" anlamlı bir köke dayanır."
+    }
   },
   {
     "id": "de-haengematte",
     "word": "Hängematte",
     "lang": "de",
+    "pos": "isim",
     "meaning": "Hamak.",
     "path": [
       "Taíno dili hamaca",
@@ -696,60 +1096,95 @@
       "Hollandaca hangmat",
       "Almanca Hängematte"
     ],
-    "story": "Hamak, Karayiplerdeki Taíno halkının sözcüğüdür ve İspanyollar aracılığıyla Avrupa'ya geldi. Hollandacada yabancı \"hamaca\", kulağa anlamlı gelen \"hangmat\" (asılı hasır) biçimine dönüştürüldü. Almanca da bunu \"asılı hasır\" diye benimsedi; yani kelime, anlamlı görünen bir halk etimolojisi kılığına girmiş bir Amerika yerlisi kelimesidir."
+    "story": "Hamak, Karayiplerdeki Taíno halkının sözcüğüdür ve İspanyollar aracılığıyla Avrupa'ya geldi. Hollandacada yabancı \"hamaca\", kulağa anlamlı gelen \"hangmat\" (asılı hasır) biçimine dönüştürüldü. Almanca da bunu \"asılı hasır\" diye benimsedi; yani kelime, anlamlı görünen bir halk etimolojisi kılığına girmiş bir Amerika yerlisi kelimesidir.",
+    "root": {
+      "form": "hamaca",
+      "lang": "Taíno (Karayip Arawak dili)",
+      "meaning": "hamak",
+      "note": "Kelime, Avrupalıların Karayipler'de ilk karşılaştığı yerli dillerinden birine aittir. Daha eski kökü bilinmiyor. Avrupa dillerine giren ilk Amerika yerlisi kelimelerinden biridir; kano (canoa) ve barbekü (barbacoa) de aynı kaynaktan gelir."
+    }
   },
   {
     "id": "tr-lahana",
     "word": "lahana",
     "lang": "tr",
+    "pos": "isim",
     "meaning": "Yaprakları sıkı baş oluşturan bir sebze.",
     "path": [
       "láchanon (Eski Yunanca, 'yeşillik, sebze')",
       "láchana (çoğul, 'sebzeler')",
       "lahana"
     ],
-    "story": "Kelime Yunancada tek bir bitkiyi değil, genel olarak yenebilen yeşillikleri ve sebzeleri anlatıyordu. Türkçeye çoğul biçimi 'láchana' ile geçti ve anlamı daralarak yalnızca bu sebzenin adı oldu. Yani lahana, adını bir zamanlar 'sebzeler' demek olan bir kelimeden alıyor."
+    "story": "Kelime Yunancada tek bir bitkiyi değil, genel olarak yenebilen yeşillikleri ve sebzeleri anlatıyordu. Türkçeye çoğul biçimi 'láchana' ile geçti ve anlamı daralarak yalnızca bu sebzenin adı oldu. Yani lahana, adını bir zamanlar 'sebzeler' demek olan bir kelimeden alıyor.",
+    "root": {
+      "form": "láchanon",
+      "lang": "Eski Yunanca",
+      "meaning": "bahçede yetişen sebze, yeşillik",
+      "note": "Kelimenin \"toprağı kazmak, bellemek\" anlamlı lachainein fiiline bağlı olduğu öne sürülür; yani lahana, \"kazılmış topraktan çıkan ot\"tur. Bu bağlantı muhtemel ama kesin değildir. Eski Yunanlar kelimeyi her türlü bahçe sebzesi için kullanırdı."
+    }
   },
   {
     "id": "tr-iskele",
     "word": "iskele",
     "lang": "tr",
+    "pos": "isim",
     "meaning": "Gemilerin yanaştığı yapı; inşaatta kurulan geçici platform.",
     "path": [
       "scala (Latince, 'merdiven')",
       "scala (İtalyanca)",
       "iskele"
     ],
-    "story": "Latince 'scala' merdiven demekti; denizcilikte gemiye inip binmek için kullanılan basamaklı yapı da bu adla anıldı. Türkçe söz başında 'sk-' ünsüz kümesini sevmediği için kelimenin başına bir 'i' eklendi. İngilizcedeki 'scale' (ölçek) ve 'escalator' (yürüyen merdiven) da aynı Latince köke uzanır."
+    "story": "Latince 'scala' merdiven demekti; denizcilikte gemiye inip binmek için kullanılan basamaklı yapı da bu adla anıldı. Türkçe söz başında 'sk-' ünsüz kümesini sevmediği için kelimenin başına bir 'i' eklendi. İngilizcedeki 'scale' (ölçek) ve 'escalator' (yürüyen merdiven) da aynı Latince köke uzanır.",
+    "root": {
+      "form": "scandere",
+      "lang": "Latince",
+      "meaning": "tırmanmak",
+      "note": "scala (\"merdiven\"), tırmanmak anlamındaki scandere fiilinden gelir; merdiven, tırmanılan şeydir. Aynı kökten escalate, eskalatör (yürüyen merdiven) ve İngilizce scale (ölçek, basamak) doğdu. İskeleler de gemiden karaya inen basamaklar olarak düşünülmüştür."
+    }
   },
   {
     "id": "tr-fener",
     "word": "fener",
     "lang": "tr",
+    "pos": "isim",
     "meaning": "İçinde ışık kaynağı bulunan, korunaklı aydınlatma aracı.",
     "path": [
       "phanós (Eski Yunanca, 'meşale, ışık')",
       "phanárion (Bizans Yunancası, 'küçük lamba')",
       "fener"
     ],
-    "story": "Kelime Yunanca 'ışık saçan' anlamındaki bir kökten gelir ve Bizans Yunancasında küçültme ekiyle 'phanárion' biçimini almıştır. Türkçeye denizcilik ve gündelik yaşam yoluyla geçti. İstanbul'daki Fener semti de adını eskiden orada bulunan bir fenerden alır."
+    "story": "Kelime Yunanca 'ışık saçan' anlamındaki bir kökten gelir ve Bizans Yunancasında küçültme ekiyle 'phanárion' biçimini almıştır. Türkçeye denizcilik ve gündelik yaşam yoluyla geçti. İstanbul'daki Fener semti de adını eskiden orada bulunan bir fenerden alır.",
+    "root": {
+      "form": "*bʰeh₂-",
+      "lang": "Hint-Avrupa ana dili",
+      "meaning": "parlamak, ışıldamak",
+      "note": "Bu kökten Yunanca phainein (\"göstermek, görünür kılmak\") ve phōs (\"ışık\") doğdu. Fenomen (\"görünen şey\"), fantazi (\"zihinde görünen\"), foton ve fotoğraf da aynı ailedendir. Fener, kelimenin özünde \"görünür kılan\"dır."
+    }
   },
   {
     "id": "en-sad",
     "word": "sad",
     "lang": "en",
+    "pos": "sıfat",
     "meaning": "Üzgün, kederli.",
     "path": [
       "sæd (Eski İngilizce, 'doymuş, bıkmış')",
       "sad (Orta İngilizce, 'ağırbaşlı, ciddi')",
       "sad"
     ],
-    "story": "Eski İngilizcede 'sæd' karnı tok, bir şeye doymuş ya da ondan bıkmış kişiyi anlatırdı; Latince 'satis' (yeterli) ile akrabadır. Zamanla 'yerleşik, ağırbaşlı, ciddi' anlamına kaydı. Ciddi ve ağır yüz ifadesinden de bugünkü 'üzgün' anlamı doğdu."
+    "story": "Eski İngilizcede 'sæd' karnı tok, bir şeye doymuş ya da ondan bıkmış kişiyi anlatırdı; Latince 'satis' (yeterli) ile akrabadır. Zamanla 'yerleşik, ağırbaşlı, ciddi' anlamına kaydı. Ciddi ve ağır yüz ifadesinden de bugünkü 'üzgün' anlamı doğdu.",
+    "root": {
+      "form": "*seh₂-",
+      "lang": "Hint-Avrupa ana dili",
+      "meaning": "doymak, tok olmak",
+      "note": "Aynı kökten Latince satis (\"yeterli\"), İngilizce satisfy (tatmin etmek) ve saturate (doyurmak), Almanca satt (\"tok\") doğdu. Eski İngilizce sæd \"doymuş, bıkmış\" demekti. Doymaktan bıkmaya, bıkkınlıktan kedere uzanan bir anlam yolculuğu."
+    }
   },
   {
     "id": "en-jeans",
     "word": "jeans",
     "lang": "en",
+    "pos": "isim",
     "meaning": "Kot pantolon.",
     "path": [
       "Genua (Latince, Cenova)",
@@ -757,30 +1192,623 @@
       "jean fustian (İngilizce, 'Cenova pamuklusu')",
       "jeans"
     ],
-    "story": "Kelime aslında bir şehir adıdır: İtalya'daki Cenova. Bu limandan gelen dayanıklı pamuklu kumaşa İngilizcede 'jean fustian', yani 'Cenova kumaşı' denirdi; zamanla yalnızca 'jean' kaldı. Bu kumaştan yapılan pantolonlar da 'jeans' adını aldı."
+    "story": "Kelime aslında bir şehir adıdır: İtalya'daki Cenova. Bu limandan gelen dayanıklı pamuklu kumaşa İngilizcede 'jean fustian', yani 'Cenova kumaşı' denirdi; zamanla yalnızca 'jean' kaldı. Bu kumaştan yapılan pantolonlar da 'jeans' adını aldı.",
+    "root": {
+      "form": "Genua",
+      "lang": "Latince (Ligurya kökenli olabilir)",
+      "meaning": "Cenova kentinin adı",
+      "note": "Cenova'nın adının kökeni kesin değildir. \"Diz\" ya da \"çene, ağız\" anlamlı eski bir köke bağlanıp \"koy, körfez ağzı\" anlamına geldiği öne sürülür. Kesin olan şu: jean kumaşı \"Gênes\" (Cenova), denim ise \"de Nîmes\" (Nîmes kentinden) adıyla anılırdı."
+    }
   },
   {
     "id": "de-hochzeit",
     "word": "Hochzeit",
     "lang": "de",
+    "pos": "isim",
     "meaning": "Düğün.",
     "path": [
       "hôhgezît (Eski Yüksek Almanca, 'yüksek zaman')",
       "hôchgezît (Orta Yüksek Almanca, 'bayram, şenlik')",
       "Hochzeit"
     ],
-    "story": "Kelime kelimesine 'yüksek zaman' demektir. Başlangıçta büyük dini bayramları ve her türlü önemli şenliği anlatırdı. Orta Çağ'da anlamı giderek daraldı ve yalnızca evlilik şenliği, yani düğün için kullanılır oldu."
+    "story": "Kelime kelimesine 'yüksek zaman' demektir. Başlangıçta büyük dini bayramları ve her türlü önemli şenliği anlatırdı. Orta Çağ'da anlamı giderek daraldı ve yalnızca evlilik şenliği, yani düğün için kullanılır oldu.",
+    "root": {
+      "form": "hôh + zît",
+      "lang": "Eski Yüksek Almanca",
+      "meaning": "\"yüksek\" + \"zaman\"",
+      "note": "Ortaçağda Hochzeit her türlü büyük bayram ve kutlama için kullanılıyordu; anlam zamanla yalnızca düğüne daraldı. Zeit \"bölmek, paylaştırmak\" kökünden gelir; İngilizce time ve tide ile akrabadır. Yani düğün, \"zamanın en yüksek noktası\"dır."
+    }
   },
   {
     "id": "de-elend",
     "word": "Elend",
     "lang": "de",
+    "pos": "isim",
     "meaning": "Sefalet, perişanlık.",
     "path": [
       "elilenti (Eski Yüksek Almanca, 'yabancı ülke, sürgün')",
       "ellende (Orta Yüksek Almanca)",
       "Elend"
     ],
-    "story": "Kelime 'başka' ve 'ülke' anlamındaki iki parçadan oluşur; ilk anlamı 'yabancı ülkede bulunmak, sürgün'dü. Yurdundan uzakta, korumasız yaşamanın getirdiği yoksulluk ve çaresizlik zamanla kelimenin asıl anlamı oldu. Böylece 'gurbet' sözcüğü 'sefalet' sözcüğüne dönüştü."
+    "story": "Kelime 'başka' ve 'ülke' anlamındaki iki parçadan oluşur; ilk anlamı 'yabancı ülkede bulunmak, sürgün'dü. Yurdundan uzakta, korumasız yaşamanın getirdiği yoksulluk ve çaresizlik zamanla kelimenin asıl anlamı oldu. Böylece 'gurbet' sözcüğü 'sefalet' sözcüğüne dönüştü.",
+    "root": {
+      "form": "*h₂élyos + land",
+      "lang": "Hint-Avrupa ana dili + Germence",
+      "meaning": "\"öteki, başka\" + \"ülke\"",
+      "note": "ali- \"başka, öteki\" kökünden Latince alius, Yunanca allos ve İngilizce else doğdu. Elend kelimesi \"başka ülkede olan\", yani sürgün, yabancı demekti. Yurdundan uzak düşmek o kadar büyük bir felaket sayıldı ki kelime zamanla \"sefalet\" anlamına geldi."
+    }
+  },
+  {
+    "id": "tr-konusmak",
+    "word": "konuşmak",
+    "lang": "tr",
+    "pos": "fiil",
+    "meaning": "Söz ile düşüncesini anlatmak, sohbet etmek.",
+    "path": [
+      "Eski Türkçe kon- (yerleşmek, konaklamak)",
+      "kon- + -uş- (birlikte yapma)",
+      "Türkçe konuşmak"
+    ],
+    "story": "Konuşmak, kelimenin özünde \"birlikte konaklamak\"tır. Göçebe hayatta yolcular aynı yerde konakladıklarında oturup sohbet ederdi; \"birlikte konmak\" zamanla \"sohbet etmek\" anlamını aldı. Konak, konuk ve konum kelimeleri de bu aileden gelir.",
+    "root": {
+      "form": "kon-",
+      "lang": "Eski Türkçe",
+      "meaning": "konmak, yere inmek, bir yerde yerleşmek",
+      "note": "kon- önce kuşların bir dala konması, yolcuların bir yerde gecelemesi için kullanılırdı. -uş- eki işin karşılıklı ya da birlikte yapıldığını gösterir: görüşmek, buluşmak, tanışmak gibi. Yani konuşmak, aynı ateşin başına konan insanların yaptığı şeydir; konuk (misafir) da \"konan kişi\"dir."
+    }
+  },
+  {
+    "id": "tr-calismak",
+    "word": "çalışmak",
+    "lang": "tr",
+    "pos": "fiil",
+    "meaning": "Bir iş için emek vermek, uğraşmak.",
+    "path": [
+      "Eski Türkçe çal- (vurmak)",
+      "çal- + -ış- (karşılıklılık)",
+      "Eski Türkçe çalış- (dövüşmek)",
+      "Türkçe çalışmak"
+    ],
+    "story": "Eski Türkçede çalışmak \"birbirine vurmak, dövüşmek, mücadele etmek\" demekti. Zamanla mücadele, bir işin üstesinden gelmek için harcanan çabaya dönüştü. Bugün masa başında çalışırken de bir anlamda işle güreşiyoruz.",
+    "root": {
+      "form": "çal-",
+      "lang": "Eski Türkçe",
+      "meaning": "vurmak, çarpmak",
+      "note": "çal- \"vurmak\" anlamı bugün de dilimizde: kapıyı çalmak, davul çalmak, saat çalmak hep bir şeye vurmaktır. Çalgı da vurularak ses çıkarılan alettir. -ış- eki eylemi karşılıklı yapar; çalış- böylece \"birbirine vurmak\" oldu."
+    }
+  },
+  {
+    "id": "tr-anlamak",
+    "word": "anlamak",
+    "lang": "tr",
+    "pos": "fiil",
+    "meaning": "Bir şeyin anlamını kavramak.",
+    "path": [
+      "Eski Türkçe aŋ (akıl, bilinç)",
+      "aŋ + -la-",
+      "Eski Türkçe aŋla-",
+      "Türkçe anlamak"
+    ],
+    "story": "Anlamak, \"aklına getirmek, bilincine varmak\"tır. Aynı kökten gelen anmak (hatırlamak) ve anı da bu fikri taşır: bir şeyi zihinde canlandırmak. Anlam ve anlatmak da aynı ailedendir.",
+    "root": {
+      "form": "aŋ",
+      "lang": "Eski Türkçe",
+      "meaning": "akıl, bilinç, idrak",
+      "note": "Eski Türkçede aŋ \"akıl, kavrayış\" anlamına gelen bir isimdi. -la- eki isimden fiil yapar: tuz-la-, baş-la- gibi. aŋ-la- da \"akla getirmek, kavramak\" oldu. Eski Türkçedeki \"ŋ\" sesi bugünkü Türkçede \"n\"ye dönüştü."
+    }
+  },
+  {
+    "id": "tr-barismak",
+    "word": "barışmak",
+    "lang": "tr",
+    "pos": "fiil",
+    "meaning": "Küslüğü veya kavgayı sona erdirip yeniden dost olmak.",
+    "path": [
+      "Eski Türkçe bar- (gitmek, varmak)",
+      "bar- + -ış-",
+      "Türkçe barışmak"
+    ],
+    "story": "Barışmak, kelimenin özünde \"birbirine varmak, karşılıklı gidip gelmek\"tir. Küs olan iki kişi birbirinin kapısına gidip gelmeye başlayınca barışmış olur. İnsanlar arasındaki yol açılınca barış gelir.",
+    "root": {
+      "form": "bar-",
+      "lang": "Eski Türkçe",
+      "meaning": "gitmek, varmak",
+      "note": "Eski Türkçe bar- bugün \"varmak\" olarak yaşar; b sesi zamanla v'ye döndü. Varış, varlık ve varmak aynı köktendir. -ış- eki karşılıklılık katar: bar-ış-, \"karşılıklı gidip gelmek\". Barış kelimesinin bu kökle bağı çoğu dilci tarafından kabul edilir."
+    }
+  },
+  {
+    "id": "tr-ogrenmek",
+    "word": "öğrenmek",
+    "lang": "tr",
+    "pos": "fiil",
+    "meaning": "Bir bilgiyi ya da beceriyi edinmek.",
+    "path": [
+      "Eski Türkçe ög (akıl, zihin)",
+      "ög + -ren-",
+      "Eski Türkçe ögren-",
+      "Türkçe öğrenmek"
+    ],
+    "story": "Öğrenmek, \"aklına yerleştirmek, kendi zihnine almak\" demektir. Öğretmek aynı işi başkası için yapmaktır; öğüt de akla verilen sözdür. Hepsi Eski Türkçedeki \"akıl\" kelimesine dayanır.",
+    "root": {
+      "form": "ög",
+      "lang": "Eski Türkçe",
+      "meaning": "akıl, zihin, düşünce",
+      "note": "Eski Türkçede ög \"akıl, zihin\" anlamındaydı. Ögren- bu isimden dönüşlü bir fiil olarak türedi: bir şeyi kendi aklına almak. Öğüt (\"akla verilen söz\"), öğretmen ve öğrenci de bu kökten gelir."
+    }
+  },
+  {
+    "id": "tr-guzel",
+    "word": "güzel",
+    "lang": "tr",
+    "pos": "sıfat",
+    "meaning": "Göze ve gönle hoş gelen.",
+    "path": [
+      "Eski Türkçe köz (göz)",
+      "köz + -el",
+      "Eski Türkçe közel",
+      "Türkçe güzel"
+    ],
+    "story": "Güzel kelimesinin içinde göz saklıdır: en yaygın açıklamaya göre \"göze hoş gelen, göze ait\" anlamındaki bir türetmedir. Türkçede güzellik, öncelikle gözün gördüğü şeydir. Bu açıklama yaygın kabul görür, ama tartışmasız değildir.",
+    "root": {
+      "form": "köz",
+      "lang": "Eski Türkçe",
+      "meaning": "göz",
+      "note": "Eski Türkçede göz köz biçimindeydi. Kelime başındaki k'nin g'ye dönüşmesi Oğuz Türkçesinin bilinen bir özelliğidir: köz > göz, kök > gök. -el eki ise sıfat yapan eski bir ektir; aynı ek \"özel\" kelimesinde de görülür."
+    }
+  },
+  {
+    "id": "tr-yavas",
+    "word": "yavaş",
+    "lang": "tr",
+    "pos": "sıfat",
+    "meaning": "Hızlı olmayan, ağır.",
+    "path": [
+      "Eski Türkçe yavaş (uysal, yumuşak huylu)",
+      "Türkçe yavaş"
+    ],
+    "story": "Eski Türkçede yavaş \"uysal, munis, yumuşak huylu\" demekti; davranışı anlatıyordu, hızı değil. Sakin huylu biri acele etmez; anlam zamanla bu yüzden \"ağır, hızlı olmayan\"a kaydı. \"Yavaş ol\" derken hâlâ hem \"sakin ol\" hem \"acele etme\" deriz.",
+    "root": {
+      "form": "yavaş",
+      "lang": "Eski Türkçe",
+      "meaning": "uysal, munis, yumuşak huylu",
+      "note": "Kelime Eski Türkçe metinlerde insan ve hayvan huyunu anlatmak için kullanılırdı: yavaş bir at, ürkmeyen, uysal attır. Daha eski kökü bilinmiyor. Bazı Türk dillerinde hâlâ \"uysal, sessiz\" anlamı ağır basar."
+    }
+  },
+  {
+    "id": "tr-zengin",
+    "word": "zengin",
+    "lang": "tr",
+    "pos": "sıfat",
+    "meaning": "Çok parası ve malı olan, varlıklı.",
+    "path": [
+      "Farsça sang (taş)",
+      "Farsça sangīn (ağır)",
+      "Türkçe zengin"
+    ],
+    "story": "Zengin aslında \"ağır\" demektir. Farsça sangīn önce \"taş gibi ağır\", sonra \"değerli, saygın\" anlamına geldi; Türkçede \"çok malı olan\" oldu. Cebi ağır olan, zengindir.",
+    "root": {
+      "form": "sang",
+      "lang": "Farsça",
+      "meaning": "taş",
+      "note": "Farsça sang \"taş\" demektir; -īn eki \"-li, -den yapılmış\" anlamı katar. sangīn önce \"taştan, taş gibi ağır\" demekti. Türkçeye geçerken s sesi z'ye döndü. Farsçada \"sengin\" bugün de \"ağır, ağırbaşlı\" anlamında kullanılır."
+    }
+  },
+  {
+    "id": "tr-temiz",
+    "word": "temiz",
+    "lang": "tr",
+    "pos": "sıfat",
+    "meaning": "Kirli olmayan, pak.",
+    "path": [
+      "Arapça m-y-z (ayırmak)",
+      "Arapça tamyīz (ayırt etme)",
+      "Türkçe temiz"
+    ],
+    "story": "Temiz, Arapçada \"ayırt etme, iyiyi kötüden ayırma\" anlamındaki tamyīz kelimesinden gelir. Türkçede anlam \"ayıklanmış, yabancı maddelerden ayrılmış\" → \"pak, kirsiz\" diye kaydı. Bir şeyi temizlemek, onu kirinden ayırmaktır.",
+    "root": {
+      "form": "m-y-z",
+      "lang": "Arapça (Sami kökü)",
+      "meaning": "ayırmak, ayırt etmek",
+      "note": "Bu kökten mümeyyiz (\"ayırt edici\", eskiden sınavda not veren öğretmen) ve temyiz (\"iyiyi kötüden ayırma\"; Yargıtay'a başvurma) kelimeleri de gelir. Yani temiz, temyiz ve mümeyyiz kardeştir. Arapçada \"temiz\" anlamı yoktur; bu anlam Türkçede gelişmiştir."
+    }
+  },
+  {
+    "id": "tr-bos",
+    "word": "boş",
+    "lang": "tr",
+    "pos": "sıfat",
+    "meaning": "İçinde bir şey bulunmayan.",
+    "path": [
+      "Eski Türkçe boş (serbest, bağı çözülmüş)",
+      "Türkçe boş"
+    ],
+    "story": "Eski Türkçede boş \"serbest, salıverilmiş, bağlı olmayan\" demekti. Bağı çözülen hayvan \"boş\"tu; boşanmak da bir bağdan serbest kalmaktır. Anlam zamanla \"içi dolu olmayan\"a genişledi.",
+    "root": {
+      "form": "boş",
+      "lang": "Eski Türkçe",
+      "meaning": "serbest, bağsız, salıverilmiş",
+      "note": "Kelime Eski Türkçede özgürlüğü anlatıyordu: boş kalmak, serbest kalmak demekti. Boşanmak (evlilik bağından serbest kalmak), boşaltmak ve boşluk bu kökten türedi. \"Boş vermek\" deyimi de eski \"salıvermek\" anlamını taşır."
+    }
+  },
+  {
+    "id": "en-understand",
+    "word": "understand",
+    "lang": "en",
+    "pos": "fiil",
+    "meaning": "Anlamak.",
+    "path": [
+      "Eski İngilizce under (arasında) + standan (durmak)",
+      "Eski İngilizce understandan",
+      "İngilizce understand"
+    ],
+    "story": "Understand \"altında durmak\" gibi görünür, ama Eski İngilizcede under burada \"arasında, ortasında\" anlamındaydı. Yani anlamak, bir konunun \"içinde, ortasında durmak\"tır. Almanca verstehen de benzer bir imgeyle kurulmuştur.",
+    "root": {
+      "form": "*n̥dʰér-",
+      "lang": "Hint-Avrupa ana dili",
+      "meaning": "aşağıda; arasında",
+      "note": "Latince infra (\"altında\"; kızılötesi anlamındaki infrared kelimesinde de geçer) bu köktendir. İngilizce under hem \"altında\" hem \"arasında\" anlamlarını taşıyordu; \"arasında\" anlamı bugün yalnızca understand gibi kalıplaşmış kelimelerde yaşar. stand ise \"durmak\" anlamlı çok eski bir köktendir."
+    }
+  },
+  {
+    "id": "en-bless",
+    "word": "bless",
+    "lang": "en",
+    "pos": "fiil",
+    "meaning": "Kutsamak, hayır dua etmek.",
+    "path": [
+      "Eski İngilizce blōd (kan)",
+      "Eski İngilizce bletsian (kanla işaretlemek)",
+      "İngilizce bless"
+    ],
+    "story": "Bless kelimesinin içinde kan vardır. Eski İngilizce bletsian, Hristiyanlık öncesi dönemde muhtemelen \"kurban kanıyla işaretlemek, kutsamak\" demekti. Hristiyanlıkla birlikte anlam \"kutsamak, hayır dua etmek\"e dönüştü.",
+    "root": {
+      "form": "blōd",
+      "lang": "Eski İngilizce",
+      "meaning": "kan",
+      "note": "blōd bugünkü İngilizce blood ve Almanca Blut ile aynı kelimedir. bletsian bu kelimeden türetilmiş bir fiildi. Kanla kutsama, eski Germen kurban törenlerinden kalma bir uygulamaydı; kelime bu dönemin bilinen az sayıdaki izlerinden biridir."
+    }
+  },
+  {
+    "id": "en-worry",
+    "word": "worry",
+    "lang": "en",
+    "pos": "fiil",
+    "meaning": "Endişelenmek, kaygılanmak.",
+    "path": [
+      "Eski İngilizce wyrgan (boğmak, boğazlamak)",
+      "Orta İngilizce worien",
+      "İngilizce worry"
+    ],
+    "story": "Worry ilk başta \"boğazından tutup boğmak\" demekti; kurtların koyunları boğazlaması bu kelimeyle anlatılırdı. Anlam zamanla \"rahatsız etmek, eziyet etmek\", sonra 19. yüzyılda \"kaygılanmak\" oldu. Kaygı, insanı içten içe boğan şeydir.",
+    "root": {
+      "form": "*wergʰ-",
+      "lang": "Hint-Avrupa ana dili",
+      "meaning": "çevirmek, sıkmak, boğmak",
+      "note": "Bu kök bir şeyi döndürerek sıkma fikrini taşır. Almanca würgen (\"boğmak\") aynı köktendir. Bugün İngilizcede bir köpeğin bir şeyi dişleriyle sarsması için hâlâ \"worry\" denir; bu, kelimenin eski fiziksel anlamının izidir."
+    }
+  },
+  {
+    "id": "en-starve",
+    "word": "starve",
+    "lang": "en",
+    "pos": "fiil",
+    "meaning": "Açlıktan ölmek; çok acıkmak.",
+    "path": [
+      "Eski İngilizce steorfan (ölmek)",
+      "Orta İngilizce sterven",
+      "İngilizce starve"
+    ],
+    "story": "Eski İngilizcede steorfan sadece \"ölmek\" demekti; açlıkla bir ilgisi yoktu. Anlam önce \"yavaş yavaş ölmek\", sonra \"açlıktan ölmek\" diye daraldı. Bugün \"I'm starving\" derken aslında \"ölüyorum\" demiş oluruz.",
+    "root": {
+      "form": "*sterbaną",
+      "lang": "Ortak Germence",
+      "meaning": "ölmek; muhtemelen \"katılaşmak\"",
+      "note": "Almanca sterben (\"ölmek\") aynı kelimedir; Almancada genel anlam korunurken İngilizcede daraldı. Kökün \"katılaşmak, kaskatı kesilmek\" anlamlı Hint-Avrupa *ster- köküne bağlandığı öne sürülür; ölüm, bedenin kaskatı kesilmesidir. Bu bağlantı kesin değildir."
+    }
+  },
+  {
+    "id": "en-decide",
+    "word": "decide",
+    "lang": "en",
+    "pos": "fiil",
+    "meaning": "Karar vermek.",
+    "path": [
+      "Latince de- (ayrı) + caedere (kesmek)",
+      "Latince decidere",
+      "Fransızca décider",
+      "İngilizce decide"
+    ],
+    "story": "Decide \"kesip ayırmak\" demektir. Karar vermek, seçenekleri kesip birini ayırmaktır; Türkçedeki \"kesin karar\" ve \"kestirip atmak\" da aynı imgeyi taşır. Almancada da \"entscheiden\" (ayırmak) benzer bir mantıkla kurulmuştur.",
+    "root": {
+      "form": "caedere",
+      "lang": "Latince",
+      "meaning": "kesmek, vurmak, öldürmek",
+      "note": "caedere fiilinden \"öldürme\" anlamlı -cide eki doğdu: homicide (adam öldürme), suicide (intihar), pesticide (böcek öldürücü). Aynı kökten precise (\"önden kesilmiş\", yani tam) ve concise (\"kısa kesilmiş\") da gelir. Karar vermek ile öldürmek kelime ailesinde kuzendir."
+    }
+  },
+  {
+    "id": "en-awful",
+    "word": "awful",
+    "lang": "en",
+    "pos": "sıfat",
+    "meaning": "Berbat, korkunç.",
+    "path": [
+      "Eski İskandinavca agi (korku)",
+      "Orta İngilizce aw(e) + -ful",
+      "İngilizce awful"
+    ],
+    "story": "Awful kelimesi \"huşu dolu\" (awe-full) demektir ve önceleri Tanrı ya da kutsal şeyler için, yani bir övgü olarak kullanılıyordu. Zamanla \"korku uyandıran\", sonra \"çok kötü\" anlamına geldi. Aynı kökten gelen awesome ise tersine, \"harika\" oldu.",
+    "root": {
+      "form": "agi",
+      "lang": "Eski İskandinavca",
+      "meaning": "korku, dehşet",
+      "note": "awe kelimesi İngilizceye Viking döneminde İskandinav dillerinden geçti. Eski İngilizcede de ege (\"korku\") vardı. Kelime önce saf korkuyu, sonra korkuyla karışık saygıyı (huşu) anlatır oldu."
+    }
+  },
+  {
+    "id": "en-naughty",
+    "word": "naughty",
+    "lang": "en",
+    "pos": "sıfat",
+    "meaning": "Yaramaz.",
+    "path": [
+      "Eski İngilizce nā (hiç) + wiht (şey)",
+      "naught (hiçbir şey)",
+      "İngilizce naughty"
+    ],
+    "story": "Naughty önce \"hiçbir şeyi olmayan, yoksul\" demekti. Anlam \"değersiz\", sonra \"kötü, ahlaksız\" diye kaydı; bugün çoğunlukla çocuklar için hafif bir \"yaramaz\" anlamında kullanılır. Hiçlikten yaramazlığa uzanan bir yolculuk.",
+    "root": {
+      "form": "nā + wiht",
+      "lang": "Eski İngilizce",
+      "meaning": "\"hiç\" + \"şey, varlık\"",
+      "note": "naught \"hiçbir şey\" anlamına gelir; wiht ise \"şey, yaratık\" demekti ve bugünkü İngilizce wight (yaratık) ve whit (\"zerre\") kelimelerinde yaşar. nā-wiht zamanla nought / naught oldu. Aynı yapı İngilizce \"not\" kelimesinin de kaynağıdır."
+    }
+  },
+  {
+    "id": "en-glad",
+    "word": "glad",
+    "lang": "en",
+    "pos": "sıfat",
+    "meaning": "Memnun, sevinçli.",
+    "path": [
+      "Hint-Avrupa *ǵʰel- (parlamak)",
+      "Eski İngilizce glæd (parlak, neşeli)",
+      "İngilizce glad"
+    ],
+    "story": "Eski İngilizcede glæd önce \"parlak, ışıl ışıl\" demekti. Yüzü parlayan insan sevinçli insandır; anlam bu yüzden \"neşeli, memnun\"a kaydı. Türkçedeki \"yüzü güldü, yüzü aydınlandı\" ifadeleri de benzer bir imge kullanır.",
+    "root": {
+      "form": "*ǵʰel-",
+      "lang": "Hint-Avrupa ana dili",
+      "meaning": "parlamak; sarı, yeşil renk",
+      "note": "Bu kök ışığı ve parlak renkleri anlatır: gold (altın), yellow (sarı), glow (parıltı), glass (cam) ve Almanca glatt (\"pürüzsüz, parlak\") bu ailedendir. glad, parlaklık fikrini insan yüzüne taşıyan kelimedir."
+    }
+  },
+  {
+    "id": "en-smart",
+    "word": "smart",
+    "lang": "en",
+    "pos": "sıfat",
+    "meaning": "Zeki, akıllı; şık.",
+    "path": [
+      "Eski İngilizce smeortan (sızlamak, acımak)",
+      "Orta İngilizce smerte (acı veren, keskin)",
+      "İngilizce smart"
+    ],
+    "story": "Smart önce \"acı veren, sızlatan\" demekti; bir darbe ya da yara \"smart\" olabilirdi. Anlam \"keskin, sert\"e, sonra \"zihni keskin, zeki\"ye ve \"keskin görünüşlü, şık\"a kaydı. Bugün de İngilizcede yara için \"it smarts\" (sızlıyor) denir.",
+    "root": {
+      "form": "*smerd-",
+      "lang": "Hint-Avrupa ana dili (yeniden kurulmuş)",
+      "meaning": "acı vermek, ısırmak",
+      "note": "Almanca Schmerz (\"acı, ağrı\") bu köktendir. Latince mordere (\"ısırmak\") ile de akraba olduğu öne sürülür. Yani zekâ, kelimenin özünde \"ısıran, keskin\" bir şeydir."
+    }
+  },
+  {
+    "id": "en-happy",
+    "word": "happy",
+    "lang": "en",
+    "pos": "sıfat",
+    "meaning": "Mutlu.",
+    "path": [
+      "Eski İskandinavca happ (şans)",
+      "Orta İngilizce hap",
+      "hap + -y",
+      "İngilizce happy"
+    ],
+    "story": "Happy önce \"şanslı, talihli\" demekti. Mutluluk, şansın yaver gitmesi olarak düşünülürdü. Happen (olmak, gerçekleşmek) ve perhaps (belki, \"şans eseri\") aynı \"şans\" kelimesinden gelir.",
+    "root": {
+      "form": "happ",
+      "lang": "Eski İskandinavca",
+      "meaning": "şans, talih",
+      "note": "Kelime İngilizceye İskandinav dillerinden geçti. Pek çok dilde mutluluk şansla adlandırılır: Almanca Glück hem \"şans\" hem \"mutluluk\" demektir. mishap (aksilik, \"kötü şans\") da aynı köktendir."
+    }
+  },
+  {
+    "id": "de-bekommen",
+    "word": "bekommen",
+    "lang": "de",
+    "pos": "fiil",
+    "meaning": "Almak, elde etmek.",
+    "path": [
+      "Ortak Germence *bi-kweman",
+      "Eski Yüksek Almanca biqueman (gelmek, varmak)",
+      "Almanca bekommen"
+    ],
+    "story": "bekommen, kelimesi kelimesine \"birine gelmek\"tir: bir şey size gelir, yani onu alırsınız. İngilizcedeki become (olmak) aynı kelimedir, ama anlamı \"bir duruma gelmek\"e kaydı. Bu yüzden bir Alman \"I become a steak\" derse, aslında biftek istediğini söylemek ister!",
+    "root": {
+      "form": "*gʷem-",
+      "lang": "Hint-Avrupa ana dili",
+      "meaning": "gelmek, adım atmak",
+      "note": "kommen (\"gelmek\") ve İngilizce come bu köktendir; Latince venire (\"gelmek\") de aynı köke dayanır. be- öneki fiile \"birine, bir şeye doğru\" anlamı katar. Gelmek, almak ve olmak bu kelimede buluşur."
+    }
+  },
+  {
+    "id": "de-arbeiten",
+    "word": "arbeiten",
+    "lang": "de",
+    "pos": "fiil",
+    "meaning": "Çalışmak.",
+    "path": [
+      "Ortak Germence *arbaiþiz (zahmet, sıkıntı)",
+      "Eski Yüksek Almanca arabeit",
+      "Almanca arbeiten"
+    ],
+    "story": "Arbeit önce \"zahmet, eziyet, sıkıntı\" demekti. Ortaçağda ağır bedensel iş bir çile olarak görülürdü; kelime zamanla \"iş, emek\" anlamını kazandı. Türkçedeki \"zahmet\" ve \"emek\" kelimeleri de benzer şekilde hem işi hem acıyı anlatır.",
+    "root": {
+      "form": "*h₃erbʰ-",
+      "lang": "Hint-Avrupa ana dili",
+      "meaning": "statü değiştirmek; öksüz kalmak",
+      "note": "Bu kökten İngilizce orphan (yetim) ve Slav dillerindeki rab (\"köle\") doğdu; Çekçe robota, yani robot kelimesi de buradan gelir. Arbeit, robot ve orphan böylece akrabadır. İmge acıdır: yetim kalan çocuk başkasının yanında ağır işlere koşulurdu."
+    }
+  },
+  {
+    "id": "de-schenken",
+    "word": "schenken",
+    "lang": "de",
+    "pos": "fiil",
+    "meaning": "Hediye etmek.",
+    "path": [
+      "Ortak Germence *skankjaną (içki doldurmak)",
+      "Eski Yüksek Almanca skenken",
+      "Almanca schenken"
+    ],
+    "story": "schenken önce \"içki doldurmak, birine içki sunmak\" demekti. Konuğa içki ikram etmek bir armağan sayıldığı için anlam \"hediye etmek\"e genişledi. Almancada einschenken (\"doldurmak\") ve Schenke (\"meyhane\") kelimeleri eski anlamı bugün de taşır.",
+    "root": {
+      "form": "*skankjaną",
+      "lang": "Ortak Germence",
+      "meaning": "eğerek doldurmak, içki koymak",
+      "note": "Kelimenin \"eğik, çarpık\" anlamlı Schenkel (\"but, bacak\") ile akraba olduğu öne sürülür: içki, kap eğilerek doldurulur. Bu bağlantı kesin değildir. Eski Germen toplumlarında içki sunmak önemli bir saygı ve misafirlik töreniydi."
+    }
+  },
+  {
+    "id": "de-spazieren",
+    "word": "spazieren",
+    "lang": "de",
+    "pos": "fiil",
+    "meaning": "Gezinmek, yürüyüşe çıkmak.",
+    "path": [
+      "Latince spatium (alan, mesafe)",
+      "İtalyanca spaziare (dolaşmak, yayılmak)",
+      "Almanca spazieren"
+    ],
+    "story": "spazieren, Almancaya Ortaçağ sonlarında İtalyancadan geçti ve \"açık alanda dolaşmak\" demektir. Almancanın en sevilen etkinliklerinden biri olan Spaziergang (yürüyüş) bu fiilden doğdu. Yani Alman yürüyüşünün adı aslında İtalyandır.",
+    "root": {
+      "form": "spatium",
+      "lang": "Latince",
+      "meaning": "alan, açıklık, mesafe",
+      "note": "spatium, İngilizce space (uzay, boşluk) kelimesinin de kaynağıdır. Yürüyüş, kelimenin özünde \"geniş bir alana yayılmak\"tır. spatium'un daha eski kökü kesin değildir."
+    }
+  },
+  {
+    "id": "de-kaufen",
+    "word": "kaufen",
+    "lang": "de",
+    "pos": "fiil",
+    "meaning": "Satın almak.",
+    "path": [
+      "Latince caupo (meyhaneci, seyyar satıcı)",
+      "Ortak Germence *kaupōną",
+      "Almanca kaufen"
+    ],
+    "story": "kaufen, Germen dillerine Roma döneminde giren en eski Latince kelimelerden biridir. Romalı meyhaneciler ve seyyar satıcılar (caupo) Germen kabileleriyle ticaret yapıyordu; onların adı alışverişin adı oldu. İngilizce cheap (ucuz) da aynı kelimeden gelir!",
+    "root": {
+      "form": "caupo",
+      "lang": "Latince",
+      "meaning": "meyhaneci, küçük esnaf",
+      "note": "Eski İngilizce cēap \"alışveriş, pazar\" demekti; bugünkü cheap (\"ucuz\") anlamı \"iyi alışveriş\" ifadesinden doğdu. Kopenhag'ın Danca adı København da \"tüccarların limanı\"dır ve aynı köktendir. caupo'nun kendi kökeni belirsizdir."
+    }
+  },
+  {
+    "id": "de-schlecht",
+    "word": "schlecht",
+    "lang": "de",
+    "pos": "sıfat",
+    "meaning": "Kötü.",
+    "path": [
+      "Ortak Germence *slihtaz (düz, pürüzsüz)",
+      "Orta Yüksek Almanca sleht (düz, sade)",
+      "Almanca schlecht"
+    ],
+    "story": "schlecht önce \"düz, pürüzsüz, sade\" demekti. Anlam \"sade\" → \"basit\" → \"değersiz\" → \"kötü\" diye adım adım kaydı. Aynı kelimenin eski anlamı Almanca schlicht (\"sade\") ve İngilizce slight (\"hafif, önemsiz\") kelimelerinde yaşar.",
+    "root": {
+      "form": "*slihtaz",
+      "lang": "Ortak Germence",
+      "meaning": "düz, pürüzsüz",
+      "note": "Bu kelimenin \"düzlemek, okşamak\" anlamlı bir fiille ilişkili olduğu düşünülür. Almancada schlecht und recht (\"sade ve dürüst, idare eder\") deyimi eski \"sade\" anlamını hâlâ taşır. Sadelikten kötülüğe uzanan bir anlam düşüşü."
+    }
+  },
+  {
+    "id": "de-billig",
+    "word": "billig",
+    "lang": "de",
+    "pos": "sıfat",
+    "meaning": "Ucuz.",
+    "path": [
+      "Orta Yüksek Almanca billich (uygun, hakkaniyetli)",
+      "Almanca billig"
+    ],
+    "story": "billig önce \"uygun, makul, hakkaniyetli\" demekti; \"billiger Preis\" adil bir fiyattı. Adil fiyat, zamanla düşük fiyat anlamına geldi. Almancadaki billigen (\"onaylamak, uygun bulmak\") fiili eski anlamı bugün de taşır.",
+    "root": {
+      "form": "billich",
+      "lang": "Orta Yüksek Almanca",
+      "meaning": "uygun, doğru, adil",
+      "note": "Kelimenin \"doğru, hak\" anlamlı eski bir Germen kelimesine dayandığı düşünülür; bundan daha eski kökü kesin değildir. Hukuk dilindeki Billigkeit (\"hakkaniyet\") kelimesi ilk anlamı korur. Yani billig bir zamanlar ahlaki bir kelimeydi."
+    }
+  },
+  {
+    "id": "de-toll",
+    "word": "toll",
+    "lang": "de",
+    "pos": "sıfat",
+    "meaning": "Harika, süper.",
+    "path": [
+      "Ortak Germence *dulaz (aptal, sersem)",
+      "Orta Yüksek Almanca tol (deli, aptal)",
+      "Almanca toll"
+    ],
+    "story": "toll önce \"deli, aptal, çılgın\" demekti. \"Çılgınca\" anlamından \"inanılmaz, olağanüstü\"ye, oradan \"harika\"ya geçti. İngilizce dull (sıkıcı, ahmak) aynı kelimedir; iki dil aynı kökü zıt yönlere götürmüştür.",
+    "root": {
+      "form": "*dulaz",
+      "lang": "Ortak Germence",
+      "meaning": "sersem, bulanık zihinli",
+      "note": "Kökün \"toz, duman, bulanıklık\" anlamlı Hint-Avrupa *dʰew- köküyle ilişkili olduğu, yani zihni bulanık olanı anlattığı öne sürülür. Almanca Tollwut (\"kuduz\", \"deli öfke\") eski anlamı taşır. İngilizcedeki \"çılgın\" anlamlı kelimelerin \"harika\" anlamına kayması (crazy good) da benzer bir yoldur."
+    }
+  },
+  {
+    "id": "de-fertig",
+    "word": "fertig",
+    "lang": "de",
+    "pos": "sıfat",
+    "meaning": "Hazır; bitmiş.",
+    "path": [
+      "Eski Yüksek Almanca fart (yolculuk)",
+      "Eski Yüksek Almanca fertīg (yola hazır)",
+      "Almanca fertig"
+    ],
+    "story": "fertig, \"yolculuğa hazır\" demekti. Yola çıkmaya hazır olan, işini bitirmiş olandır; anlam bu yüzden \"hazır\" ve \"bitmiş\"e kaydı. Fahrt (\"yolculuk\"), fahren (\"araçla gitmek\") ve Gefahr (\"tehlike\") aynı köktendir.",
+    "root": {
+      "form": "*per-",
+      "lang": "Hint-Avrupa ana dili",
+      "meaning": "geçmek, karşıya geçmek, yolculuk etmek",
+      "note": "Bu kökten İngilizce fare (yol ücreti; welfare, farewell) ve ferry (feribot) doğdu. Latince portus (liman) ve experiri (denemek; experience, expert) de aynı köktendir; deneyim, \"yolculuk ederek kazanılan şey\"dir. Gefahr (\"tehlike\") yolculuğun riskini anlatır."
+    }
+  },
+  {
+    "id": "de-witzig",
+    "word": "witzig",
+    "lang": "de",
+    "pos": "sıfat",
+    "meaning": "Komik, esprili.",
+    "path": [
+      "Eski Yüksek Almanca wizzi (akıl, bilgi)",
+      "Almanca Witz (espri)",
+      "Almanca witzig"
+    ],
+    "story": "Witz önce \"akıl, zekâ, bilgi\" demekti; witzig ise \"akıllı, zeki\". Zekâ parıltısı nüktedanlık olarak görüldü ve kelime \"espri, şaka\" anlamına geldi. İngilizce wit (nükte, zekâ) aynı kelimedir ve iki anlamı birlikte taşır.",
+    "root": {
+      "form": "*weyd-",
+      "lang": "Hint-Avrupa ana dili",
+      "meaning": "görmek; bilmek",
+      "note": "Bu kökten Almanca wissen (\"bilmek\"), İngilizce wise (bilge), Latince videre (\"görmek\"; video) ve Yunanca idea doğdu. Bilmek, \"görmüş olmak\" olarak düşünülmüştür. Yani bir espri, kelimenin özünde bir \"görüş\"tür."
+    }
   }
 ]

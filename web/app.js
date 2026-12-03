@@ -64,10 +64,11 @@ function wordHTML(w, key) {
   return `
     <p class="date">${esc(formatDate(key))}</p>
     <article class="hero" style="--h:var(--${w.lang}-hero)">
-      <span class="chip">${FLAG[w.lang]}&nbsp; ${LABEL[w.lang]}</span>
+      <span class="chip">${FLAG[w.lang]}&nbsp; ${LABEL[w.lang]}${w.pos ? ` · ${esc(w.pos)}` : ''}</span>
       <h2 class="word">${esc(w.word)}</h2>
       <p class="meaning">${esc(w.meaning)}</p>
     </article>
+    ${w.root ? rootHTML(w.root, c) : ''}
     <section class="panel">
       <h3 class="section">Kökenin yolculuğu</h3>
       <ol class="path" style="--c:${c}">${w.path.map((p) => `<li>${esc(p)}</li>`).join('')}</ol>
@@ -75,6 +76,17 @@ function wordHTML(w, key) {
     <section class="panel">
       <h3 class="section">Hikâyesi</h3>
       <p class="story">${esc(w.story)}</p>
+    </section>`;
+}
+
+function rootHTML(r, c) {
+  return `
+    <section class="panel root" style="--c:${c}">
+      <h3 class="section">İlk kökü</h3>
+      <p class="root-form">${esc(r.form)}</p>
+      <p class="root-lang">${esc(r.lang)}</p>
+      <p class="root-meaning"><span>Anlamı</span>${esc(r.meaning)}</p>
+      <p class="root-note">${esc(r.note)}</p>
     </section>`;
 }
 

@@ -48,16 +48,23 @@ Derleme bulutta yapılır (10-20 dk); bitince verilen bağlantıyı/QR kodu tele
 
 ## Yeni kelime eklemek
 
-`data/words.json` dosyasına yeni bir nesne ekle ve doğrula:
+`data/words.json` dosyasına yeni bir nesne ekle ve doğrula. `pos` şunlardan biridir: isim, fiil, sıfat, zarf, ünlem. `root` kelimenin bilinen en eski kökünü ve anlamını açıklar:
 
 ```json
 {
   "id": "de-beispiel",
   "word": "Beispiel",
   "lang": "de",
+  "pos": "isim",
   "meaning": "Örnek.",
   "path": ["Orta Yüksek Almanca bīspel", "Almanca Beispiel"],
-  "story": "Kökenin hikâyesi…"
+  "story": "Kökenin hikâyesi…",
+  "root": {
+    "form": "spel",
+    "lang": "Eski Yüksek Almanca",
+    "meaning": "söz, anlatı",
+    "note": "Bilinen en eski kökün ayrıntılı açıklaması…"
+  }
 }
 ```
 
