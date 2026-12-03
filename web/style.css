@@ -142,26 +142,41 @@ main { max-width: 640px; margin: 0 auto; padding: 8px 20px 24px; }
 
 .story { font-size: 17px; line-height: 1.65; margin: 0; }
 
-/* İlk kök */
+/* Yolculuk ve köken */
+.lead { font-size: 15px; line-height: 1.5; color: var(--muted); margin: -4px 0 16px; }
+.journey li { color: var(--text); font-weight: 400; padding-bottom: 18px; }
+.journey li:last-child { font-weight: 400; }
+.j-head { display: block; font-size: 16px; line-height: 1.35; margin-bottom: 3px; }
+.j-head b { font-weight: 700; }
+.j-form { font-weight: 700; color: var(--c); overflow-wrap: anywhere; }
+.j-note { display: block; font-size: 15px; line-height: 1.55; color: var(--muted); }
+.journey li:last-child .j-note { color: var(--text); }
+
 .root { position: relative; overflow: hidden; }
 .root::before {
   content: ''; position: absolute; inset: 0 auto 0 0; width: 4px;
   background: linear-gradient(var(--c), color-mix(in oklab, var(--c) 30%, var(--accent)));
 }
-.root-form {
-  font-family: var(--display); font-size: clamp(26px, 8vw, 34px); font-weight: 800; letter-spacing: -.02em;
-  line-height: 1.15; margin: 0 0 4px; overflow-wrap: anywhere; color: var(--c);
+.q {
+  font-family: var(--display); font-size: 21px; font-weight: 800; letter-spacing: -.01em;
+  line-height: 1.3; margin: 0 0 12px;
 }
-.root-lang { font-size: 13px; font-weight: 600; color: var(--muted); margin: 0 0 14px; }
-.root-meaning {
-  font-size: 16px; font-weight: 600; line-height: 1.45; margin: 0 0 12px;
-  background: var(--surface-2); border-radius: 12px; padding: 10px 12px;
+.root-form-inline { color: var(--c); overflow-wrap: anywhere; }
+.expl { margin: 0; padding: 0; list-style: none; counter-reset: e; }
+.expl li {
+  position: relative; counter-increment: e; font-size: 16px; line-height: 1.6;
+  background: var(--surface-2); border-radius: 14px; padding: 12px 14px 12px 46px; margin-bottom: 10px;
 }
-.root-meaning span {
-  display: block; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
-  color: var(--muted); margin-bottom: 2px;
+.expl li:last-child { margin-bottom: 0; }
+.expl li::before {
+  content: counter(e); position: absolute; left: 12px; top: 12px; width: 24px; height: 24px; border-radius: 50%;
+  display: grid; place-items: center; font-size: 13px; font-weight: 800; color: #fff; background: var(--c);
 }
-.root-note { font-size: 16px; line-height: 1.6; margin: 0; }
+.fact .story { font-size: 16px; }
+.summary {
+  font-family: var(--display); font-size: 18px; font-weight: 700; line-height: 1.5; margin: 18px 4px 8px;
+  padding-left: 14px; border-left: 3px solid var(--c);
+}
 
 /* Geçmiş */
 h2.title {

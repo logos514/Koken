@@ -59,34 +59,57 @@ async function load() {
 
 // ───────────── Görünümler ─────────────
 
-function wordHTML(w, key) {
-  const c = `var(--${w.lang})`;
+const COUNT = ['', 'Bir', 'İki', 'Üç', 'Dört', 'Beş'];
+
+function heroHTML(w, key) {
   return `
     <p class="date">${esc(formatDate(key))}</p>
     <article class="hero" style="--h:var(--${w.lang}-hero)">
       <span class="chip">${FLAG[w.lang]}&nbsp; ${LABEL[w.lang]}${w.pos ? ` · ${esc(w.pos)}` : ''}</span>
       <h2 class="word">${esc(w.word)}</h2>
       <p class="meaning">${esc(w.meaning)}</p>
-    </article>
-    ${w.root ? rootHTML(w.root, c) : ''}
+    </article>`;
+}
+
+function wordHTML(w, key) {
+  if (!w.journey) return legacyHTML(w, key);
+  const c = `var(--${w.lang})`;
+  const o = w.origin;
+  const n = o.explanations.length;
+  const lead = o.lead || (n === 1 ? 'Kabul gören açıklama şöyle:' : `${COUNT[n] || n} temel etimolojik açıklama var:`);
+  return `
+    ${heroHTML(w, key)}
+    <section class="panel">
+      <h3 class="section">Kelimenin yolculuğu</h3>
+      <p class="lead">Kelimenin yolculuğu kabaca şöyledir:</p>
+      <ol class="path journey" style="--c:${c}">${w.journey
+        .map((j) => `<li><span class="j-head"><b>${esc(j.lang)}</b> – <span class="j-form">${esc(j.form)}</span></span><span class="j-note">${esc(j.note)}</span></li>`)
+        .join('')}</ol>
+    </section>
+    <section class="panel root" style="--c:${c}">
+      <h3 class="q">Peki <span class="root-form-inline">${esc(o.form)}</span> kelimesi nereden geliyor?</h3>
+      <p class="lead">${esc(lead)}</p>
+      <ul class="expl">${o.explanations.map((e) => `<li>${esc(e)}</li>`).join('')}</ul>
+    </section>
+    <section class="panel fact">
+      <h3 class="section">İlginç bir ayrıntı</h3>
+      <p class="story">${esc(w.fact)}</p>
+    </section>
+    <p class="summary" style="--c:${c}">${esc(w.summary)}</p>`;
+}
+
+/** Eski biçimdeki kayıtlar için (geçiş dönemi) */
+function legacyHTML(w, key) {
+  const c = `var(--${w.lang})`;
+  return `
+    ${heroHTML(w, key)}
     <section class="panel">
       <h3 class="section">Kökenin yolculuğu</h3>
-      <ol class="path" style="--c:${c}">${w.path.map((p) => `<li>${esc(p)}</li>`).join('')}</ol>
+      <ol class="path" style="--c:${c}">${(w.path || []).map((p) => `<li>${esc(p)}</li>`).join('')}</ol>
     </section>
     <section class="panel">
       <h3 class="section">Hikâyesi</h3>
-      <p class="story">${esc(w.story)}</p>
-    </section>`;
-}
-
-function rootHTML(r, c) {
-  return `
-    <section class="panel root" style="--c:${c}">
-      <h3 class="section">İlk kökü</h3>
-      <p class="root-form">${esc(r.form)}</p>
-      <p class="root-lang">${esc(r.lang)}</p>
-      <p class="root-meaning"><span>Anlamı</span>${esc(r.meaning)}</p>
-      <p class="root-note">${esc(r.note)}</p>
+      <p class="story">${esc(w.story || '')}</p>
     </section>`;
 }
 

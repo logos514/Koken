@@ -1,5 +1,5 @@
 // Köken service worker: çevrimdışı önbellek + günlük kelime bildirimleri
-const CACHE = 'koken-v4';
+const CACHE = 'koken-v5';
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png'];
 
 self.addEventListener('install', (e) => {

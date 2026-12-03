@@ -14,16 +14,21 @@ function isWord(x: unknown): x is Word {
     typeof w.word === 'string' &&
     LANGS.includes(w.lang) &&
     typeof w.meaning === 'string' &&
-    typeof w.story === 'string' &&
-    Array.isArray(w.path) &&
-    w.path.every((p) => typeof p === 'string')
+    typeof w.fact === 'string' &&
+    typeof w.summary === 'string' &&
+    Array.isArray(w.journey) &&
+    w.journey.every((j) => !!j && typeof j.lang === 'string' && typeof j.form === 'string' && typeof j.note === 'string') &&
+    !!w.origin &&
+    typeof w.origin.form === 'string' &&
+    Array.isArray(w.origin.explanations)
   );
 }
 
 /** Gömülü + önbellekteki kelimeleri birleştirir (aynı id'de indirilen sürüm kazanır). */
 export function merge(...lists: Word[][]): Word[] {
   const map = new Map<string, Word>();
-  for (const list of lists) for (const w of list) map.set(w.id, w);
+  // Eski biçimde önbelleğe alınmış kayıtlar atlanır
+  for (const list of lists) for (const w of list) if (isWord(w)) map.set(w.id, w);
   return [...map.values()];
 }
 

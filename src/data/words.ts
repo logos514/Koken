@@ -1,20 +1,30 @@
 // Kelime verisi data/words.json dosyasındadır.
 export type Lang = 'tr' | 'en' | 'de';
 
+export interface JourneyStep {
+  /** Dil adı, ör. "Arapça" */
+  lang: string;
+  /** Kelimenin o dildeki biçimi, ör. "قَهْوَة (qahwa)" */
+  form: string;
+  note: string;
+}
+
 export interface Word {
   id: string;
   word: string;
   lang: Lang;
+  /** Kelime türü: isim, fiil, sıfat, zarf, ünlem */
+  pos: string;
   /** Kelimenin Türkçe anlamı */
   meaning: string;
   /** Kelimenin dilden dile yolculuğu, eskiden yeniye */
-  path: string[];
-  /** Kökenin hikâyesi */
-  story: string;
-  /** Kelime türü: isim, fiil, sıfat, zarf, ünlem */
-  pos?: string;
-  /** Bilinen en eski kök */
-  root?: { form: string; lang: string; meaning: string; note: string };
+  journey: JourneyStep[];
+  /** "Peki X kelimesi nereden geliyor?" bölümü */
+  origin: { form: string; lead?: string; explanations: string[] };
+  /** İlginç bir ayrıntı */
+  fact: string;
+  /** "Yani ..." ile başlayan kısa özet */
+  summary: string;
 }
 
 export const LANG_LABEL: Record<Lang, string> = {

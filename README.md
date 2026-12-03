@@ -48,23 +48,30 @@ Derleme bulutta yapılır (10-20 dk); bitince verilen bağlantıyı/QR kodu tele
 
 ## Yeni kelime eklemek
 
-`data/words.json` dosyasına yeni bir nesne ekle ve doğrula. `pos` şunlardan biridir: isim, fiil, sıfat, zarf, ünlem. `root` kelimenin bilinen en eski kökünü ve anlamını açıklar:
+`data/words.json` dosyasına yeni bir nesne ekle ve doğrula. `pos` şunlardan biridir: isim, fiil, sıfat, zarf, ünlem. Uygulama bir kelimeyi şu sırayla gösterir:
+
+1. **Kelimenin yolculuğu** (`journey`): her adımda dil, o dildeki biçim (varsa özgün yazımıyla) ve kısa açıklama.
+2. **Peki … kelimesi nereden geliyor?** (`origin`): kökün biçimi ve etimolojik açıklamalar. `lead` verilmezse açıklama sayısına göre "İki temel etimolojik açıklama var:" gibi bir giriş cümlesi kendiliğinden yazılır.
+3. **İlginç bir ayrıntı** (`fact`).
+4. **Özet** (`summary`): her zaman "Yani" ile başlar.
 
 ```json
 {
-  "id": "de-beispiel",
-  "word": "Beispiel",
-  "lang": "de",
+  "id": "tr-kahve",
+  "word": "kahve",
+  "lang": "tr",
   "pos": "isim",
-  "meaning": "Örnek.",
-  "path": ["Orta Yüksek Almanca bīspel", "Almanca Beispiel"],
-  "story": "Kökenin hikâyesi…",
-  "root": {
-    "form": "spel",
-    "lang": "Eski Yüksek Almanca",
-    "meaning": "söz, anlatı",
-    "note": "Bilinen en eski kökün ayrıntılı açıklaması…"
-  }
+  "meaning": "Kahve ağacının çekirdeklerinden yapılan içecek.",
+  "journey": [
+    { "lang": "Arapça", "form": "قَهْوَة (qahwa)", "note": "Başlangıçta şarap için kullanılan bir kelimeydi." },
+    { "lang": "Osmanlı Türkçesi", "form": "قهوه (kahve)", "note": "16. yüzyılda İstanbul'a ulaştı." }
+  ],
+  "origin": {
+    "form": "qahwa",
+    "explanations": ["Birinci açıklama…", "İkinci açıklama…"]
+  },
+  "fact": "İlginç bir ayrıntı…",
+  "summary": "Yani …"
 }
 ```
 

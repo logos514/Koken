@@ -7,6 +7,13 @@ export function formatDate(key: string) {
   return parseKey(key).toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', weekday: 'long' });
 }
 
+const COUNT = ['', 'Bir', 'İki', 'Üç', 'Dört', 'Beş'];
+
+function originLead(word: Word) {
+  const n = word.origin.explanations.length;
+  return word.origin.lead ?? (n === 1 ? 'Kabul gören açıklama şöyle:' : `${COUNT[n] ?? n} temel etimolojik açıklama var:`);
+}
+
 export function WordView({ word, dateKey }: { word: Word; dateKey: string }) {
   const t = useTheme();
   const c = LANG_COLOR[word.lang];
@@ -26,41 +33,45 @@ export function WordView({ word, dateKey }: { word: Word; dateKey: string }) {
         <Text style={[styles.meaning, { color: t.muted }]}>{word.meaning}</Text>
       </View>
 
-      {word.root && (
-        <View style={[styles.rootBox, { backgroundColor: t.card, borderColor: t.line, borderLeftColor: c }]}>
-          <Text style={[styles.section, { color: t.muted }]}>İLK KÖKÜ</Text>
-          <Text style={[styles.rootForm, { color: c }]}>{word.root.form}</Text>
-          <Text style={[styles.rootLang, { color: t.muted }]}>{word.root.lang}</Text>
-          <Text style={[styles.rootMeaning, { color: t.text }]}>Anlamı: {word.root.meaning}</Text>
-          <Text style={[styles.rootNote, { color: t.text }]}>{word.root.note}</Text>
-        </View>
-      )}
-
-      <Text style={[styles.section, { color: t.muted }]}>KÖKENİN YOLCULUĞU</Text>
+      <Text style={[styles.section, { color: t.muted }]}>KELİMENİN YOLCULUĞU</Text>
+      <Text style={[styles.lead, { color: t.muted }]}>Kelimenin yolculuğu kabaca şöyledir:</Text>
       <View style={styles.path}>
-        {word.path.map((step, i) => {
-          const last = i === word.path.length - 1;
+        {word.journey.map((step, i) => {
+          const last = i === word.journey.length - 1;
           return (
             <View key={i} style={styles.stepRow}>
               <View style={styles.rail}>
-                <View
-                  style={[
-                    styles.dot,
-                    { borderColor: c, backgroundColor: last ? c : t.bg },
-                  ]}
-                />
+                <View style={[styles.dot, { borderColor: c, backgroundColor: last ? c : t.bg }]} />
                 {!last && <View style={[styles.railLine, { backgroundColor: t.line }]} />}
               </View>
-              <Text style={[styles.stepText, { color: last ? t.text : t.muted }, last && styles.bold]}>
-                {step}
-              </Text>
+              <View style={styles.stepBody}>
+                <Text style={[styles.stepHead, { color: t.text }]}>
+                  <Text style={styles.bold}>{step.lang}</Text> – <Text style={[styles.bold, { color: c }]}>{step.form}</Text>
+                </Text>
+                <Text style={[styles.stepText, { color: last ? t.text : t.muted }]}>{step.note}</Text>
+              </View>
             </View>
           );
         })}
       </View>
 
-      <Text style={[styles.section, { color: t.muted }]}>HİKÂYESİ</Text>
-      <Text style={[styles.story, { color: t.text }]}>{word.story}</Text>
+      <View style={[styles.rootBox, { backgroundColor: t.card, borderColor: t.line, borderLeftColor: c }]}>
+        <Text style={[styles.question, { color: t.text }]}>
+          Peki <Text style={{ color: c }}>{word.origin.form}</Text> kelimesi nereden geliyor?
+        </Text>
+        <Text style={[styles.lead, { color: t.muted }]}>{originLead(word)}</Text>
+        {word.origin.explanations.map((e, i) => (
+          <View key={i} style={styles.explRow}>
+            <Text style={[styles.explNum, { backgroundColor: c }]}>{i + 1}</Text>
+            <Text style={[styles.explText, { color: t.text }]}>{e}</Text>
+          </View>
+        ))}
+      </View>
+
+      <Text style={[styles.section, { color: t.muted }]}>İLGİNÇ BİR AYRINTI</Text>
+      <Text style={[styles.story, { color: t.text }]}>{word.fact}</Text>
+
+      <Text style={[styles.summary, { color: t.text, borderLeftColor: c }]}>{word.summary}</Text>
     </View>
   );
 }
@@ -78,12 +89,16 @@ const styles = StyleSheet.create({
   rail: { width: 24, alignItems: 'center' },
   dot: { width: 12, height: 12, borderRadius: 6, borderWidth: 2, marginTop: 4 },
   railLine: { width: 2, flex: 1, marginVertical: 2 },
-  stepText: { flex: 1, fontSize: 15, lineHeight: 21, paddingBottom: 12, paddingLeft: 6 },
+  stepText: { fontSize: 15, lineHeight: 21 },
   bold: { fontWeight: '700' },
   story: { fontFamily: serif, fontSize: 18, lineHeight: 29 },
   rootBox: { borderWidth: 1, borderLeftWidth: 4, borderRadius: 16, padding: 18, marginBottom: 28 },
-  rootForm: { fontSize: 28, fontWeight: '800', marginBottom: 2 },
-  rootLang: { fontSize: 13, fontWeight: '600', marginBottom: 12 },
-  rootMeaning: { fontSize: 16, fontWeight: '600', lineHeight: 22, marginBottom: 10 },
-  rootNote: { fontSize: 16, lineHeight: 25 },
+  lead: { fontSize: 15, lineHeight: 22, marginBottom: 14 },
+  stepBody: { flex: 1, paddingBottom: 14, paddingLeft: 6 },
+  stepHead: { fontSize: 16, lineHeight: 22, marginBottom: 2 },
+  question: { fontSize: 21, fontWeight: '800', lineHeight: 27, marginBottom: 10 },
+  explRow: { flexDirection: 'row', gap: 10, marginBottom: 10 },
+  explNum: { width: 24, height: 24, borderRadius: 12, overflow: 'hidden', textAlign: 'center', lineHeight: 24, color: '#fff', fontWeight: '800', fontSize: 13 },
+  explText: { flex: 1, fontSize: 16, lineHeight: 24 },
+  summary: { fontSize: 18, fontWeight: '700', lineHeight: 26, borderLeftWidth: 3, paddingLeft: 14, marginTop: 24 },
 });
