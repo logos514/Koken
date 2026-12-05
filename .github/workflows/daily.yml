@@ -2,8 +2,14 @@ name: Günün kelimesi
 
 on:
   schedule:
-    # 06:05 UTC = 09:05 Türkiye. GitHub zamanlanmış işleri bazen gecikebilir.
+    # 06:05 UTC = 09:05 Türkiye. GitHub zamanlanmış işleri bazen geciktirir ya da
+    # hiç çalıştırmaz; bu yüzden yedek saatler var. Kelime günde bir kez seçilir,
+    # bildirim de yalnızca kelimeyi o gün ilk seçen çalışmada gönderilir.
     - cron: '5 6 * * *'
+    - cron: '37 6 * * *'
+    - cron: '13 7 * * *'
+    - cron: '43 8 * * *'
+    - cron: '19 11 * * *'
   workflow_dispatch: {}
   # Deneme bildirimi: bu dosya değişince iş hemen çalışır
   push:
@@ -31,6 +37,7 @@ jobs:
         run: node scripts/daily.mjs
 
       - name: Kaydet
+        id: save
         run: |
           git config user.name "koken-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -38,11 +45,17 @@ jobs:
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Günün kelimesi"
           for i in 1 2 3 4; do
-            git pull --rebase origin main && git push origin HEAD:main && break
+            if git pull --rebase origin main && git push origin HEAD:main; then
+              echo "changed=true" >> "$GITHUB_OUTPUT"
+              break
+            fi
             sleep $((i * 5))
           done
 
       - name: Bildirim gönder
+        # Zamanlanmış yedek çalışmalar aynı bildirimi tekrar göndermesin;
+        # elle başlatma ve deneme her zaman gönderir.
+        if: steps.save.outputs.changed == 'true' || github.event_name != 'schedule'
         working-directory: scripts/push
         env:
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
