@@ -3549,5 +3549,239 @@
     },
     "fact": "İngilizce wit (nükte, zekâ) ve witty aynı kelimedir ve iki anlamı birlikte taşır. Almancada Witz bugün daha çok \"fıkra\" demektir; \"Das ist doch ein Witz!\" ise \"Şaka mı bu!\" anlamına gelir.",
     "summary": "Yani bir espri, kelimenin özünde bir \"görüş\"tür: zekânın bir anda bir şeyi görmesi."
+  },
+  {
+    "id": "tr-acayip",
+    "word": "acayip",
+    "lang": "tr",
+    "pos": "sıfat",
+    "meaning": "Tuhaf, alışılmadık, şaşırtıcı.",
+    "journey": [
+      {
+        "lang": "Arapça",
+        "form": "عَجِيبَة (ʿajība)",
+        "note": "'Şaşılacak, hayret verici şey' demekti."
+      },
+      {
+        "lang": "Arapça",
+        "form": "عَجَائِب (ʿajāʾib)",
+        "note": "Aynı kelimenin çoğulu: 'şaşılacak şeyler, harikalar'."
+      },
+      {
+        "lang": "Osmanlı Türkçesi",
+        "form": "عجائب (acâib)",
+        "note": "Çoğul biçim Türkçeye geçti ve 'tuhaf' anlamında sıfat olarak kullanılmaya başlandı."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "acayip",
+        "note": "İki ünlü arasına 'y' girerek bugünkü söylenişini aldı."
+      }
+    ],
+    "origin": {
+      "form": "ʿ-j-b",
+      "explanations": [
+        "Arapçada 'şaşmak, hayret etmek' anlamındaki ʿ-j-b kökünden türemiştir.",
+        "Türkçedeki 'acep', 'acaba' ve 'taaccüp' kelimeleri de aynı köke dayanır."
+      ]
+    },
+    "fact": "Türkçe bu kelimeyi Arapçanın tekil biçiminden değil çoğulundan, yani 'şaşılacak şeyler' anlamındaki biçimden aldı. Osmanlı döneminde tuhaf yaratıkları ve ülkeleri anlatan kitaplara 'acâibü'l-mahlûkât', yani 'yaratılmışların tuhaflıkları' denirdi.",
+    "summary": "Yani acayip, aslında 'şaşılacak şeyler' demek olan bir Arapça çoğulun Türkçede sıfata dönüşmüş hâlidir."
+  },
+  {
+    "id": "tr-berbat",
+    "word": "berbat",
+    "lang": "tr",
+    "pos": "sıfat",
+    "meaning": "Çok kötü, bozulmuş, perişan.",
+    "journey": [
+      {
+        "lang": "Farsça",
+        "form": "بر باد (bar bād)",
+        "note": "'Rüzgârın üzerine, yele verilmiş' demekti; yok olup gitmiş şeyler için kullanılırdı."
+      },
+      {
+        "lang": "Osmanlı Türkçesi",
+        "form": "برباد (berbâd)",
+        "note": "'Berbâd olmak' deyimiyle 'mahvolmak, harap olmak' anlamında kullanıldı."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "berbat",
+        "note": "Anlamı genişleyerek her türlü 'çok kötü' şey için kullanılan bir sıfat oldu."
+      }
+    ],
+    "origin": {
+      "form": "bar bād",
+      "explanations": [
+        "Farsça 'bar' (üzerine) ile 'bād' (rüzgâr, yel) kelimelerinden oluşur; 'yele verilmiş', yani savrulup yok olmuş anlamına gelir."
+      ]
+    },
+    "fact": "Türkçedeki 'yele vermek' (boşa harcamak) deyimiyle aynı imgeyi taşır. 'Bedava' kelimesinin de Farsça 'bâd-ı hevâ' (havanın rüzgârı) sözünden geldiği ve aynı 'bâd' kelimesini içerdiği düşünülür.",
+    "summary": "Yani berbat olan bir şey, kelimenin ilk anlamıyla rüzgâra savrulup gitmiştir."
+  },
+  {
+    "id": "en-lewd",
+    "word": "lewd",
+    "lang": "en",
+    "pos": "sıfat",
+    "meaning": "Müstehcen, açık saçık.",
+    "journey": [
+      {
+        "lang": "Eski İngilizce",
+        "form": "lǣwede",
+        "note": "Din adamı olmayan, sıradan halktan kişi anlamına geliyordu."
+      },
+      {
+        "lang": "Orta İngilizce",
+        "form": "lewed",
+        "note": "Okumamış, cahil; sonra da kaba, bayağı anlamı kazandı."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "lewd",
+        "note": "14. yüzyıldan itibaren giderek 'ahlaksız, şehvet düşkünü' anlamında kullanıldı."
+      }
+    ],
+    "origin": {
+      "form": "lǣwede",
+      "explanations": [
+        "Kökeni kesin değildir; Latince 'laicus' (halktan, ruhban olmayan) kelimesinden alınmış olabileceği düşünülür.",
+        "Bu görüş doğruysa kelime, İngilizce 'lay' (meslekten olmayan) ve Türkçeye Fransızcadan geçen 'laik' ile uzaktan akrabadır."
+      ]
+    },
+    "fact": "Orta Çağ'da okuma yazma büyük ölçüde din adamlarına özgü olduğundan 'ruhban olmayan' ile 'cahil' neredeyse aynı anlama geliyordu. Kelime oradan 'kaba'ya, sonra da 'müstehcen'e kaydı; tarafsız bir sözcüğün adım adım kötüleşmesinin tipik bir örneğidir.",
+    "summary": "Yani lewd, 'sıradan halktan' anlamındaki masum bir kelimenin yüzyıllar içinde 'açık saçık'a dönüşmesidir."
+  },
+  {
+    "id": "en-dwell",
+    "word": "dwell",
+    "lang": "en",
+    "pos": "fiil",
+    "meaning": "Oturmak, ikamet etmek; bir konu üzerinde durmak.",
+    "journey": [
+      {
+        "lang": "Proto-Germen dili",
+        "form": "*dwaljaną",
+        "note": "'Yanıltmak, oyalamak' anlamında yeniden kurulmuş biçim."
+      },
+      {
+        "lang": "Eski İngilizce",
+        "form": "dwellan",
+        "note": "'Yoldan çıkarmak, yanıltmak, geciktirmek' demekti."
+      },
+      {
+        "lang": "Orta İngilizce",
+        "form": "dwellen",
+        "note": "'Oyalanmak, bir yerde kalmak' anlamına kaydı."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "dwell",
+        "note": "'Bir yerde yaşamak, oturmak' anlamı yerleşti."
+      }
+    ],
+    "origin": {
+      "form": "*dwaljaną",
+      "explanations": [
+        "Proto-Germen dilinde 'yanıltmak, şaşırtmak' anlamındaki bir fiile dayanır.",
+        "Eski İskandinav dilindeki 'dvelja' (oyalanmak) ile akrabadır; anlam 'yanıltmak'tan 'geciktirmek'e, oradan 'kalmak'a ve 'oturmak'a uzanmıştır."
+      ]
+    },
+    "fact": "Bugünkü 'dwell on something' (bir şey üzerinde fazla durmak, takılıp kalmak) kullanımı, kelimenin eski 'oyalanmak' anlamını hâlâ taşır. Ev anlamındaki 'dwelling' de aynı fiilden gelir.",
+    "summary": "Yani dwell, 'yanıltıp oyalamak'tan 'oyalanıp kalmak'a, oradan da 'bir yerde yaşamak'a varmış bir fiildir."
+  },
+  {
+    "id": "de-albern",
+    "word": "albern",
+    "lang": "de",
+    "pos": "sıfat",
+    "meaning": "Aptalca, gülünç, çocukça.",
+    "journey": [
+      {
+        "lang": "Eski Yüksek Almanca",
+        "form": "alawāri",
+        "note": "'Tamamen doğru, iyi niyetli, dost canlısı' demekti."
+      },
+      {
+        "lang": "Orta Yüksek Almanca",
+        "form": "alwære",
+        "note": "'Saf, kolay inanan, budala' anlamına kaydı."
+      },
+      {
+        "lang": "Almanca",
+        "form": "albern",
+        "note": "Bugün 'aptalca, gülünç, çocukça' anlamında kullanılır."
+      }
+    ],
+    "origin": {
+      "form": "alawāri",
+      "explanations": [
+        "'Tamamen' anlamındaki 'ala-' ile 'doğru' anlamındaki 'wār' parçalarından oluşur; ikinci parça bugünkü 'wahr' (doğru) kelimesiyle akrabadır."
+      ]
+    },
+    "fact": "İyi yürekli ve kimseden kötülük beklemeyen insanın 'saf', oradan da 'aptal' sayılması birçok dilde görülür. Türkçedeki 'saf' kelimesi de 'temiz, katışıksız' anlamından 'kolay kandırılan' anlamına benzer bir yoldan geçmiştir.",
+    "summary": "Yani albern, 'baştan sona dürüst' bir insanın zamanla 'saf' ve sonunda 'aptalca' bulunmasının kelimesidir."
+  },
+  {
+    "id": "de-kapieren",
+    "word": "kapieren",
+    "lang": "de",
+    "pos": "fiil",
+    "meaning": "Kavramak, anlamak (gündelik dil).",
+    "journey": [
+      {
+        "lang": "Latince",
+        "form": "capere",
+        "note": "'Tutmak, yakalamak, almak' demekti."
+      },
+      {
+        "lang": "Almanca",
+        "form": "kapieren",
+        "note": "Latince fiil, Almancanın '-ieren' ekiyle 'kavramak, anlamak' anlamında kullanılmaya başlandı."
+      }
+    ],
+    "origin": {
+      "form": "capere",
+      "explanations": [
+        "Latince 'tutmak, yakalamak' anlamındaki 'capere' fiilinden gelir.",
+        "Kelimenin okul ve öğrenci dilinden yaygınlaştığı kabul edilir."
+      ]
+    },
+    "fact": "Türkçedeki 'kavramak' da önce 'elle sıkıca tutmak', sonra 'zihnen anlamak' demektir; iki dilde aynı imge kullanılır. İngilizce 'capture' (yakalamak) ve 'capable' (yetenekli) de aynı Latince köke uzanır; Türkçe 'kapmak' ile benzerliği ise tesadüftür.",
+    "summary": "Yani kapieren, bir şeyi zihinle yakalamak demektir."
+  },
+  {
+    "id": "de-doof",
+    "word": "doof",
+    "lang": "de",
+    "pos": "sıfat",
+    "meaning": "Aptal, sıkıcı (gündelik dil).",
+    "journey": [
+      {
+        "lang": "Proto-Germen dili",
+        "form": "*daubaz",
+        "note": "'Sağır, duyusuz, sersem' anlamında yeniden kurulmuş biçim."
+      },
+      {
+        "lang": "Aşağı Almanca",
+        "form": "doof",
+        "note": "Kuzey Almanya lehçelerinde 'sağır' demekti."
+      },
+      {
+        "lang": "Almanca",
+        "form": "doof",
+        "note": "Kuzeyden, özellikle Berlin konuşma dilinden ölçünlü Almancaya 'aptal' anlamıyla yayıldı."
+      }
+    ],
+    "origin": {
+      "form": "*daubaz",
+      "explanations": [
+        "Proto-Germen dilinde 'sağır, sersem' anlamındaki bir sıfata dayanır.",
+        "Ölçünlü Almancadaki 'taub' (sağır) ve İngilizce 'deaf' (sağır) bu kelimenin yakın akrabalarıdır."
+      ]
+    },
+    "fact": "Almancada aynı kelimenin iki biçimi yan yana yaşıyor: güneyli biçim 'taub' hâlâ 'sağır' demekken, kuzeyli biçim 'doof' 'aptal' anlamına geçti. Duymayan birinin söyleneni anlamaması, kelimenin anlamını 'anlamayan'a kaydırdı.",
+    "summary": "Yani doof, 'sağır' anlamındaki kuzey lehçesi kelimesinin 'aptal'a dönüşmüş hâlidir."
   }
 ]
