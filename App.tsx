@@ -4,8 +4,8 @@ import { StatusBar } from 'expo-status-bar';
 import { SafeAreaProvider, useSafeAreaInsets } from 'react-native-safe-area-context';
 import * as Notifications from 'expo-notifications';
 
-import { BUNDLED_WORDS, LANG_FLAG, LANG_LABEL, Word } from './src/data/words';
-import { buildPlan, dateKey, history, Plan } from './src/lib/daily';
+import { BUNDLED_WORDS, Lang, LANG_FLAG, LANG_LABEL, Word } from './src/data/words';
+import { buildPlan, dateKey, dayWords, history, Plan } from './src/lib/daily';
 import { loadPlan, loadSettings, savePlan, saveSettings, Settings } from './src/lib/storage';
 import { fetchRemoteWords, loadLocalWords, merge } from './src/lib/remote';
 import {
@@ -36,6 +36,7 @@ function Main() {
   const [plan, setPlan] = useState<Plan>({});
   const [tab, setTab] = useState<Tab>('today');
   const [openKey, setOpenKey] = useState<string | null>(null);
+  const [lang, setLang] = useState<Lang>('tr');
   const [today, setToday] = useState(() => new Date());
   const [permission, setPermission] = useState<boolean | null>(null);
   const settingsRef = useRef<Settings | null>(null);
@@ -116,7 +117,8 @@ function Main() {
 
   const todayKey = dateKey(today);
   const shownKey = openKey ?? todayKey;
-  const shownWord = byId.get(plan[shownKey]);
+  const shownWords = dayWords(plan, byId, shownKey);
+  const shownWord = shownWords.find((w) => w.lang === lang) ?? shownWords[0];
 
   if (!settings || !shownWord) return <View style={{ flex: 1, backgroundColor: t.bg }} />;
 
@@ -133,6 +135,9 @@ function Main() {
       </View>
 
       <ScrollView contentContainerStyle={styles.scroll}>
+        {tab === 'today' && shownWords.length > 1 && (
+          <LangSwitch words={shownWords} active={shownWord} onSelect={setLang} />
+        )}
         {tab === 'today' && <WordView word={shownWord} dateKey={shownKey} />}
 
         {tab === 'archive' && (
@@ -140,8 +145,9 @@ function Main() {
             plan={plan}
             byId={byId}
             today={today}
-            onOpen={(k) => {
+            onOpen={(k, l) => {
               setOpenKey(k === todayKey ? null : k);
+              setLang(l);
               setTab('today');
             }}
           />
@@ -152,7 +158,7 @@ function Main() {
             settings={settings}
             permission={permission}
             update={update}
-            todayWord={shownWord}
+            todayWords={dayWords(plan, byId, todayKey)}
             wordCount={words.length}
           />
         )}
@@ -200,7 +206,7 @@ function ArchiveList({
   plan: Plan;
   byId: Map<string, Word>;
   today: Date;
-  onOpen: (key: string) => void;
+  onOpen: (key: string, lang: Lang) => void;
 }) {
   const t = useTheme();
   const items = useMemo(() => history(plan, byId, today), [plan, byId, today]);
@@ -213,8 +219,8 @@ function ArchiveList({
       </Text>
       {items.map(({ key, word }) => (
         <Pressable
-          key={key}
-          onPress={() => onOpen(key)}
+          key={`${key}:${word.id}`}
+          onPress={() => onOpen(key, word.lang)}
           style={({ pressed }) => [
             styles.row,
             { backgroundColor: t.card, borderColor: t.line, opacity: pressed ? 0.7 : 1 },
@@ -238,13 +244,13 @@ function SettingsView({
   settings,
   permission,
   update,
-  todayWord,
+  todayWords,
   wordCount,
 }: {
   settings: Settings;
   permission: boolean | null;
   update: (p: Partial<Settings>) => void;
-  todayWord: Word;
+  todayWords: Word[];
   wordCount: number;
 }) {
   const t = useTheme();
@@ -294,7 +300,7 @@ function SettingsView({
 
       {notificationsSupported && (
         <Pressable
-          onPress={() => sendTestNotification(todayWord)}
+          onPress={() => sendTestNotification(todayWords)}
           style={({ pressed }) => [styles.button, { backgroundColor: t.accent, opacity: pressed ? 0.8 : 1 }]}
         >
           <Text style={styles.buttonText}>Deneme bildirimi gönder (5 sn)</Text>
@@ -302,11 +308,38 @@ function SettingsView({
       )}
 
       <Text style={[styles.note, { color: t.muted }]}>
-        Her gün Türkçe, İngilizce ya da Almanca rastgele bir kelime seçilir. Tüm kelimeler bitmeden
-        hiçbiri tekrar etmez. Kelime havuzu her hafta büyür ve uygulama yeni kelimeleri kendisi
+        Her gün bir Türkçe, bir İngilizce ve bir Almanca kelime seçilir. Bir dildeki tüm kelimeler
+        bitmeden o dilde hiçbiri tekrar etmez. Kelime havuzu her hafta büyür ve uygulama yeni kelimeleri kendisi
         indirir (şu an {wordCount} kelime). Uygulamayı açtıkça önümüzdeki 60 günün bildirimleri
         yenilenir.
       </Text>
+    </View>
+  );
+}
+
+function LangSwitch({ words, active, onSelect }: { words: Word[]; active: Word; onSelect: (l: Lang) => void }) {
+  const t = useTheme();
+  return (
+    <View style={[styles.langs, { backgroundColor: t.line }]} accessibilityRole="tablist">
+      {words.map((w) => {
+        const on = w === active;
+        return (
+          <Pressable
+            key={w.id}
+            onPress={() => onSelect(w.lang)}
+            accessibilityRole="tab"
+            accessibilityState={{ selected: on }}
+            style={[styles.langBtn, on && { backgroundColor: t.card }]}
+          >
+            <Text
+              numberOfLines={1}
+              style={[styles.langText, { color: on ? LANG_COLOR[w.lang] : t.muted }]}
+            >
+              {LANG_FLAG[w.lang]} {LANG_LABEL[w.lang]}
+            </Text>
+          </Pressable>
+        );
+      })}
     </View>
   );
 }
@@ -363,4 +396,7 @@ const styles = StyleSheet.create({
   button: { borderRadius: 14, paddingVertical: 14, alignItems: 'center', marginBottom: 20 },
   buttonText: { color: '#fff', fontSize: 16, fontWeight: '600' },
   note: { fontSize: 13, lineHeight: 19 },
+  langs: { flexDirection: 'row', borderRadius: 14, padding: 4, gap: 4, marginBottom: 14 },
+  langBtn: { flex: 1, borderRadius: 10, paddingVertical: 9, alignItems: 'center' },
+  langText: { fontSize: 14, fontWeight: '600' },
 });

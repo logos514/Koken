@@ -1,5 +1,5 @@
 // Köken service worker: çevrimdışı önbellek + günlük kelime bildirimleri
-const CACHE = 'koken-v5';
+const CACHE = 'koken-v6';
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png'];
 
 self.addEventListener('install', (e) => {
@@ -40,8 +40,8 @@ self.addEventListener('push', (e) => {
     data = { title: 'Köken', body: e.data ? e.data.text() : '' };
   }
   e.waitUntil(
-    self.registration.showNotification(data.title || 'Köken: günün kelimesi', {
-      body: data.body || 'Yeni kelimen hazır.',
+    self.registration.showNotification(data.title || 'Köken: günün kelimeleri', {
+      body: data.body || 'Yeni kelimelerin hazır.',
       icon: 'icons/icon-192.png',
       badge: 'icons/icon-192.png',
       tag: 'daily-word',

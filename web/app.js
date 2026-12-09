@@ -7,7 +7,8 @@ const SECRET_URL = 'https://github.com/logos514/Koken/settings/secrets/actions/n
 const LABEL = { tr: 'Türkçe', en: 'İngilizce', de: 'Almanca' };
 const FLAG = { tr: '🇹🇷', en: '🇬🇧', de: '🇩🇪' };
 
-const state = { words: new Map(), schedule: {}, tab: 'today', openKey: null, loaded: false, error: false };
+const LANGS = ['tr', 'en', 'de'];
+const state = { words: new Map(), schedule: {}, tab: 'today', openKey: null, lang: 'tr', loaded: false, error: false };
 const $view = document.getElementById('view');
 const $back = document.getElementById('back');
 
@@ -29,11 +30,21 @@ function formatDate(key) {
   return new Date(y, m - 1, d).toLocaleDateString('tr-TR', { weekday: 'long', day: 'numeric', month: 'long' });
 }
 
+/** Bir günün kelimeleri (TR, EN, DE sırasıyla). Eski kayıtlar tek id, yenileri id dizisidir. */
+function dayWords(key) {
+  const v = state.schedule[key];
+  const ids = Array.isArray(v) ? v : v ? [v] : [];
+  return ids
+    .map((id) => state.words.get(id))
+    .filter(Boolean)
+    .sort((a, b) => LANGS.indexOf(a.lang) - LANGS.indexOf(b.lang));
+}
+
 /** Bugüne kadar çıkmış günler (gelecek asla gösterilmez) */
 function pastEntries() {
   const t = todayKey();
   return Object.keys(state.schedule)
-    .filter((k) => k <= t && state.words.has(state.schedule[k]))
+    .filter((k) => k <= t && dayWords(k).length > 0)
     .sort()
     .reverse();
 }
@@ -61,9 +72,9 @@ async function load() {
 
 const COUNT = ['', 'Bir', 'İki', 'Üç', 'Dört', 'Beş'];
 
-function heroHTML(w, key) {
+function heroHTML(w, key, showDate = true) {
   return `
-    <p class="date">${esc(formatDate(key))}</p>
+    ${showDate ? `<p class="date">${esc(formatDate(key))}</p>` : ''}
     <article class="hero" style="--h:var(--${w.lang}-hero)">
       <span class="chip">${FLAG[w.lang]}&nbsp; ${LABEL[w.lang]}${w.pos ? ` · ${esc(w.pos)}` : ''}</span>
       <h2 class="word">${esc(w.word)}</h2>
@@ -71,14 +82,14 @@ function heroHTML(w, key) {
     </article>`;
 }
 
-function wordHTML(w, key) {
-  if (!w.journey) return legacyHTML(w, key);
+function wordHTML(w, key, showDate = true) {
+  if (!w.journey) return legacyHTML(w, key, showDate);
   const c = `var(--${w.lang})`;
   const o = w.origin;
   const n = o.explanations.length;
   const lead = o.lead || (n === 1 ? 'Kabul gören açıklama şöyle:' : `${COUNT[n] || n} temel etimolojik açıklama var:`);
   return `
-    ${heroHTML(w, key)}
+    ${heroHTML(w, key, showDate)}
     <section class="panel">
       <h3 class="section">Kelimenin yolculuğu</h3>
       <p class="lead">Kelimenin yolculuğu kabaca şöyledir:</p>
@@ -99,10 +110,10 @@ function wordHTML(w, key) {
 }
 
 /** Eski biçimdeki kayıtlar için (geçiş dönemi) */
-function legacyHTML(w, key) {
+function legacyHTML(w, key, showDate = true) {
   const c = `var(--${w.lang})`;
   return `
-    ${heroHTML(w, key)}
+    ${heroHTML(w, key, showDate)}
     <section class="panel">
       <h3 class="section">Kökenin yolculuğu</h3>
       <ol class="path" style="--c:${c}">${(w.path || []).map((p) => `<li>${esc(p)}</li>`).join('')}</ol>
@@ -120,26 +131,38 @@ function renderToday() {
   $back.hidden = !(state.openKey && key !== entries[0]);
 
   if (!key) {
-    return `<p class="muted center pad">İlk kelimen yarın sabah 09:05 civarında gelecek.</p>`;
+    return `<p class="muted center pad">İlk kelimelerin yarın sabah 09:05 civarında gelecek.</p>`;
   }
   const notice =
     !state.openKey && key !== t
-      ? `<p class="notice">Bugünün kelimesi sabah 09:05 civarında gelecek. Şimdilik son kelimen:</p>`
+      ? `<p class="notice">Bugünün kelimeleri sabah 09:05 civarında gelecek. Şimdilik son kelimelerin:</p>`
       : '';
-  return notice + wordHTML(state.words.get(state.schedule[key]), key);
+  const list = dayWords(key);
+  const w = list.find((x) => x.lang === state.lang) || list[0];
+  const switcher =
+    list.length > 1
+      ? `<div class="langs" role="tablist">${list
+          .map(
+            (x) =>
+              `<button class="lang${x === w ? ' on' : ''}" role="tab" aria-selected="${x === w}" data-lang="${x.lang}" style="--c:var(--${x.lang})">${FLAG[x.lang]}<span>${LABEL[x.lang]}</span></button>`,
+          )
+          .join('')}</div>`
+      : '';
+  if (!switcher) return notice + wordHTML(w, key);
+  return notice + `<p class="date">${esc(formatDate(key))}</p>` + switcher + wordHTML(w, key, false);
 }
 
 function renderArchive() {
   $back.hidden = true;
   const entries = pastEntries();
-  const unique = new Set(entries.map((k) => state.schedule[k])).size;
+  const items = entries.flatMap((k) => dayWords(k).map((w) => [k, w]));
+  const unique = new Set(items.map(([, w]) => w.id)).size;
   return `
     <h2 class="title">Geçmiş kelimeler</h2>
     <p class="sub">${unique} / ${state.words.size} kelime keşfedildi</p>
-    ${entries
-      .map((k) => {
-        const w = state.words.get(state.schedule[k]);
-        return `<button class="row" data-open="${k}" style="--c:var(--${w.lang})">
+    ${items
+      .map(([k, w]) => {
+        return `<button class="row" data-open="${k}" data-lang="${w.lang}" style="--c:var(--${w.lang})">
           <span class="badge" aria-hidden="true">${FLAG[w.lang]}</span>
           <span class="txt"><span class="w">${esc(w.word)}</span>
           <span class="m">${LABEL[w.lang]} · ${esc(formatDate(k))}</span></span>
@@ -179,7 +202,7 @@ function subscriptionBox(sub) {
 async function renderSettings() {
   $back.hidden = true;
   let body = `<h2 class="title">Bildirimler</h2>
-    <p class="sub">Her sabah 09:05 civarında günün kelimesi telefonuna gelir. (GitHub'ın zamanlaması bazen birkaç dakika ile bir saat gecikebilir.)</p>`;
+    <p class="sub">Her sabah 09:05 civarında günün üç kelimesi (Türkçe, İngilizce, Almanca) tek bildirimle telefonuna gelir.</p>`;
 
   if (isIOS && !isStandalone) {
     return (
@@ -266,8 +289,16 @@ $view.addEventListener('click', async (e) => {
   const open = e.target.closest('[data-open]');
   if (open) {
     state.openKey = open.dataset.open;
+    if (open.dataset.lang) state.lang = open.dataset.lang;
     state.tab = 'today';
     return render();
+  }
+  const lang = e.target.closest('[data-lang]');
+  if (lang) {
+    state.lang = lang.dataset.lang;
+    const y = window.scrollY;
+    await render();
+    return window.scrollTo(0, Math.min(y, document.querySelector('.langs')?.offsetTop ?? 0));
   }
   if (e.target.id === 'enable') {
     e.target.disabled = true;

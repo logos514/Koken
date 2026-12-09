@@ -20,8 +20,9 @@ const key = new Intl.DateTimeFormat('en-CA', {
   month: '2-digit',
   day: '2-digit',
 }).format(new Date());
-const word = words.find((w) => w.id === schedule[key]);
-if (!word) {
+const ids = Array.isArray(schedule[key]) ? schedule[key] : [schedule[key]];
+const today = ids.map((id) => words.find((w) => w.id === id)).filter(Boolean);
+if (today.length === 0) {
   console.error(`${key} için seçilmiş kelime yok.`);
   process.exit(1);
 }
@@ -38,11 +39,19 @@ webpush.setVapidDetails('https://logos514.github.io/Koken/', publicKey, VAPID_PR
 let subs = JSON.parse(PUSH_SUBSCRIPTION);
 if (!Array.isArray(subs)) subs = [subs];
 
-const payload = JSON.stringify({
-  title: `${FLAG[word.lang]} Günün kelimesi: ${word.word}`,
-  body: `${LABEL[word.lang]} · ${word.meaning} Kökenini öğrenmek için dokun.`,
-  date: key,
-});
+const payload = JSON.stringify(
+  today.length === 1
+    ? {
+        title: `${FLAG[today[0].lang]} Günün kelimesi: ${today[0].word}`,
+        body: `${LABEL[today[0].lang]} · ${today[0].meaning} Kökenini öğrenmek için dokun.`,
+        date: key,
+      }
+    : {
+        title: 'Günün kelimeleri',
+        body: today.map((w) => `${FLAG[w.lang]} ${w.word}`).join('  ·  ') + '\nKökenlerini öğrenmek için dokun.',
+        date: key,
+      },
+);
 
 let failed = 0;
 for (const [i, sub] of subs.entries()) {

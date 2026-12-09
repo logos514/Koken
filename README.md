@@ -1,6 +1,6 @@
-# Köken — Günün Kelimesi
+# Köken — Günün Kelimeleri
 
-Her gün rastgele bir **Türkçe 🇹🇷, İngilizce 🇬🇧 ya da Almanca 🇩🇪** kelimenin etimolojik kökenini anlatan mobil uygulama (Expo / React Native). Her yeni kelime için telefona bildirim gelir.
+Her gün **bir Türkçe 🇹🇷, bir İngilizce 🇬🇧 ve bir Almanca 🇩🇪** kelimenin etimolojik kökenini anlatan mobil uygulama (Expo / React Native). Her gün üç kelime için tek bildirim gelir.
 
 ## Çalıştırma
 
@@ -17,7 +17,7 @@ npx expo start          # QR kodu Expo Go ile okut
 Adres: https://logos514.github.io/Koken/
 
 - `web/`: bağımlılıksız PWA (ana ekrana eklenebilir, çevrimdışı çalışır).
-- `.github/workflows/daily.yml`: her gün 09:05'te (Türkiye) `scripts/daily.mjs` ile günün kelimesini seçip `data/schedule.json`'a yazar, ardından `scripts/push/send.mjs` ile Web Push bildirimi gönderir. Gelecek günler önceden seçilmez.
+- `.github/workflows/daily.yml`: her gün 09:05'te (Türkiye) `scripts/daily.mjs` ile günün üç kelimesini (her dilden bir tane) seçip `data/schedule.json`'a id dizisi olarak yazar (eski günlerde tek id bulunabilir), ardından `scripts/push/send.mjs` ile Web Push bildirimi gönderir. Gelecek günler önceden seçilmez.
 - `.github/workflows/pages.yml`: `web/` klasörünü GitHub Pages'e yayınlar.
 
 **Bir kerelik kurulum (GitHub ayarları):**

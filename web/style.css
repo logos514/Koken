@@ -87,6 +87,19 @@ main { max-width: 640px; margin: 0 auto; padding: 8px 20px 24px; }
   background: var(--surface-2); border-radius: 14px; padding: 12px 14px; margin: 0 0 14px;
 }
 
+/* Günün üç kelimesi arasında geçiş */
+.langs {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px;
+  background: var(--surface-2); border-radius: 16px; padding: 4px; margin: 0 0 14px;
+}
+.lang {
+  display: flex; align-items: center; justify-content: center; gap: 6px; min-width: 0;
+  border-radius: 12px; padding: 9px 6px; font-size: 14px; font-weight: 600; color: var(--muted);
+  transition: background .15s ease, color .15s ease;
+}
+.lang span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lang.on { background: var(--surface); color: var(--c); box-shadow: var(--shadow); }
+
 /* Kelime kartı */
 .hero {
   position: relative; overflow: hidden; isolation: isolate;

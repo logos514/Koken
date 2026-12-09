@@ -1,7 +1,7 @@
 import { Platform } from 'react-native';
 import * as Notifications from 'expo-notifications';
 import { LANG_FLAG, LANG_LABEL, Word } from '../data/words';
-import { dateKey, Plan } from './daily';
+import { dateKey, dayWords, Plan } from './daily';
 import type { Settings } from './storage';
 
 const CHANNEL_ID = 'daily-word';
@@ -25,7 +25,7 @@ export async function ensurePermission(): Promise<boolean> {
   if (!notificationsSupported) return false;
   if (Platform.OS === 'android') {
     await Notifications.setNotificationChannelAsync(CHANNEL_ID, {
-      name: 'Günün kelimesi',
+      name: 'Günün kelimeleri',
       importance: Notifications.AndroidImportance.HIGH,
     });
   }
@@ -36,12 +36,22 @@ export async function ensurePermission(): Promise<boolean> {
   return asked.granted;
 }
 
-function bodyFor(w: Word): string {
-  return `${LANG_LABEL[w.lang]} · ${w.meaning} Kökenini öğrenmek için dokun.`;
+function contentFor(list: Word[]) {
+  if (list.length === 1) {
+    const w = list[0];
+    return {
+      title: `${LANG_FLAG[w.lang]} Günün kelimesi: ${w.word}`,
+      body: `${LANG_LABEL[w.lang]} · ${w.meaning} Kökenini öğrenmek için dokun.`,
+    };
+  }
+  return {
+    title: 'Günün kelimeleri',
+    body: `${list.map((w) => `${LANG_FLAG[w.lang]} ${w.word}`).join('  ·  ')}\nKökenlerini öğrenmek için dokun.`,
+  };
 }
 
 /**
- * Plandaki her gün için o günün kelimesini içeren ayrı bir bildirim kurar.
+ * Plandaki her gün için o günün üç kelimesini içeren tek bir bildirim kurar.
  * Uygulama her açıldığında yeniden çağrılır, böylece pencere hep ileri kayar.
  */
 export async function rescheduleAll(s: Settings, plan: Plan, byId: Map<string, Word>): Promise<number> {
@@ -55,14 +65,10 @@ export async function rescheduleAll(s: Settings, plan: Plan, byId: Map<string, W
     const fire = new Date(now.getFullYear(), now.getMonth(), now.getDate() + i, s.hour, s.minute, 0);
     if (fire.getTime() <= now.getTime() + 5_000) continue;
     const key = dateKey(fire);
-    const w = byId.get(plan[key]);
-    if (!w) continue;
+    const list = dayWords(plan, byId, key);
+    if (list.length === 0) continue;
     await Notifications.scheduleNotificationAsync({
-      content: {
-        title: `${LANG_FLAG[w.lang]} Günün kelimesi: ${w.word}`,
-        body: bodyFor(w),
-        data: { dateKey: key },
-      },
+      content: { ...contentFor(list), data: { dateKey: key } },
       trigger: {
         type: Notifications.SchedulableTriggerInputTypes.DATE,
         date: fire,
@@ -74,14 +80,10 @@ export async function rescheduleAll(s: Settings, plan: Plan, byId: Map<string, W
   return count;
 }
 
-export async function sendTestNotification(w: Word) {
-  if (!notificationsSupported) return;
+export async function sendTestNotification(list: Word[]) {
+  if (!notificationsSupported || list.length === 0) return;
   await Notifications.scheduleNotificationAsync({
-    content: {
-      title: `${LANG_FLAG[w.lang]} Günün kelimesi: ${w.word}`,
-      body: bodyFor(w),
-      data: { dateKey: dateKey(new Date()) },
-    },
+    content: { ...contentFor(list), data: { dateKey: dateKey(new Date()) } },
     trigger: {
       type: Notifications.SchedulableTriggerInputTypes.TIME_INTERVAL,
       seconds: 5,

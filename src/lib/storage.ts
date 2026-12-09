@@ -27,7 +27,8 @@ export async function loadSettings(): Promise<Settings> {
 
 export const saveSettings = (s: Settings) => AsyncStorage.setItem(SETTINGS_KEY, JSON.stringify(s));
 
-export const loadPlan = async () => (await getJSON<Plan>(PLAN_KEY)) ?? {};
+/** Eski sürümden kalan planlarda bir gün tek id (metin) olabilir; buildPlan bunu dönüştürür. */
+export const loadPlan = async () => (await getJSON<Record<string, string | string[]>>(PLAN_KEY)) ?? {};
 export const savePlan = (p: Plan) => AsyncStorage.setItem(PLAN_KEY, JSON.stringify(p));
 
 export const loadCachedWords = async () => (await getJSON<Word[]>(WORDS_KEY)) ?? [];
