@@ -7,5 +7,9 @@
   "2026-12-06": "tr-okul",
   "2026-12-07": "de-haengematte",
   "2026-12-08": "de-billig",
-  "2026-12-09": "de-hochzeit"
+  "2026-12-09": [
+    "tr-guzel",
+    "en-muscle",
+    "de-hochzeit"
+  ]
 }
