@@ -3783,5 +3783,703 @@
     },
     "fact": "Almancada aynı kelimenin iki biçimi yan yana yaşıyor: güneyli biçim 'taub' hâlâ 'sağır' demekken, kuzeyli biçim 'doof' 'aptal' anlamına geçti. Duymayan birinin söyleneni anlamaması, kelimenin anlamını 'anlamayan'a kaydırdı.",
     "summary": "Yani doof, 'sağır' anlamındaki kuzey lehçesi kelimesinin 'aptal'a dönüşmüş hâlidir."
+  },
+  {
+    "id": "tr-sinirlenmek",
+    "word": "sinirlenmek",
+    "lang": "tr",
+    "pos": "fiil",
+    "meaning": "Öfkelenmek, gerilmek.",
+    "journey": [
+      {
+        "lang": "Eski Türkçe",
+        "form": "siŋir",
+        "note": "'Kiriş, tendon' demekti; hayvanların bacağındaki sert lifler için kullanılırdı."
+      },
+      {
+        "lang": "Osmanlı Türkçesi",
+        "form": "sinir",
+        "note": "Hem kiriş hem de vücuttaki duyu ve hareket telleri için kullanıldı."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "sinirlenmek",
+        "note": "'Sinir' kelimesinden türeyen fiil, duygusal gerginliği ve öfkeyi anlatır oldu."
+      }
+    ],
+    "origin": {
+      "form": "siŋir",
+      "explanations": [
+        "Eski Türkçede 'kiriş, tendon' anlamındaki 'siŋir' kelimesine dayanır; bu kelime Türkçenin kendi söz varlığındandır.",
+        "Gergin bir kirişten gergin bir insana uzanan imge, kelimenin öfke anlamını kazanmasını kolaylaştırmıştır."
+      ]
+    },
+    "fact": "'Sinir' ile 'sınır' birbirine çok benzese de akraba değildir: 'sınır' Yunanca 'sýnoron' (komşu toprak) kelimesinden gelir. 'Sinirleri gerilmek', 'sinir bozmak' gibi deyimler de kelimenin eski 'gerilmiş kiriş' imgesini taşır.",
+    "summary": "Yani sinirlenmek, kelimenin ilk anlamıyla kirişleri gerilmiş bir yay gibi olmaktır."
+  },
+  {
+    "id": "tr-kandirmak",
+    "word": "kandırmak",
+    "lang": "tr",
+    "pos": "fiil",
+    "meaning": "Birini yalanla inandırmak, aldatmak.",
+    "journey": [
+      {
+        "lang": "Eski Türkçe",
+        "form": "kan-",
+        "note": "'Doymak, susuzluğunu gidermek, tatmin olmak' anlamında bir fiildi."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "kanmak",
+        "note": "Hem 'suya kanmak' hem de 'söylenene inanmak' anlamında kullanılır."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "kandırmak",
+        "note": "Ettirgen ekiyle 'birini tatmin edip inandırmak', oradan da 'aldatmak' anlamına geldi."
+      }
+    ],
+    "origin": {
+      "form": "kan-",
+      "explanations": [
+        "Eski Türkçede 'doymak, tatmin olmak' anlamındaki 'kan-' fiilinden türemiştir.",
+        "Bu fiil, vücuttaki 'kan' kelimesiyle aynı söylenişe sahip olsa da ondan bağımsızdır."
+      ]
+    },
+    "fact": "Bugünkü 'kanmak' fiili iki anlamı birden taşır: 'suya kanmak' (susuzluğu gitmek) ve 'yalana kanmak' (inanmak). Kandırılan kişi de söylenenle 'doymuş', daha fazlasını sorgulamaz olmuştur.",
+    "summary": "Yani kandırmak, aslında birini 'doyurmak'tır; yalnız bu kez karnını değil, merakını."
+  },
+  {
+    "id": "tr-domates",
+    "word": "domates",
+    "lang": "tr",
+    "pos": "isim",
+    "meaning": "Kırmızı, sulu meyvesi sebze olarak yenen bitki.",
+    "journey": [
+      {
+        "lang": "Nahuatl dili",
+        "form": "tomatl",
+        "note": "Aztekler'in dilinde bu bitkinin ve benzer meyvelerin adıydı."
+      },
+      {
+        "lang": "İspanyolca",
+        "form": "tomate",
+        "note": "Amerika'dan Avrupa'ya bitkiyle birlikte geldi."
+      },
+      {
+        "lang": "Yunanca",
+        "form": "ντομάτες (ntomátes)",
+        "note": "Yunanca 'ntomáta' kelimesinin çoğulu; 'nt' harfleri 'd' diye okunur."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "domates",
+        "note": "Türkçeye Yunancanın çoğul biçimiyle geçti."
+      }
+    ],
+    "origin": {
+      "form": "tomatl",
+      "explanations": [
+        "Meksika'nın yerli dillerinden Nahuatl dilindeki 'tomatl' kelimesinden gelir.",
+        "Kelime İspanyolca aracılığıyla Avrupa dillerine yayılmıştır."
+      ]
+    },
+    "fact": "Kelimenin sonundaki '-s', Yunancadaki çoğul ekidir; 'patates' de aynı yoldan gelmiştir. İtalyanlar ise bu sebzeye kendi dillerinde 'pomodoro', yani 'altın elma' adını vermiştir.",
+    "summary": "Yani domates, Aztek dilinden yola çıkıp İspanyolca ve Yunanca üzerinden sofralarımıza gelmiş bir kelimedir."
+  },
+  {
+    "id": "tr-pirasa",
+    "word": "pırasa",
+    "lang": "tr",
+    "pos": "isim",
+    "meaning": "Uzun yeşil yapraklı, soğangillerden bir sebze.",
+    "journey": [
+      {
+        "lang": "Eski Yunanca",
+        "form": "πράσον (práson)",
+        "note": "Bu sebzenin adıydı."
+      },
+      {
+        "lang": "Yunanca",
+        "form": "πράσα (prása)",
+        "note": "Aynı kelimenin çoğul biçimi."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "pırasa",
+        "note": "Türkçe söz başında iki ünsüzü sevmediği için 'p' ile 'r' arasına bir ünlü girdi."
+      }
+    ],
+    "origin": {
+      "form": "práson",
+      "explanations": [
+        "Eski Yunancadaki 'práson' kelimesinden gelir.",
+        "Latince 'porrum' (pırasa) ile akraba olduğu düşünülür; Fransızca 'poireau' da bu Latince kelimeden gelir."
+      ]
+    },
+    "fact": "Türkçeye geçen pek çok Yunanca sebze adı, pazarlarda en çok kullanılan çoğul biçimle alınmıştır: 'lahana' ve 'pırasa' bunun örnekleridir. 'Pırasa' kelimesindeki ilk 'ı', 'pr-' kümesini Türkçe söyleyişe uydurmak için eklenmiştir.",
+    "summary": "Yani pırasa, Yunanca 'pırasalar' demek olan bir kelimenin Türkçe söylenişidir."
+  },
+  {
+    "id": "tr-yakisikli",
+    "word": "yakışıklı",
+    "lang": "tr",
+    "pos": "sıfat",
+    "meaning": "Güzel görünüşlü (genellikle erkek için).",
+    "journey": [
+      {
+        "lang": "Eski Türkçe",
+        "form": "yak-",
+        "note": "'Yaklaşmak' anlamında bir fiil olduğu düşünülür."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "yakışmak",
+        "note": "'Birbirine uymak, uygun düşmek' demektir."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "yakışık",
+        "note": "'Uygunluk, yerindelik' anlamında isim."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "yakışıklı",
+        "note": "Önce 'uygun düşen, yerinde', sonra 'güzel görünüşlü' anlamına geldi."
+      }
+    ],
+    "origin": {
+      "form": "yakışmak",
+      "explanations": [
+        "'Uygun düşmek' anlamındaki 'yakışmak' fiilinden türemiştir.",
+        "Bu fiilin 'yaklaşmak' anlamındaki eski 'yak-' köküne dayandığı düşünülür; kesin değildir."
+      ]
+    },
+    "fact": "Kelime aslında 'birine yakışan, ona uyan' demektir. 'Bu ceket sana yakıştı' derken kullandığımız fiil, 'yakışıklı' kelimesinin de kaynağıdır.",
+    "summary": "Yani yakışıklı, ilk anlamıyla 'her şeyin kendisine yakıştığı' kişidir."
+  },
+  {
+    "id": "tr-rezil",
+    "word": "rezil",
+    "lang": "tr",
+    "pos": "sıfat",
+    "meaning": "Utanılacak duruma düşmüş; aşağılık.",
+    "journey": [
+      {
+        "lang": "Arapça",
+        "form": "رَذِيل (raḏīl)",
+        "note": "'Alçak, aşağılık, bayağı' demekti."
+      },
+      {
+        "lang": "Osmanlı Türkçesi",
+        "form": "رذيل (rezîl)",
+        "note": "Önce kötü huylu, aşağılık kişiler için kullanıldı."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "rezil",
+        "note": "Bugün daha çok 'rezil olmak', yani herkesin önünde utanç verici duruma düşmek anlamında kullanılır."
+      }
+    ],
+    "origin": {
+      "form": "r-ḏ-l",
+      "explanations": [
+        "Arapçada 'alçak, değersiz olmak' anlamındaki r-ḏ-l kökünden türemiştir.",
+        "'Rezalet' kelimesi de aynı köke dayanır."
+      ]
+    },
+    "fact": "Kelimenin anlamı 'kötü insan'dan 'kötü duruma düşen insan'a kaydı. Eskiden rezil olan kişi kötü huyluydu; bugün ise yalnızca talihsiz bir anda mahcup olmuş biri de rezil olabilir.",
+    "summary": "Yani rezil, 'aşağılık kişi'den 'herkesin önünde mahcup düşen kişi'ye yumuşamış bir kelimedir."
+  },
+  {
+    "id": "tr-bekar",
+    "word": "bekâr",
+    "lang": "tr",
+    "pos": "sıfat",
+    "meaning": "Evlenmemiş.",
+    "journey": [
+      {
+        "lang": "Farsça",
+        "form": "بیکار (bīkār)",
+        "note": "'İşsiz, işi olmayan, boş' demekti: 'bī' (-siz) ve 'kār' (iş)."
+      },
+      {
+        "lang": "Osmanlı Türkçesi",
+        "form": "بیکار (bîkâr / bekâr)",
+        "note": "İşsiz, boşta gezen, ailesi yanında olmayan erkekler için kullanıldı."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "bekâr",
+        "note": "Anlamı 'evlenmemiş' olarak daraldı."
+      }
+    ],
+    "origin": {
+      "form": "bīkār",
+      "explanations": [
+        "Farsça 'bī' (-siz) ve 'kār' (iş) parçalarından oluşur; ilk anlamı 'işsiz'dir.",
+        "Türkçedeki 'kâr' (kazanç) kelimesi de Farsçadaki aynı 'kār' kelimesinden gelir."
+      ]
+    },
+    "fact": "Osmanlı şehirlerinde, aileleri memleketlerinde kalan işçi erkeklerin barındığı hanlara 'bekâr odaları' denirdi. Kelime böylece 'işi gücü olmayan'dan 'evi barkı olmayan'a, oradan da 'evlenmemiş'e kaydı.",
+    "summary": "Yani bekâr, aslında 'işsiz' demek olan bir Farsça kelimenin 'evlenmemiş' anlamına kaymasıdır."
+  },
+  {
+    "id": "en-spill",
+    "word": "spill",
+    "lang": "en",
+    "pos": "fiil",
+    "meaning": "Dökmek, saçmak.",
+    "journey": [
+      {
+        "lang": "Eski İngilizce",
+        "form": "spillan",
+        "note": "'Öldürmek, yok etmek' demekti."
+      },
+      {
+        "lang": "Orta İngilizce",
+        "form": "spillen",
+        "note": "'Yok etmek, israf etmek' ve 'kan dökmek' anlamlarında kullanıldı."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "spill",
+        "note": "Bir sıvıyı istemeden dökmek anlamı yerleşti."
+      }
+    ],
+    "origin": {
+      "form": "spillan",
+      "explanations": [
+        "Eski İngilizcede 'öldürmek, yok etmek' anlamındaki 'spillan' fiilinden gelir.",
+        "Daha öncesi kesin değildir; Germen dillerinde akraba biçimleri vardır."
+      ]
+    },
+    "fact": "Anlam değişiminin köprüsü 'to spill blood' (kan dökmek) deyimidir: öldürmek kan dökmek demekti, zamanla 'dökmek' her sıvı için kullanıldı. Türkçedeki 'kan dökmek' deyimi de aynı imgeyi taşır.",
+    "summary": "Yani spill, 'öldürmek'ten 'kan dökmek'e, oradan da masaya kahve dökmeye kadar hafiflemiş bir fiildir."
+  },
+  {
+    "id": "en-fathom",
+    "word": "fathom",
+    "lang": "en",
+    "pos": "fiil",
+    "meaning": "Kavramak, derinliğine anlamak.",
+    "journey": [
+      {
+        "lang": "Eski İngilizce",
+        "form": "fæþm",
+        "note": "'Kucak, açılmış iki kol' ve bu açıklığın uzunluğu demekti."
+      },
+      {
+        "lang": "Orta İngilizce",
+        "form": "fadme",
+        "note": "Denizcilikte derinlik ölçüsü oldu: yaklaşık 1,8 metrelik kulaç."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "fathom",
+        "note": "Fiil olarak önce 'derinliği ölçmek', sonra 'bir şeyin derinine inip anlamak' demek oldu."
+      }
+    ],
+    "origin": {
+      "form": "fæþm",
+      "explanations": [
+        "Eski İngilizcede 'kucak, açılmış kollar' anlamındaki 'fæþm' kelimesinden gelir.",
+        "Almanca 'Faden' (iplik; eskiden kulaç ölçüsü) ile akrabadır."
+      ]
+    },
+    "fact": "Türkçedeki 'kulaç' da tam aynı ölçüdür: iki kol yana açıldığında parmak uçları arasındaki uzunluk. 'Unfathomable' (akıl almaz) kelimesi de 'derinliği ölçülemez' demektir.",
+    "summary": "Yani fathom, kollarla ölçülen bir derinlikten zihinle ölçülen bir derinliğe geçmiş bir kelimedir."
+  },
+  {
+    "id": "en-pretty",
+    "word": "pretty",
+    "lang": "en",
+    "pos": "sıfat",
+    "meaning": "Hoş, güzel; (zarf olarak) oldukça.",
+    "journey": [
+      {
+        "lang": "Eski İngilizce",
+        "form": "prættig",
+        "note": "'Kurnaz, hileci, becerikli' demekti; 'prætt' (hile) kelimesinden türemişti."
+      },
+      {
+        "lang": "Orta İngilizce",
+        "form": "prety",
+        "note": "'Usta, zarif, ince işlenmiş' anlamına kaydı."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "pretty",
+        "note": "'Hoş, güzel' anlamı yerleşti; zarf olarak da 'oldukça' demek oldu."
+      }
+    ],
+    "origin": {
+      "form": "prætt",
+      "explanations": [
+        "Eski İngilizcede 'hile, kurnazlık' anlamındaki 'prætt' kelimesinden türemiştir.",
+        "Bu kelimenin daha eski kökeni kesin değildir."
+      ]
+    },
+    "fact": "Kelime olumsuz bir anlamdan olumlu bir anlama yükselmiş nadir örneklerdendir: önce 'kurnaz', sonra 'becerikli', sonra 'zarif', en sonunda da 'güzel' oldu.",
+    "summary": "Yani pretty, 'kurnaz' bir kelimenin zamanla 'güzel'e terfi etmesidir."
+  },
+  {
+    "id": "en-fond",
+    "word": "fond",
+    "lang": "en",
+    "pos": "sıfat",
+    "meaning": "Düşkün, sevgi besleyen.",
+    "journey": [
+      {
+        "lang": "Orta İngilizce",
+        "form": "fonne",
+        "note": "'Aptal, ahmak' anlamında bir isimdi."
+      },
+      {
+        "lang": "Orta İngilizce",
+        "form": "fonned",
+        "note": "'Aptal, saf, budala' anlamında sıfat."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "fond",
+        "note": "'Budalaca düşkün' anlamından bugünkü 'sevgi dolu, düşkün' anlamına geçti."
+      }
+    ],
+    "origin": {
+      "form": "fonne",
+      "explanations": [
+        "Orta İngilizcedeki 'fonne' (aptal) kelimesinden gelir.",
+        "Bu kelimenin daha eski kökeni kesin değildir."
+      ]
+    },
+    "fact": "Shakespeare döneminde 'fond' hâlâ 'saf, budala' anlamında da kullanılıyordu. Birine aşırı düşkün olmak önce bir tür akılsızlık sayıldı; zamanla geriye yalnızca sevgi kaldı.",
+    "summary": "Yani fond, 'aptalca düşkün' olmaktan yalnızca 'düşkün' olmaya yumuşamış bir sıfattır."
+  },
+  {
+    "id": "en-buxom",
+    "word": "buxom",
+    "lang": "en",
+    "pos": "sıfat",
+    "meaning": "Dolgun, balık etli (kadın için).",
+    "journey": [
+      {
+        "lang": "Eski İngilizce",
+        "form": "būgan",
+        "note": "'Eğilmek' demekti; bugünkü 'bow' (eğilmek) fiilinin atası."
+      },
+      {
+        "lang": "Orta İngilizce",
+        "form": "buhsum",
+        "note": "'Eğilebilen, itaatkâr, uysal' anlamına geldi."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "buxom",
+        "note": "Önce 'neşeli, canlı', sonra 'sağlıklı ve dolgun' anlamına kaydı."
+      }
+    ],
+    "origin": {
+      "form": "būgan",
+      "explanations": [
+        "Eski İngilizce 'būgan' (eğilmek) fiiline '-sum' (bugünkü '-some') ekinin eklenmesiyle oluşmuştur.",
+        "Almanca 'biegen' (bükmek) ile akrabadır."
+      ]
+    },
+    "fact": "Kelimenin ilk anlamı 'kolay eğilen', yani 'itaatkâr'dı. Uysal ve hoş huylu insan 'neşeli' sayıldı, neşeli olan da sağlıklı ve dolgun hayal edildi.",
+    "summary": "Yani buxom, 'eğilip bükülebilen' anlamından 'dolgun'a uzanan uzun bir anlam kaymasının ürünüdür."
+  },
+  {
+    "id": "en-girl",
+    "word": "girl",
+    "lang": "en",
+    "pos": "isim",
+    "meaning": "Kız, kız çocuğu.",
+    "journey": [
+      {
+        "lang": "Orta İngilizce",
+        "form": "gurle / girle",
+        "note": "Cinsiyet ayırt etmeksizin 'küçük çocuk, genç' demekti."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "girl",
+        "note": "Anlamı daralarak yalnızca 'kız çocuğu' oldu."
+      }
+    ],
+    "origin": {
+      "form": "gurle",
+      "explanations": [
+        "Orta İngilizcedeki 'gurle' kelimesinden gelir.",
+        "Daha eski kökeni bilinmemektedir; çeşitli görüşler vardır ama hiçbiri kesin değildir."
+      ]
+    },
+    "fact": "Orta İngilizcede erkek çocuğu anlatmak için 'knave gurle' (erkek çocuk) gibi ifadeler kullanılabiliyordu. Bugün bu kadar temel bir kelimenin kökeninin bilinmemesi de ayrı bir şaşırtıcılıktır.",
+    "summary": "Yani girl, bir zamanlar her çocuk için kullanılan bir kelimenin yalnızca kızlara kalmasıdır."
+  },
+  {
+    "id": "en-lord",
+    "word": "lord",
+    "lang": "en",
+    "pos": "isim",
+    "meaning": "Efendi, bey; asil unvanı.",
+    "journey": [
+      {
+        "lang": "Eski İngilizce",
+        "form": "hlāfweard",
+        "note": "'Ekmek bekçisi' demekti: 'hlāf' (ekmek) ve 'weard' (bekçi)."
+      },
+      {
+        "lang": "Eski İngilizce",
+        "form": "hlāford",
+        "note": "Kısalmış biçim: evin reisi, efendi."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "lord",
+        "note": "Efendi, bey ve soyluluk unvanı oldu."
+      }
+    ],
+    "origin": {
+      "form": "hlāfweard",
+      "explanations": [
+        "Eski İngilizce 'hlāf' (ekmek) ve 'weard' (bekçi, koruyucu) kelimelerinin birleşmesinden oluşur.",
+        "'Hlāf' bugünkü 'loaf' (somun), 'weard' ise 'ward' (koruma) kelimesinin atasıdır."
+      ]
+    },
+    "fact": "Evin reisi, ailesine ve hizmetkârlarına ekmek dağıtan kişiydi; adı da buradan geldi. 'Lady' kelimesinin de 'ekmek yoğuran' anlamındaki bir Eski İngilizce bileşikten geldiği kabul edilir.",
+    "summary": "Yani lord, kelimenin ilk anlamıyla evin ekmeğini koruyan kişidir."
+  },
+  {
+    "id": "de-kriegen",
+    "word": "kriegen",
+    "lang": "de",
+    "pos": "fiil",
+    "meaning": "Almak, elde etmek (gündelik dil).",
+    "journey": [
+      {
+        "lang": "Orta Yüksek Almanca",
+        "form": "kriegen",
+        "note": "'Çabalamak, uğraşmak, mücadele etmek, didişmek' demekti."
+      },
+      {
+        "lang": "Almanca",
+        "form": "kriegen",
+        "note": "Bugün gündelik dilde 'bekommen' (almak) yerine kullanılır."
+      }
+    ],
+    "origin": {
+      "form": "kriec",
+      "explanations": [
+        "Orta Yüksek Almancadaki 'kriec' (çaba, inat, kavga) kelimesinden türemiştir; bu kelime bugünkü 'Krieg' (savaş) kelimesidir.",
+        "'Krieg' kelimesinin daha eski kökeni kesin değildir."
+      ]
+    },
+    "fact": "'Krieg' kelimesi önce 'çaba, inat, kavga' demekti; 'savaş' anlamı sonradan öne çıktı. 'Kriegen' ise 'mücadele etmek' anlamından 'mücadeleyle kazanmak'a, oradan da sıradan 'almak'a kaydı.",
+    "summary": "Yani kriegen, 'savaşarak elde etmek' anlamından gündelik 'almak'a evrilmiş bir fiildir."
+  },
+  {
+    "id": "de-warten",
+    "word": "warten",
+    "lang": "de",
+    "pos": "fiil",
+    "meaning": "Beklemek; bakım yapmak.",
+    "journey": [
+      {
+        "lang": "Eski Yüksek Almanca",
+        "form": "wartēn",
+        "note": "'Gözetlemek, dikkat etmek, korumak, beklemek' demekti."
+      },
+      {
+        "lang": "Orta Yüksek Almanca",
+        "form": "warten",
+        "note": "'Bir şeye göz kulak olmak' ve 'beklemek' anlamlarında kullanıldı."
+      },
+      {
+        "lang": "Almanca",
+        "form": "warten",
+        "note": "Bugün başlıca anlamı 'beklemek'; 'bir makinenin bakımını yapmak' anlamı da sürer."
+      }
+    ],
+    "origin": {
+      "form": "wartēn",
+      "explanations": [
+        "Eski Yüksek Almancadaki 'wartēn' (gözetlemek, korumak) fiilinden gelir.",
+        "İngilizce 'ward' (koruma) ve Fransızca üzerinden gelen 'guard' (bekçi) ile akrabadır."
+      ]
+    },
+    "fact": "Almancada 'Warte' gözetleme kulesi, 'Wartung' ise bakım demektir; ikisi de kelimenin eski 'göz kulak olmak' anlamını korur. Bir şeyi gözetleyen kişi, olmasını da beklediği için anlam 'beklemek'e kaydı.",
+    "summary": "Yani warten, ilk anlamıyla gözünü bir şeyden ayırmadan onu gözetlemektir."
+  },
+  {
+    "id": "de-schlimm",
+    "word": "schlimm",
+    "lang": "de",
+    "pos": "sıfat",
+    "meaning": "Kötü, fena, ağır.",
+    "journey": [
+      {
+        "lang": "Orta Yüksek Almanca",
+        "form": "slimp",
+        "note": "'Eğri, çarpık, yamuk' demekti."
+      },
+      {
+        "lang": "Almanca",
+        "form": "schlimm",
+        "note": "'Doğru olmayan' anlamından 'kötü, fena' anlamına geçti."
+      }
+    ],
+    "origin": {
+      "form": "slimp",
+      "explanations": [
+        "Orta Yüksek Almancadaki 'slimp' (eğri, çarpık) kelimesinden gelir.",
+        "Daha eski kökeni kesin değildir."
+      ]
+    },
+    "fact": "Birçok dilde 'düz' iyiyle, 'eğri' kötüyle eşleştirilir. Türkçede de 'doğru' hem düz hem dürüst, 'eğri' hem çarpık hem hileli demektir; Almanca 'schlimm' aynı mantıkla 'yamuk'tan 'kötü'ye geçmiştir.",
+    "summary": "Yani schlimm bir şey, kelimenin ilk anlamıyla 'yamuk' olan şeydir."
+  },
+  {
+    "id": "de-fesch",
+    "word": "fesch",
+    "lang": "de",
+    "pos": "sıfat",
+    "meaning": "Şık, alımlı (özellikle Avusturya'da).",
+    "journey": [
+      {
+        "lang": "Latince",
+        "form": "factio",
+        "note": "'Yapma, yapılış' demekti."
+      },
+      {
+        "lang": "Eski Fransızca",
+        "form": "façon",
+        "note": "'Biçim, tarz' anlamına geldi."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "fashionable",
+        "note": "'Modaya uygun, şık' demektir."
+      },
+      {
+        "lang": "Almanca (Viyana)",
+        "form": "fesch",
+        "note": "İngilizce kelime kısaltılarak 'şık, alımlı' anlamında benimsendi."
+      }
+    ],
+    "origin": {
+      "form": "fashionable",
+      "explanations": [
+        "İngilizce 'fashionable' (modaya uygun) kelimesinin kısaltılmasıyla oluşmuştur.",
+        "Bu kelime de Fransızca 'façon' üzerinden Latince 'factio' (yapma) kelimesine dayanır."
+      ]
+    },
+    "fact": "Kelime özellikle Viyana ve Avusturya'da yaygındır ve kulağa tamamen Almanca gelir; ama aslında İngilizcenin uzun bir kelimesinden geriye kalan ilk hecedir.",
+    "summary": "Yani fesch, İngilizce 'fashionable' kelimesinin Viyana usulü kısaltılmış hâlidir."
+  },
+  {
+    "id": "de-laune",
+    "word": "Laune",
+    "lang": "de",
+    "pos": "isim",
+    "meaning": "Ruh hâli, keyif.",
+    "journey": [
+      {
+        "lang": "Latince",
+        "form": "luna",
+        "note": "'Ay' demekti."
+      },
+      {
+        "lang": "Orta Yüksek Almanca",
+        "form": "lûne",
+        "note": "'Ay', 'ayın evresi' ve 'değişken ruh hâli' anlamlarında kullanıldı."
+      },
+      {
+        "lang": "Almanca",
+        "form": "Laune",
+        "note": "Bugün 'ruh hâli, keyif' demektir: 'gute Laune' (iyi keyif)."
+      }
+    ],
+    "origin": {
+      "form": "luna",
+      "explanations": [
+        "Latince 'luna' (ay) kelimesinden gelir.",
+        "Ayın evrelerinin insanın ruh hâlini değiştirdiğine dair eski inanç, kelimenin anlamını 'ay'dan 'ruh hâli'ne taşımıştır."
+      ]
+    },
+    "fact": "İngilizce 'lunatic' (deli) kelimesi de aynı inanca dayanır: ayın etkisiyle aklını yitiren kişi. Almancada ise 'launisch' (dakikası dakikasına uymayan, kaprisli) sıfatı, ay gibi değişken olmayı anlatır.",
+    "summary": "Yani Laune, ruh hâlimizin ay gibi değiştiğine dair eski bir inancın kelimesidir."
+  },
+  {
+    "id": "de-schmetterling",
+    "word": "Schmetterling",
+    "lang": "de",
+    "pos": "isim",
+    "meaning": "Kelebek.",
+    "journey": [
+      {
+        "lang": "Çekçe",
+        "form": "smetana",
+        "note": "'Kaymak, krema' demekti."
+      },
+      {
+        "lang": "Doğu Orta Almanca",
+        "form": "Schmetten",
+        "note": "Saksonya ve çevresinde 'krema' anlamında kullanıldı."
+      },
+      {
+        "lang": "Almanca",
+        "form": "Schmetterling",
+        "note": "'-ling' ekiyle 'kremacık' gibi bir anlam taşıyan bu isim kelebeğin adı oldu."
+      }
+    ],
+    "origin": {
+      "form": "smetana",
+      "explanations": [
+        "Çekçe 'smetana' (kaymak, krema) kelimesinden Almancaya geçen 'Schmetten' kelimesine dayanır.",
+        "Kelebeklerin süte ve kremaya konmasından ya da bu konudaki halk inançlarından dolayı böyle adlandırıldığı düşünülür."
+      ]
+    },
+    "fact": "İngilizce 'butterfly' (tereyağı sineği) kelimesi de kelebeği süt ürünleriyle ilişkilendirir. Eskiden cadıların kelebek kılığına girip kaymak çaldığına inanıldığı anlatılır; ama bu açıklama kesin değildir.",
+    "summary": "Yani Schmetterling, kelimenin ilk anlamıyla 'krema böceği'dir."
+  },
+  {
+    "id": "de-tulpe",
+    "word": "Tulpe",
+    "lang": "de",
+    "pos": "isim",
+    "meaning": "Lale.",
+    "journey": [
+      {
+        "lang": "Farsça",
+        "form": "دلبند (dulband)",
+        "note": "'Sarık' demekti."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "tülbent",
+        "note": "İnce kumaş ve sarık anlamında kullanıldı."
+      },
+      {
+        "lang": "Yeni Latince",
+        "form": "tulipa",
+        "note": "Avrupalılar çiçeğe bu adı verdi."
+      },
+      {
+        "lang": "Almanca",
+        "form": "Tulipan → Tulpe",
+        "note": "Önce 'Tulipan' biçiminde alındı, zamanla kısalarak 'Tulpe' oldu."
+      }
+    ],
+    "origin": {
+      "form": "dulband",
+      "explanations": [
+        "Farsça 'dulband' (sarık) kelimesinden Türkçe 'tülbent' üzerinden Avrupa dillerine geçmiştir.",
+        "Çiçeğin sarığa benzetilmesinden ya da Avrupalı gezginlerin sarığı süsleyen çiçeğin adını yanlış anlamasından kaynaklandığı düşünülür; hangisi olduğu kesin değildir."
+      ]
+    },
+    "fact": "Türkçede bu çiçeğin adı 'tülbent' değil, Farsçadan gelen 'lale'dir. Yani Avrupa dilleri çiçeğe, onu yetiştiren Osmanlıların kullanmadığı bir adı vermiştir.",
+    "summary": "Yani Tulpe, adını Türkçedeki 'tülbent' kelimesinden, yani bir sarıktan alan çiçektir."
   }
 ]
