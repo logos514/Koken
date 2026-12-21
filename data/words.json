@@ -4481,5 +4481,693 @@
     },
     "fact": "Türkçede bu çiçeğin adı 'tülbent' değil, Farsçadan gelen 'lale'dir. Yani Avrupa dilleri çiçeğe, onu yetiştiren Osmanlıların kullanmadığı bir adı vermiştir.",
     "summary": "Yani Tulpe, adını Türkçedeki 'tülbent' kelimesinden, yani bir sarıktan alan çiçektir."
+  },
+  {
+    "id": "tr-eglenmek",
+    "word": "eğlenmek",
+    "lang": "tr",
+    "pos": "fiil",
+    "meaning": "Hoşça vakit geçirmek.",
+    "journey": [
+      {
+        "lang": "Eski Türkçe",
+        "form": "eğle-",
+        "note": "'Alıkoymak, oyalamak, durdurmak' anlamında bir fiil olduğu düşünülür."
+      },
+      {
+        "lang": "Osmanlı Türkçesi",
+        "form": "eğlenmek",
+        "note": "'Bir yerde durmak, oyalanmak, beklemek' demekti."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "eğlenmek",
+        "note": "'Oyalanmak' anlamından 'hoşça vakit geçirmek' anlamına kaydı."
+      }
+    ],
+    "origin": {
+      "form": "eğle-",
+      "explanations": [
+        "'Alıkoymak, oyalamak' anlamındaki eski 'eğle-' fiilinden türediği düşünülür.",
+        "Dönüşlülük eki '-n-' ile 'kendini oyalamak, bir yerde durmak' anlamı kazanmıştır."
+      ]
+    },
+    "fact": "Eski metinlerde 'biraz eğlen' demek 'biraz bekle, dur' anlamına gelirdi. Bir yerde oyalanmak zamanla keyifli vakit geçirmekle özdeşleşti ve kelimenin bugünkü neşeli anlamı doğdu.",
+    "summary": "Yani eğlenmek, aslında bir yerde oyalanıp kalmaktır; sonradan bu oyalanmanın tadı çıkarılmaya başlanmıştır."
+  },
+  {
+    "id": "tr-aldatmak",
+    "word": "aldatmak",
+    "lang": "tr",
+    "pos": "fiil",
+    "meaning": "Kandırmak; sadakatsizlik etmek.",
+    "journey": [
+      {
+        "lang": "Eski Türkçe",
+        "form": "al",
+        "note": "'Hile, düzen, oyun' demekti."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "aldatmak",
+        "note": "'Hile' anlamındaki kelimeden türeyen fiil, 'birini hileyle yanıltmak' anlamına geldi."
+      }
+    ],
+    "origin": {
+      "form": "al",
+      "explanations": [
+        "Eski Türkçede 'hile, düzen' anlamındaki 'al' kelimesinden türediği kabul edilir.",
+        "Bu 'al', 'almak' fiiliyle ve 'kırmızı' anlamındaki 'al' ile ilgili değildir; aynı söylenişe sahip ayrı bir kelimedir."
+      ]
+    },
+    "fact": "'Hile' anlamındaki 'al' kelimesi tek başına artık kullanılmaz; ama 'aldatmak' ve 'aldanmak' fiillerinin içinde yaşamaya devam eder. Kelime görünüşte 'almak' ile ilgiliymiş gibi dursa da bu bir rastlantıdır.",
+    "summary": "Yani aldatmak, kayıp bir 'hile' kelimesinin bugüne kalmış izidir."
+  },
+  {
+    "id": "tr-perisan",
+    "word": "perişan",
+    "lang": "tr",
+    "pos": "sıfat",
+    "meaning": "Bitkin, harap, kötü durumda.",
+    "journey": [
+      {
+        "lang": "Farsça",
+        "form": "پریشان (parīšān)",
+        "note": "'Dağınık, saçılmış, karmakarışık' demekti."
+      },
+      {
+        "lang": "Osmanlı Türkçesi",
+        "form": "پریشان (perîşân)",
+        "note": "Divan şiirinde sevgilinin dağınık saçları için sıkça kullanıldı."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "perişan",
+        "note": "'Dağınık'tan 'darmadağın olmuş, harap, bitkin' anlamına kaydı."
+      }
+    ],
+    "origin": {
+      "form": "parīšān",
+      "explanations": [
+        "Farsçada 'dağınık, saçılmış' anlamındaki 'parīšān' kelimesinden gelir.",
+        "Kelimenin daha eski kökeni hakkında çeşitli görüşler vardır; kesin değildir."
+      ]
+    },
+    "fact": "Divan şiirinde 'zülf-i perîşân', yani 'dağınık saç', güzelliğin bir işaretiydi. Bugün ise biri için 'perişan oldu' dendiğinde, saçının değil hayatının darmadağın olduğu anlaşılır.",
+    "summary": "Yani perişan, önce dağınık saçları, sonra darmadağın olmuş insanları anlatan bir kelimedir."
+  },
+  {
+    "id": "tr-hayran",
+    "word": "hayran",
+    "lang": "tr",
+    "pos": "sıfat",
+    "meaning": "Birini ya da bir şeyi çok beğenen.",
+    "journey": [
+      {
+        "lang": "Arapça",
+        "form": "حَيْرَان (ḥayrān)",
+        "note": "'Şaşkın, ne yapacağını bilmeyen' demekti."
+      },
+      {
+        "lang": "Osmanlı Türkçesi",
+        "form": "حیران (hayrân)",
+        "note": "'Şaşkınlık içinde kalmış' anlamında kullanıldı."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "hayran",
+        "note": "'Bir şeyin güzelliği karşısında şaşkına dönmüş', oradan da 'çok beğenen' anlamına geldi."
+      }
+    ],
+    "origin": {
+      "form": "ḥ-y-r",
+      "explanations": [
+        "Arapçada 'şaşırmak, ne yapacağını bilememek' anlamındaki ḥ-y-r kökünden türemiştir.",
+        "'Hayret' ve 'hayretler içinde kalmak' ifadeleri de aynı köke dayanır."
+      ]
+    },
+    "fact": "Kelimenin ilk anlamında olumlu bir şey yoktu: hayran kişi yolunu kaybetmiş, şaşkın biriydi. Güzellik karşısında dili tutulan insan da şaşkın sayıldığı için kelime 'beğeni' anlamına kaydı.",
+    "summary": "Yani hayran olmak, ilk anlamıyla bir şey karşısında şaşırıp kalmaktır."
+  },
+  {
+    "id": "tr-zavalli",
+    "word": "zavallı",
+    "lang": "tr",
+    "pos": "sıfat",
+    "meaning": "Acınacak durumda olan.",
+    "journey": [
+      {
+        "lang": "Arapça",
+        "form": "زَوَال (zawāl)",
+        "note": "'Sona erme, düşüş' ve güneşin tepe noktasından inmeye başlaması demekti."
+      },
+      {
+        "lang": "Osmanlı Türkçesi",
+        "form": "zevâl",
+        "note": "'Gerileme, yok olma' anlamında kullanıldı."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "zavallı",
+        "note": "Türkçe '-lı' ekiyle 'düşüşe uğramış, acınacak' anlamında sıfat oldu."
+      }
+    ],
+    "origin": {
+      "form": "zawāl",
+      "explanations": [
+        "Arapça 'zawāl' (sona erme, düşüş) kelimesine Türkçe '-lı' ekinin eklenmesiyle oluştuğu kabul edilir."
+      ]
+    },
+    "fact": "Eski zaman hesabında güneşin tepe noktasına ulaşıp batıya doğru inmeye başladığı ana 'zeval vakti' denirdi. 'Zevale uğramak' deyimi de bir şeyin sönmeye başlamasını anlatır; zavallı kişi de talihi düşüşe geçmiş kişidir.",
+    "summary": "Yani zavallı, güneşi tepe noktasını geçmiş, düşüşe başlamış kişidir."
+  },
+  {
+    "id": "tr-kaldirim",
+    "word": "kaldırım",
+    "lang": "tr",
+    "pos": "isim",
+    "meaning": "Yolun kenarındaki, yayalar için yükseltilmiş kısım.",
+    "journey": [
+      {
+        "lang": "Türkçe",
+        "form": "kaldırmak",
+        "note": "'Yukarı almak, yükseltmek' demektir."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "kaldırım",
+        "note": "'-ım' ekiyle 'yükseltilmiş yer', yani taş döşenerek yükseltilmiş yol anlamına geldi."
+      }
+    ],
+    "origin": {
+      "form": "kaldır-",
+      "explanations": [
+        "'Yükseltmek' anlamındaki 'kaldırmak' fiilinden '-ım' ekiyle türemiştir.",
+        "İlk anlamı, çamurdan korunmak için taşla döşenip yükseltilmiş yoldur."
+      ]
+    },
+    "fact": "Eskiden 'kaldırım' yalnızca yaya yolu değil, taşla döşenmiş her türlü yoldu. Kelime komşu dillere de geçmiştir; Yunancadaki 'kalntirími' (taş döşeli yol) bunlardan biridir.",
+    "summary": "Yani kaldırım, kelimenin ilk anlamıyla çamurun üstüne 'kaldırılmış' bir yoldur."
+  },
+  {
+    "id": "tr-biber",
+    "word": "biber",
+    "lang": "tr",
+    "pos": "isim",
+    "meaning": "Acı ya da tatlı meyveli bir bitki; tane biber.",
+    "journey": [
+      {
+        "lang": "Sanskritçe",
+        "form": "पिप्पली (pippalī)",
+        "note": "Hindistan'daki uzun biber bitkisinin adıydı."
+      },
+      {
+        "lang": "Eski Yunanca",
+        "form": "πέπερι (péperi)",
+        "note": "Baharat ticaretiyle Akdeniz'e ulaştı."
+      },
+      {
+        "lang": "Yunanca",
+        "form": "πιπέρι (pipéri)",
+        "note": "Bizans döneminde kullanılan biçim."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "biber",
+        "note": "Muhtemelen Yunanca üzerinden Türkçeye geçti."
+      }
+    ],
+    "origin": {
+      "form": "pippalī",
+      "explanations": [
+        "Sanskritçe 'pippalī' (uzun biber) kelimesinden gelir.",
+        "İngilizce 'pepper' ve Almanca 'Pfeffer' de aynı kelimenin Latince 'piper' biçiminden türemiştir."
+      ]
+    },
+    "fact": "Bugün sofralarımızdaki kırmızı ve yeşil biberler aslında Amerika kökenlidir ve Hint biberiyle akraba değildir. Avrupalılar Amerika'da buldukları bu acı bitkiye, tanıdıkları acı baharatın adını verdiler.",
+    "summary": "Yani biber, binlerce yıl önce Hindistan'dan gelen bir baharatın adını taşıyan, ama çoğu zaman Amerika'dan gelmiş bir sebzedir."
+  },
+  {
+    "id": "en-travel",
+    "word": "travel",
+    "lang": "en",
+    "pos": "fiil",
+    "meaning": "Yolculuk etmek, seyahat etmek.",
+    "journey": [
+      {
+        "lang": "Eski Fransızca",
+        "form": "travailler",
+        "note": "'Eziyet etmek, zahmet çekmek, çalışmak' demekti."
+      },
+      {
+        "lang": "Orta İngilizce",
+        "form": "travailen",
+        "note": "'Zahmet çekmek' ve 'yorucu bir yolculuk yapmak' anlamlarında kullanıldı."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "travel",
+        "note": "Yalnızca 'yolculuk etmek' anlamı kaldı."
+      }
+    ],
+    "origin": {
+      "form": "travailler",
+      "explanations": [
+        "Fransızca 'travailler' (zahmet çekmek, bugün 'çalışmak') fiilinden gelir.",
+        "Bu fiilin, Latincede üç kazıklı bir işkence aletinin adı olduğu düşünülen 'tripalium' kelimesine dayandığı sık söylenir; ancak bu açıklama kesin değildir."
+      ]
+    },
+    "fact": "İngilizcedeki 'travail' (zahmet, çile) ile 'travel' aslında aynı kelimenin iki biçimidir. Orta Çağ'da yolculuk tehlikeli ve yorucuydu; 'zahmet çekmek' ile 'yola çıkmak' neredeyse aynı şeydi.",
+    "summary": "Yani travel, eskiden yolculuğun ne kadar çileli olduğunu hatırlatan bir fiildir."
+  },
+  {
+    "id": "en-decimate",
+    "word": "decimate",
+    "lang": "en",
+    "pos": "fiil",
+    "meaning": "Büyük ölçüde yok etmek, kırıp geçirmek.",
+    "journey": [
+      {
+        "lang": "Latince",
+        "form": "decimare",
+        "note": "'Onda birini seçmek', özellikle askerî cezada 'her on kişiden birini öldürmek' demekti."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "decimate",
+        "note": "Önce bu Roma cezasını, sonra 'büyük kayba uğratmak' anlamını anlattı."
+      }
+    ],
+    "origin": {
+      "form": "decimus",
+      "explanations": [
+        "Latince 'decimus' (onuncu) kelimesinden türeyen 'decimare' fiilinden gelir.",
+        "Aynı kökten gelen 'decimal' (ondalık) kelimesi de 'on' sayısıyla ilgilidir."
+      ]
+    },
+    "fact": "Roma ordusunda isyan eden ya da kaçan birliklerde, kura ile her on askerden biri cezalandırılırdı. Bugün kelime 'onda bir' değil, genellikle neredeyse tamamını yok etmek anlamında kullanılır.",
+    "summary": "Yani decimate, kelimenin ilk anlamıyla 'onda birini' yok etmektir; bugün ise çok daha fazlasını anlatır."
+  },
+  {
+    "id": "en-egregious",
+    "word": "egregious",
+    "lang": "en",
+    "pos": "sıfat",
+    "meaning": "Göze batacak kadar kötü, korkunç.",
+    "journey": [
+      {
+        "lang": "Latince",
+        "form": "egregius",
+        "note": "'Sürüden ayrılan, seçkin, üstün' demekti: 'e' (dışarı) ve 'grex' (sürü)."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "egregious",
+        "note": "Önce 'seçkin, dikkat çekici' anlamında kullanıldı."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "egregious",
+        "note": "İronik kullanımlarla 'göze batacak kadar kötü' anlamı ağır bastı."
+      }
+    ],
+    "origin": {
+      "form": "grex",
+      "explanations": [
+        "Latince 'grex' (sürü) kelimesinden türemiş 'egregius' (sürüden ayrılan) sıfatından gelir.",
+        "'Gregarious' (sürü hâlinde yaşayan, sokulgan) ve 'congregation' (cemaat) de aynı köke dayanır."
+      ]
+    },
+    "fact": "Sürüden ayrılmak önce iyi bir şeydi: seçkin olmak demekti. Ama kalabalıktan ayrışan şey kötü de olabilir; ironiyle kullanıla kullanıla kelime neredeyse tamamen olumsuz anlama geçti.",
+    "summary": "Yani egregious, 'sürüden ayrılan'ın önce 'seçkin', sonra 'rezil' olmasıdır."
+  },
+  {
+    "id": "en-sinister",
+    "word": "sinister",
+    "lang": "en",
+    "pos": "sıfat",
+    "meaning": "Uğursuz, kötü niyetli.",
+    "journey": [
+      {
+        "lang": "Latince",
+        "form": "sinister",
+        "note": "'Sol, sol taraf' demekti."
+      },
+      {
+        "lang": "Eski Fransızca",
+        "form": "senestre",
+        "note": "'Sol' ve 'uğursuz' anlamlarında kullanıldı."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "sinister",
+        "note": "'Uğursuz, tehditkâr, kötü niyetli' anlamı yerleşti."
+      }
+    ],
+    "origin": {
+      "form": "sinister",
+      "explanations": [
+        "Latince 'sinister' (sol) kelimesinden gelir.",
+        "Soldan gelen işaretlerin kötü sayılması, kelimenin 'uğursuz' anlamını kazanmasına yol açmıştır; kelimenin daha eski kökeni kesin değildir."
+      ]
+    },
+    "fact": "Arma biliminde kalkan üzerindeki 'sol' taraf hâlâ 'sinister' diye anılır. Türkçede de 'sağ' hem bir yön hem 'sağlıklı, diri' demektir; birçok kültürde sol, sağın gölgesinde kalmıştır.",
+    "summary": "Yani sinister bir şey, kelimenin ilk anlamıyla sadece 'soldan gelen'dir."
+  },
+  {
+    "id": "en-treacle",
+    "word": "treacle",
+    "lang": "en",
+    "pos": "isim",
+    "meaning": "Şeker pekmezi, koyu şurup.",
+    "journey": [
+      {
+        "lang": "Eski Yunanca",
+        "form": "θηριακή (thēriakē)",
+        "note": "'Yabani hayvan (ısırığına) karşı ilaç' demekti; 'thērion' (yabani hayvan) kelimesinden."
+      },
+      {
+        "lang": "Latince",
+        "form": "theriaca",
+        "note": "Panzehir anlamında kullanıldı."
+      },
+      {
+        "lang": "Eski Fransızca",
+        "form": "triacle",
+        "note": "Her derde deva sayılan ilaç macunu."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "treacle",
+        "note": "İlaçların tatlandırıldığı koyu şurup, sonunda şekerli şurubun kendisi oldu."
+      }
+    ],
+    "origin": {
+      "form": "thērion",
+      "explanations": [
+        "Eski Yunanca 'thērion' (yabani hayvan) kelimesinden türeyen 'thēriakē' (hayvan zehrine karşı ilaç) kelimesinden gelir."
+      ]
+    },
+    "fact": "Aynı Yunanca kelime Arapça üzerinden Osmanlı Türkçesine 'tiryak' olarak geçti; afyonlu panzehir macunlarına bu ad verilirdi. Bir şeye düşkün olana bugün hâlâ 'tiryaki' dememiz bu macuna bağımlılıktan gelir.",
+    "summary": "Yani treacle ile 'tiryaki' kardeştir: ikisi de yılan zehrine karşı yapılmış eski bir ilacın adını taşır."
+  },
+  {
+    "id": "en-window",
+    "word": "window",
+    "lang": "en",
+    "pos": "isim",
+    "meaning": "Pencere.",
+    "journey": [
+      {
+        "lang": "Eski İskandinav dili",
+        "form": "vindauga",
+        "note": "'Rüzgâr gözü' demekti: 'vindr' (rüzgâr) ve 'auga' (göz)."
+      },
+      {
+        "lang": "Orta İngilizce",
+        "form": "windoge",
+        "note": "Vikinglerle gelen kelime İngilizceye yerleşti."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "window",
+        "note": "Bugünkü biçimini aldı."
+      }
+    ],
+    "origin": {
+      "form": "vindauga",
+      "explanations": [
+        "Eski İskandinav dilinde 'rüzgâr' ve 'göz' kelimelerinin birleşmesinden oluşan 'vindauga' kelimesinden gelir."
+      ]
+    },
+    "fact": "Eski evlerde pencere camsız bir delikti; içeri hem ışık hem rüzgâr girerdi. Eski İngilizcede de pencereye benzer bir mantıkla 'göz deliği' anlamına gelen 'ēagþyrel' denirdi.",
+    "summary": "Yani window, kelimenin ilk anlamıyla evin 'rüzgâr gözü'dür."
+  },
+  {
+    "id": "en-glamour",
+    "word": "glamour",
+    "lang": "en",
+    "pos": "isim",
+    "meaning": "Göz kamaştırıcı çekicilik, ihtişam.",
+    "journey": [
+      {
+        "lang": "Yunanca",
+        "form": "γραμματική (grammatikē)",
+        "note": "'Yazı bilgisi, dil bilgisi' demekti."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "grammar / gramarye",
+        "note": "Orta Çağ'da okumuş insanların gizemli bilgisi, hatta büyü ile ilişkilendirildi."
+      },
+      {
+        "lang": "İskoç İngilizcesi",
+        "form": "glamour",
+        "note": "'Grammar' kelimesinin değişmiş biçimi; 'büyü, göz boyama' demekti."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "glamour",
+        "note": "'Büyüleyici çekicilik' anlamına kaydı."
+      }
+    ],
+    "origin": {
+      "form": "grammar",
+      "explanations": [
+        "İngilizce 'grammar' (dil bilgisi) kelimesinin İskoç İngilizcesindeki değişmiş biçimidir.",
+        "Okuma yazma bilgisinin halk gözünde büyüyle ilişkilendirilmesi bu anlam kaymasını açıklar."
+      ]
+    },
+    "fact": "Okuma yazmanın az kişiye özgü olduğu çağlarda, kitaplardan bilgi edinen insanlar gizemli güçlere sahip sayılırdı. Bugün podyumlardaki ışıltıyı anlatan kelime, aslında 'dil bilgisi'nin kuzenidir.",
+    "summary": "Yani glamour, büyüye dönüşmüş bir 'dil bilgisi'dir."
+  },
+  {
+    "id": "de-erfahren",
+    "word": "erfahren",
+    "lang": "de",
+    "pos": "fiil",
+    "meaning": "Öğrenmek, haber almak; yaşayarak tecrübe etmek.",
+    "journey": [
+      {
+        "lang": "Eski Yüksek Almanca",
+        "form": "irfaran",
+        "note": "'Yolculuk ederek bir yere ulaşmak, gezip görmek' demekti."
+      },
+      {
+        "lang": "Orta Yüksek Almanca",
+        "form": "ervarn",
+        "note": "'Gezerek tanımak, öğrenmek' anlamında kullanıldı."
+      },
+      {
+        "lang": "Almanca",
+        "form": "erfahren",
+        "note": "'Öğrenmek, haberdar olmak' anlamı yerleşti; sıfat olarak 'tecrübeli' demektir."
+      }
+    ],
+    "origin": {
+      "form": "faran",
+      "explanations": [
+        "'Gitmek, yolculuk etmek' anlamındaki 'faran' (bugünkü 'fahren') fiiline 'ir-/er-' ön ekinin eklenmesiyle oluşmuştur."
+      ]
+    },
+    "fact": "'Erfahrung' (deneyim) kelimesi de buradan gelir; deneyim, ilk anlamıyla yolda kazanılan bilgidir. Türkçedeki 'çok gezen mi bilir, çok okuyan mı' sözü de aynı fikri taşır.",
+    "summary": "Yani erfahren, bir şeyi kelimenin tam anlamıyla 'yolculuk ederek' öğrenmektir."
+  },
+  {
+    "id": "de-heiraten",
+    "word": "heiraten",
+    "lang": "de",
+    "pos": "fiil",
+    "meaning": "Evlenmek.",
+    "journey": [
+      {
+        "lang": "Eski Yüksek Almanca",
+        "form": "hīrāt",
+        "note": "'Evlilik' anlamında bir isimdi."
+      },
+      {
+        "lang": "Orta Yüksek Almanca",
+        "form": "hīrāt",
+        "note": "'Evlilik' anlamında kullanılmaya devam etti; zamanla bu isimden 'evlenmek' fiili türedi."
+      },
+      {
+        "lang": "Almanca",
+        "form": "heiraten",
+        "note": "Bugünkü biçimini aldı."
+      }
+    ],
+    "origin": {
+      "form": "hīrāt",
+      "explanations": [
+        "Genellikle 'ev halkı, aile' anlamındaki bir kök ile 'ev düzeni, geçim' anlamındaki 'rāt' kelimesinin birleşmesi olarak açıklanır; ayrıntılar kesin değildir.",
+        "İkinci parça, bugün 'öğüt' anlamına gelen 'Rat' kelimesiyle aynıdır; 'Vorrat' (erzak) kelimesi eski 'geçim, ev eşyası' anlamını korur."
+      ]
+    },
+    "fact": "Kelimenin ilk anlamı romantik değil, oldukça pratiktir: bir ev kurmak ve ev halkının geçimini düzenlemek. Türkçedeki 'ev bark sahibi olmak' deyimi de evliliği aynı açıdan anlatır.",
+    "summary": "Yani heiraten, ilk anlamıyla bir 'ev düzeni' kurmaktır."
+  },
+  {
+    "id": "de-brav",
+    "word": "brav",
+    "lang": "de",
+    "pos": "sıfat",
+    "meaning": "Uslu, söz dinleyen.",
+    "journey": [
+      {
+        "lang": "İtalyanca",
+        "form": "bravo",
+        "note": "'Cesur, gözü pek; vahşi' demekti."
+      },
+      {
+        "lang": "Fransızca",
+        "form": "brave",
+        "note": "'Cesur, yiğit' anlamında kullanıldı."
+      },
+      {
+        "lang": "Almanca",
+        "form": "brav",
+        "note": "Önce 'yiğit, dürüst', sonra 'uslu, terbiyeli' anlamına geldi."
+      }
+    ],
+    "origin": {
+      "form": "bravo",
+      "explanations": [
+        "İtalyanca 'bravo' (cesur) kelimesinden Fransızca üzerinden gelir.",
+        "İtalyanca kelimenin daha eski kökeni kesin değildir; Latince 'barbarus' (yabancı, barbar) ile ilişkilendirenler vardır."
+      ]
+    },
+    "fact": "Fransızcada 'brave' bugün hâlâ 'cesur' demektir, ama Almancada 'ein braves Kind' cesur değil uslu bir çocuktur. Aynı kökten gelen 'Bravo!' ünlemi ise tiyatrolarda 'aferin, yaşa' anlamında kullanılır.",
+    "summary": "Yani brav, 'gözü kara' bir kelimenin zamanla 'uslu'ya dönüşmesidir."
+  },
+  {
+    "id": "de-frech",
+    "word": "frech",
+    "lang": "de",
+    "pos": "sıfat",
+    "meaning": "Küstah, yüzsüz, arsız.",
+    "journey": [
+      {
+        "lang": "Eski Yüksek Almanca",
+        "form": "freh",
+        "note": "'Açgözlü, hırslı' demekti."
+      },
+      {
+        "lang": "Orta Yüksek Almanca",
+        "form": "vrech",
+        "note": "'Cesur, gözü pek, atak' anlamına kaydı."
+      },
+      {
+        "lang": "Almanca",
+        "form": "frech",
+        "note": "'Küstah, saygısız' anlamı yerleşti."
+      }
+    ],
+    "origin": {
+      "form": "freh",
+      "explanations": [
+        "Eski Yüksek Almancadaki 'freh' (açgözlü) kelimesinden gelir.",
+        "Daha eski kökeni kesin değildir."
+      ]
+    },
+    "fact": "Kelime anlam yolculuğunda önce olumlu bir duraktan geçti: Orta Çağ'da 'frech' bir şövalye için övgü olabilirdi. Gözü peklik zamanla saygısızlık olarak görülünce kelime bugünkü 'küstah' anlamına yerleşti.",
+    "summary": "Yani frech, 'açgözlü'den 'gözü pek'e, oradan da 'küstah'a uzanan bir sıfattır."
+  },
+  {
+    "id": "de-gemein",
+    "word": "gemein",
+    "lang": "de",
+    "pos": "sıfat",
+    "meaning": "Kötü niyetli, adi; ortak.",
+    "journey": [
+      {
+        "lang": "Eski Yüksek Almanca",
+        "form": "gimeini",
+        "note": "'Ortak, herkese ait' demekti."
+      },
+      {
+        "lang": "Orta Yüksek Almanca",
+        "form": "gemeine",
+        "note": "'Ortak' ve 'sıradan, halktan' anlamlarında kullanıldı."
+      },
+      {
+        "lang": "Almanca",
+        "form": "gemein",
+        "note": "'Bayağı', oradan da 'kötü niyetli, adi' anlamı ağır bastı."
+      }
+    ],
+    "origin": {
+      "form": "gimeini",
+      "explanations": [
+        "Eski Yüksek Almancadaki 'gimeini' (ortak) kelimesinden gelir.",
+        "Latince 'communis' (ortak) ile akraba olduğu kabul edilir."
+      ]
+    },
+    "fact": "Eski anlam bugün başka kelimelerde yaşıyor: 'Gemeinde' belediye ya da cemaat, 'gemeinsam' birlikte demektir. 'Herkese ait olan' önce 'sıradan', sonra 'bayağı' ve sonunda 'kötü' sayılmıştır.",
+    "summary": "Yani gemein, 'herkesin ortak malı' olmaktan 'adi' olmaya düşmüş bir sıfattır."
+  },
+  {
+    "id": "de-pech",
+    "word": "Pech",
+    "lang": "de",
+    "pos": "isim",
+    "meaning": "Şanssızlık; zift.",
+    "journey": [
+      {
+        "lang": "Latince",
+        "form": "pix",
+        "note": "'Zift, katran' demekti."
+      },
+      {
+        "lang": "Eski Yüksek Almanca",
+        "form": "peh",
+        "note": "'Zift' anlamında kullanıldı."
+      },
+      {
+        "lang": "Almanca",
+        "form": "Pech",
+        "note": "Hem 'zift' hem de 'şanssızlık' anlamına gelir."
+      }
+    ],
+    "origin": {
+      "form": "pix",
+      "explanations": [
+        "Latince 'pix' (zift) kelimesinden gelir.",
+        "İngilizce 'pitch' (zift) de aynı Latince kelimeden alınmıştır."
+      ]
+    },
+    "fact": "Eskiden kuşlar dallara sürülen yapışkan ziftle yakalanırdı; zifte konan kuş kurtulamazdı. Almancada şanssız kişiye bugün hâlâ 'Pechvogel', yani 'zift kuşu' denir.",
+    "summary": "Yani Pech, kelimenin ilk anlamıyla insanın üstüne yapışıp kalan bir 'zift'tir."
+  },
+  {
+    "id": "de-frauenzimmer",
+    "word": "Frauenzimmer",
+    "lang": "de",
+    "pos": "isim",
+    "meaning": "Kadın (eskimiş, çoğu zaman küçümseyici).",
+    "journey": [
+      {
+        "lang": "Orta Yüksek Almanca",
+        "form": "vrouwenzimmer",
+        "note": "'Kadınlar odası', yani saraydaki hanımların bölümü demekti."
+      },
+      {
+        "lang": "Erken Yeni Yüksek Almanca",
+        "form": "Frauenzimmer",
+        "note": "O bölümde yaşayan kadınların topluluğu anlamına geldi."
+      },
+      {
+        "lang": "Almanca",
+        "form": "Frauenzimmer",
+        "note": "Tek bir kadın için kullanılmaya başlandı; bugün eskimiş ve çoğu zaman küçümseyicidir."
+      }
+    ],
+    "origin": {
+      "form": "vrouwenzimmer",
+      "explanations": [
+        "'Frau' (kadın, hanım) ve 'Zimmer' (oda) kelimelerinin birleşmesinden oluşur."
+      ]
+    },
+    "fact": "Kelime önce bir mekânı, sonra oradaki insanları, en sonunda da tek bir kişiyi anlatır oldu. Türkçedeki 'harem' kelimesi de hem bir bölümü hem de orada yaşayan kadınları anlatabilir.",
+    "summary": "Yani Frauenzimmer, bir 'oda' adının zamanla bir insanın adına dönüşmesidir."
   }
 ]
