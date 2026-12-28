@@ -5169,5 +5169,687 @@
     },
     "fact": "Kelime önce bir mekânı, sonra oradaki insanları, en sonunda da tek bir kişiyi anlatır oldu. Türkçedeki 'harem' kelimesi de hem bir bölümü hem de orada yaşayan kadınları anlatabilir.",
     "summary": "Yani Frauenzimmer, bir 'oda' adının zamanla bir insanın adına dönüşmesidir."
+  },
+  {
+    "id": "tr-utanmak",
+    "word": "utanmak",
+    "lang": "tr",
+    "pos": "fiil",
+    "meaning": "Yaptığı ya da başına gelen bir şeyden dolayı sıkılıp mahcup olmak.",
+    "journey": [
+      {
+        "lang": "Eski Türkçe",
+        "form": "uvut",
+        "note": "'Utanç, haya, edep' demekti."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "utanmak",
+        "note": "'Utanç duymak' anlamında bugünkü fiil."
+      }
+    ],
+    "origin": {
+      "form": "uvut",
+      "explanations": [
+        "Eski Türkçede 'utanç, haya' anlamındaki 'uvut' kelimesiyle bağlantılı olduğu düşünülür; fiilin tam olarak nasıl türediği kesin değildir."
+      ]
+    },
+    "fact": "Türkçede utanç duygusu çoğu zaman bir erdem sayılır: 'utanmaz' ağır bir yakıştırmadır, 'utangaç' ise çoğu zaman sevimli bir özellik olarak görülür. 'Utanmasa' diye başlayan cümleler de birinin sınırı aştığını anlatır.",
+    "summary": "Yani utanmak, Türkçenin eski 'utanç, haya' kelimesiyle bağlantılı olduğu düşünülen bir fiildir."
+  },
+  {
+    "id": "tr-yasamak",
+    "word": "yaşamak",
+    "lang": "tr",
+    "pos": "fiil",
+    "meaning": "Hayatta olmak, ömür sürmek.",
+    "journey": [
+      {
+        "lang": "Eski Türkçe",
+        "form": "yaş",
+        "note": "'Yaş, ömür yılı' demekti."
+      },
+      {
+        "lang": "Eski Türkçe",
+        "form": "yaşa-",
+        "note": "'-a-' ekiyle 'ömür sürmek, yaşamak' anlamında fiil oldu."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "yaşamak",
+        "note": "Bugünkü biçimini aldı."
+      }
+    ],
+    "origin": {
+      "form": "yaş",
+      "explanations": [
+        "'Yaş, ömür' anlamındaki 'yaş' kelimesinden '-a-' ekiyle türemiştir.",
+        "Türkçede 'yaş' kelimesi 'taze, ıslak' anlamında da kullanılır; bazı dilciler bunların aynı kelime olduğunu düşünür, ama bu kesin değildir."
+      ]
+    },
+    "fact": "'Yaşasın!' ünlemi aslında 'uzun ömürlü olsun' dileğidir. Kelime, ömrü yıllarla sayan bir bakışın ürünüdür: yaşamak, yıl üstüne yıl eklemektir.",
+    "summary": "Yani yaşamak, kelimenin ilk anlamıyla 'yaş' biriktirmektir."
+  },
+  {
+    "id": "tr-comert",
+    "word": "cömert",
+    "lang": "tr",
+    "pos": "sıfat",
+    "meaning": "Eli açık, vermeyi seven.",
+    "journey": [
+      {
+        "lang": "Farsça",
+        "form": "جوانمرد (javānmard)",
+        "note": "'Genç adam, yiğit' demekti: 'javān' (genç) ve 'mard' (adam)."
+      },
+      {
+        "lang": "Osmanlı Türkçesi",
+        "form": "جوانمرد (civanmerd)",
+        "note": "'Yiğit, mert, eli açık kişi' anlamında kullanıldı."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "cömert",
+        "note": "Söyleyiş kısalarak 'eli açık' anlamıyla yerleşti."
+      }
+    ],
+    "origin": {
+      "form": "javānmard",
+      "explanations": [
+        "Farsça 'javān' (genç) ve 'mard' (adam, erkek) kelimelerinden oluşan 'javānmard' bileşiğinden gelir."
+      ]
+    },
+    "fact": "Kelimenin eski biçimi 'civanmert' bugün de 'yiğit ve cömert kişi' anlamında kullanılır. 'Civan' (genç, yakışıklı) ve 'mert' (yiğit) kelimeleri de dilimize ayrı ayrı girmiştir.",
+    "summary": "Yani cömert, 'genç yiğit' demek olan bir Farsça bileşiğin eli açıklığa dönüşmüş hâlidir."
+  },
+  {
+    "id": "tr-nazik",
+    "word": "nazik",
+    "lang": "tr",
+    "pos": "sıfat",
+    "meaning": "İnce davranışlı, kibar; hassas.",
+    "journey": [
+      {
+        "lang": "Farsça",
+        "form": "نازک (nāzuk)",
+        "note": "'İnce, narin, kırılgan' demekti."
+      },
+      {
+        "lang": "Osmanlı Türkçesi",
+        "form": "نازك (nâzik)",
+        "note": "Hem 'narin' hem 'ince davranışlı' anlamında kullanıldı."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "nazik",
+        "note": "Daha çok 'kibar' anlamıyla yerleşti."
+      }
+    ],
+    "origin": {
+      "form": "nāzuk",
+      "explanations": [
+        "Farsça 'nāzuk' (ince, narin) kelimesinden gelir.",
+        "'Naz' (cilve, kırıtma) kelimesiyle aynı köke dayandığı düşünülür."
+      ]
+    },
+    "fact": "Kelimenin eski 'kırılgan, hassas' anlamı bugün de yaşıyor: 'nazik bir durum' kibar bir durum değil, dikkat gerektiren hassas bir durumdur.",
+    "summary": "Yani nazik olmak, kelimenin ilk anlamıyla 'ince ve kırılgan' davranmaktır."
+  },
+  {
+    "id": "tr-hasta",
+    "word": "hasta",
+    "lang": "tr",
+    "pos": "sıfat",
+    "meaning": "Sağlığı bozulmuş.",
+    "journey": [
+      {
+        "lang": "Farsça",
+        "form": "خسته (xasta)",
+        "note": "'Yorgun, bitkin, yaralı' demekti."
+      },
+      {
+        "lang": "Osmanlı Türkçesi",
+        "form": "خسته (haste)",
+        "note": "'Bitkin, yaralı' ve 'hasta' anlamlarında kullanıldı."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "hasta",
+        "note": "'Sağlığı bozuk' anlamıyla yerleşti."
+      }
+    ],
+    "origin": {
+      "form": "xasta",
+      "explanations": [
+        "Farsça 'xasta' (yorgun, yaralı) kelimesinden gelir."
+      ]
+    },
+    "fact": "Türkçede 'bir şeyin hastası olmak', yani ona çok düşkün olmak, kelimenin 'bitkin düşmüş' anlamını hoş bir yöne çeker. Farsçada 'xasta' bugün de daha çok 'yorgun' demektir.",
+    "summary": "Yani hasta, Farsçada 'yorgun' olan birinin Türkçede 'sağlığı bozuk' sayılmasıdır."
+  },
+  {
+    "id": "tr-patlican",
+    "word": "patlıcan",
+    "lang": "tr",
+    "pos": "isim",
+    "meaning": "Mor kabuklu, etli bir sebze.",
+    "journey": [
+      {
+        "lang": "Farsça",
+        "form": "بادنجان (bādenjān)",
+        "note": "Bu sebzenin adıydı."
+      },
+      {
+        "lang": "Osmanlı Türkçesi",
+        "form": "پاطلیجان (patlıcan)",
+        "note": "Türkçe söyleyişe uyarlandı."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "patlıcan",
+        "note": "Bugünkü biçimini aldı."
+      }
+    ],
+    "origin": {
+      "form": "bādenjān",
+      "explanations": [
+        "Farsça 'bādenjān' kelimesinden gelir.",
+        "Daha öncesinde muhtemelen Hindistan dillerine dayanır; kesin değildir."
+      ]
+    },
+    "fact": "Aynı Farsça kelime Arapça üzerinden İspanyolcaya 'berenjena', Katalancaya 'albergínia', oradan Fransızcaya ve İngilizceye 'aubergine' olarak geçti. Yani İngiliz mutfağındaki 'aubergine' ile Türk mutfağındaki 'patlıcan' kardeştir.",
+    "summary": "Yani patlıcan, Farsçadan çıkıp hem Türk hem Avrupa mutfaklarına yayılmış bir kelimedir."
+  },
+  {
+    "id": "tr-tursu",
+    "word": "turşu",
+    "lang": "tr",
+    "pos": "isim",
+    "meaning": "Sirke ya da tuzlu suda bekletilerek ekşitilmiş sebze.",
+    "journey": [
+      {
+        "lang": "Farsça",
+        "form": "ترش (torš)",
+        "note": "'Ekşi' demekti."
+      },
+      {
+        "lang": "Farsça",
+        "form": "ترشی (toršī)",
+        "note": "'Ekşilik' ve 'ekşitilmiş yiyecek' anlamında kullanıldı."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "turşu",
+        "note": "Bugünkü biçimini aldı."
+      }
+    ],
+    "origin": {
+      "form": "torš",
+      "explanations": [
+        "Farsça 'torš' (ekşi) kelimesinden türeyen 'toršī' kelimesinden gelir."
+      ]
+    },
+    "fact": "Kelime aslında bir tadın adıdır: turşu, kelimenin ilk anlamıyla 'ekşilik'tir. 'Turşusu çıkmak' (çok yorulmak, bozulmak) deyimi de ekşiyip bozulan yiyecek imgesine dayanır.",
+    "summary": "Yani turşu, adını doğrudan 'ekşi' tadından alan bir yiyecektir."
+  },
+  {
+    "id": "en-kidnap",
+    "word": "kidnap",
+    "lang": "en",
+    "pos": "fiil",
+    "meaning": "Birini zorla kaçırmak.",
+    "journey": [
+      {
+        "lang": "İngilizce",
+        "form": "kid",
+        "note": "'Oğlak' demekti; sonra konuşma dilinde 'çocuk' anlamına geldi."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "nap / nab",
+        "note": "Argo dilde 'kapmak, yakalamak, aşırmak' demekti."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "kidnap",
+        "note": "'Çocuk kapmak', yani çocuk kaçırmak; sonra her yaştan insanı kaçırmak."
+      }
+    ],
+    "origin": {
+      "form": "kid + nap",
+      "explanations": [
+        "'Kid' (çocuk) ve argo 'nap' (kapmak) kelimelerinin birleşmesinden oluşmuştur.",
+        "İlk kullanımlarının, çocukların kaçırılıp uzak yerlere işçi olarak gönderilmesiyle ilgili olduğu anlatılır."
+      ]
+    },
+    "fact": "'Kid' kelimesinin 'çocuk' anlamı da bir anlam kaymasıdır: önce yalnızca keçi yavrusu için kullanılırdı. Bugün kelime kaçırılan kişinin yaşına bakmadan kullanılır.",
+    "summary": "Yani kidnap, kelimenin ilk anlamıyla 'oğlak kapmak'tır."
+  },
+  {
+    "id": "en-manufacture",
+    "word": "manufacture",
+    "lang": "en",
+    "pos": "fiil",
+    "meaning": "Fabrikada üretmek.",
+    "journey": [
+      {
+        "lang": "Latince",
+        "form": "manu factus",
+        "note": "'Elle yapılmış': 'manus' (el) ve 'facere' (yapmak)."
+      },
+      {
+        "lang": "Orta Çağ Latincesi",
+        "form": "manufactura",
+        "note": "'El işi, elle yapım' demekti."
+      },
+      {
+        "lang": "Fransızca",
+        "form": "manufacture",
+        "note": "El işçiliğiyle üretim yapılan atölye."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "manufacture",
+        "note": "Önce elle yapımı, sonra makinelerle seri üretimi anlattı."
+      }
+    ],
+    "origin": {
+      "form": "manus",
+      "explanations": [
+        "Latince 'manus' (el) ve 'facere' (yapmak) kelimelerinden oluşur."
+      ]
+    },
+    "fact": "Kelime bugün tam tersini anlatır: 'manufactured' bir ürün çoğu zaman elle değil, makinelerle yapılmıştır. Türkçedeki 'manifatura' (kumaş ve tekstil ürünleri) da aynı kelimeden gelir.",
+    "summary": "Yani manufacture, 'elle yapmak'tan 'makineyle üretmek'e dönmüş bir fiildir."
+  },
+  {
+    "id": "en-nervous",
+    "word": "nervous",
+    "lang": "en",
+    "pos": "sıfat",
+    "meaning": "Gergin, sinirli, endişeli.",
+    "journey": [
+      {
+        "lang": "Latince",
+        "form": "nervosus",
+        "note": "'Kaslı, güçlü, sinirli-kirişli' demekti; 'nervus' (kiriş, tendon) kelimesinden."
+      },
+      {
+        "lang": "Orta İngilizce",
+        "form": "nervous",
+        "note": "'Güçlü, kuvvetli' anlamında kullanıldı."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "nervous",
+        "note": "Önce 'sinirlerle ilgili', sonra 'gergin, huzursuz' anlamına geldi."
+      }
+    ],
+    "origin": {
+      "form": "nervus",
+      "explanations": [
+        "Latince 'nervus' (kiriş, tendon; sonradan sinir) kelimesinden türeyen 'nervosus' sıfatından gelir."
+      ]
+    },
+    "fact": "Kelime eskiden güçlü ve kaslı biri için övgüydü. Türkçedeki 'sinir' kelimesi de önce 'kiriş' demekti; iki dilde de güç anlatan bir beden kelimesi zamanla gerginliği anlatır oldu.",
+    "summary": "Yani nervous, 'güçlü kirişli' bir insandan 'gergin' bir insana uzanan bir sıfattır."
+  },
+  {
+    "id": "en-shrewd",
+    "word": "shrewd",
+    "lang": "en",
+    "pos": "sıfat",
+    "meaning": "Keskin görüşlü, akıllı, kurnaz.",
+    "journey": [
+      {
+        "lang": "Orta İngilizce",
+        "form": "shrewe",
+        "note": "'Kötü, şerir kişi' demekti."
+      },
+      {
+        "lang": "Orta İngilizce",
+        "form": "shrewed",
+        "note": "'Kötü niyetli, zararlı' anlamında sıfat."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "shrewd",
+        "note": "'Kurnaz', sonra da 'keskin zekâlı' anlamına geldi."
+      }
+    ],
+    "origin": {
+      "form": "shrew",
+      "explanations": [
+        "'Shrew' (sivri fare; kötü huylu kişi) kelimesinden türemiştir.",
+        "Bu küçük hayvanın zehirli olduğuna inanılması kelimeye kötü bir anlam kattığı düşünülür."
+      ]
+    },
+    "fact": "'The Taming of the Shrew' (Hırçın Kız) oyununun adındaki 'shrew' da aynı kelimedir. 'Shrewd' ise kötü anlamından sıyrılarak bugün çoğu zaman övgü olarak kullanılır: 'shrewd businessman', sezgileri güçlü bir iş insanıdır.",
+    "summary": "Yani shrewd, 'kötü huylu'dan 'keskin zekâlı'ya yükselmiş bir sıfattır."
+  },
+  {
+    "id": "en-nightmare",
+    "word": "nightmare",
+    "lang": "en",
+    "pos": "isim",
+    "meaning": "Kâbus.",
+    "journey": [
+      {
+        "lang": "Eski İngilizce",
+        "form": "mære",
+        "note": "Uyuyanların göğsüne çöküp onları boğan dişi bir cin olarak düşünülürdü."
+      },
+      {
+        "lang": "Orta İngilizce",
+        "form": "nihtmare",
+        "note": "'Gece cini', yani gece gelen bu varlık."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "nightmare",
+        "note": "Önce cini, sonra korkulu rüyanın kendisini anlattı."
+      }
+    ],
+    "origin": {
+      "form": "mære",
+      "explanations": [
+        "Eski İngilizcedeki 'mære' (uyuyanı ezen cin) kelimesinden gelir.",
+        "Bu kelimenin 'mare' (kısrak) ile ilgisi yoktur; benzerlik tesadüftür."
+      ]
+    },
+    "fact": "Türkçedeki 'karabasan' da tam olarak aynı inancı anlatır: uyurken göğse çöküp nefes aldırmayan bir varlık. Almancadaki 'Alptraum' (cin rüyası) da benzer bir imgeye dayanır.",
+    "summary": "Yani nightmare, adını korkulu rüyadan değil, göğse çöken bir 'gece cininden' alır."
+  },
+  {
+    "id": "en-checkmate",
+    "word": "checkmate",
+    "lang": "en",
+    "pos": "isim",
+    "meaning": "Satrançta şah mat; kesin yenilgi.",
+    "journey": [
+      {
+        "lang": "Farsça",
+        "form": "شاه مات (šāh māt)",
+        "note": "'Şah çaresiz kaldı, şaşırıp kaldı' demekti."
+      },
+      {
+        "lang": "Arapça",
+        "form": "الشاه مات (aš-šāh māt)",
+        "note": "Satrançla birlikte Arapçaya geçti."
+      },
+      {
+        "lang": "Eski Fransızca",
+        "form": "eschec mat",
+        "note": "Avrupa'ya satrançla birlikte ulaştı."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "checkmate",
+        "note": "Satranç terimi olarak yerleşti; mecazen 'kesin yenilgi' anlamına da geldi."
+      }
+    ],
+    "origin": {
+      "form": "šāh māt",
+      "explanations": [
+        "Farsça 'šāh' (şah, kral) ve 'māt' (şaşkın, çaresiz) kelimelerinden oluşur.",
+        "Kelimenin Arapça 'māta' (öldü) fiilinden geldiği, yani 'şah öldü' anlamına geldiği sık söylenir; ama bu bir halk etimolojisidir."
+      ]
+    },
+    "fact": "İngilizcedeki 'check' (şah çekmek; kontrol etmek) ve 'chess' (satranç) kelimeleri de Farsça 'şah' kelimesinden gelir. Satrançta şah öldürülmez; yalnızca kaçacak yeri kalmaz.",
+    "summary": "Yani checkmate, Türkçedeki 'şah mat' ile aynı Farsça sözün İngilizcedeki hâlidir."
+  },
+  {
+    "id": "en-noon",
+    "word": "noon",
+    "lang": "en",
+    "pos": "isim",
+    "meaning": "Öğle vakti, saat on iki.",
+    "journey": [
+      {
+        "lang": "Latince",
+        "form": "nona hora",
+        "note": "'Dokuzuncu saat', yani gün doğumundan sonraki dokuzuncu saat; aşağı yukarı öğleden sonra üç."
+      },
+      {
+        "lang": "Eski İngilizce",
+        "form": "nōn",
+        "note": "Bu saatte yapılan dua ve ibadetin adı oldu."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "noon",
+        "note": "Zamanla öğle vaktini, yani saat on ikiyi anlatır oldu."
+      }
+    ],
+    "origin": {
+      "form": "nona",
+      "explanations": [
+        "Latince 'nona' (dokuzuncu) kelimesinden gelir; 'novem' (dokuz) ile akrabadır."
+      ]
+    },
+    "fact": "Kelime, gün içinde yaklaşık üç saat 'geriye' kaymıştır. Bunun, o saatteki ibadetin ve oruç bitiminin zamanla daha erken bir saate çekilmesiyle ilgili olduğu düşünülür, ama ayrıntılar kesin değildir.",
+    "summary": "Yani noon, aslında 'dokuzuncu saat' demek olan bir kelimenin öğle vaktine kaymasıdır."
+  },
+  {
+    "id": "de-kosten",
+    "word": "kosten",
+    "lang": "de",
+    "pos": "fiil",
+    "meaning": "Mal olmak, fiyatı olmak; tadına bakmak.",
+    "journey": [
+      {
+        "lang": "Latince",
+        "form": "constare",
+        "note": "'Sabit durmak; değerinde olmak, mal olmak' demekti."
+      },
+      {
+        "lang": "Eski Fransızca",
+        "form": "coster",
+        "note": "'Mal olmak' anlamında kullanıldı."
+      },
+      {
+        "lang": "Almanca",
+        "form": "kosten",
+        "note": "'Mal olmak' anlamıyla yerleşti."
+      }
+    ],
+    "origin": {
+      "form": "constare",
+      "explanations": [
+        "'Mal olmak' anlamındaki 'kosten', Fransızca üzerinden Latince 'constare' fiiline dayanır.",
+        "Almancada 'tatmak' anlamındaki 'kosten' ise ayrı bir kelimedir: Eski Yüksek Almanca 'koston' (denemek, tatmak) fiilinden gelir ve Latince 'gustare' (tatmak) ile akrabadır."
+      ]
+    },
+    "fact": "Almancada aynı söylenişe sahip iki fiil yan yana yaşıyor: 'Was kostet das?' (Bu ne kadar?) ve 'Koste mal!' (Bir tadına bak!). Biri Latinceden ödünç, diğeri Germen kökenlidir.",
+    "summary": "Yani kosten, biri fiyatı, diğeri tadı anlatan, kökenleri ayrı iki kelimenin aynı biçimde buluşmasıdır."
+  },
+  {
+    "id": "de-feiern",
+    "word": "feiern",
+    "lang": "de",
+    "pos": "fiil",
+    "meaning": "Kutlamak, bayram etmek.",
+    "journey": [
+      {
+        "lang": "Latince",
+        "form": "feriae",
+        "note": "'Tatil günleri, bayramlar' demekti."
+      },
+      {
+        "lang": "Eski Yüksek Almanca",
+        "form": "fīrōn",
+        "note": "'Bayram etmek, çalışmamak' anlamında kullanıldı."
+      },
+      {
+        "lang": "Almanca",
+        "form": "feiern",
+        "note": "'Kutlamak, eğlenmek' anlamı yerleşti."
+      }
+    ],
+    "origin": {
+      "form": "feriae",
+      "explanations": [
+        "Latince 'feriae' (tatil günleri, bayramlar) kelimesinden gelir."
+      ]
+    },
+    "fact": "'Feierabend' (iş çıkışı) kelimesi, eski 'çalışmamak' anlamını korur. Aynı Latince kelime İngilizceye 'fair' (panayır), İspanyolcaya 'feria' (fuar, panayır) olarak geçmiştir.",
+    "summary": "Yani feiern, kelimenin ilk anlamıyla işi bırakıp bayram etmektir."
+  },
+  {
+    "id": "de-huebsch",
+    "word": "hübsch",
+    "lang": "de",
+    "pos": "sıfat",
+    "meaning": "Güzel, hoş, sevimli.",
+    "journey": [
+      {
+        "lang": "Orta Yüksek Almanca",
+        "form": "hövesch / hübesch",
+        "note": "'Saraya yakışır, saray adabına uygun, kibar' demekti; 'hof' (saray) kelimesinden."
+      },
+      {
+        "lang": "Almanca",
+        "form": "hübsch",
+        "note": "'Hoş, güzel, alımlı' anlamına kaydı."
+      }
+    ],
+    "origin": {
+      "form": "hof",
+      "explanations": [
+        "'Hof' (saray, avlu) kelimesinden türemiştir; 'höfisch' (saraya ait) ile aynı kaynaktan gelir."
+      ]
+    },
+    "fact": "Aynı kökten gelen 'höflich' bugün 'nazik, kibar' demektir. İngilizcedeki 'courteous' (nazik) kelimesi de 'court' (saray) kelimesinden gelir; iki dilde de güzel ve kibar olan, saraya yakışan sayılmıştır.",
+    "summary": "Yani hübsch, ilk anlamıyla 'saraya yakışan' demektir."
+  },
+  {
+    "id": "de-prima",
+    "word": "prima",
+    "lang": "de",
+    "pos": "sıfat",
+    "meaning": "Harika, mükemmel (gündelik dil).",
+    "journey": [
+      {
+        "lang": "Latince",
+        "form": "primus",
+        "note": "'Birinci' demekti."
+      },
+      {
+        "lang": "İtalyanca",
+        "form": "prima",
+        "note": "Tüccar dilinde 'birinci kalite' anlamında kullanıldı."
+      },
+      {
+        "lang": "Almanca",
+        "form": "prima",
+        "note": "Ticaret dilinden gündelik dile 'harika' anlamıyla geçti."
+      }
+    ],
+    "origin": {
+      "form": "primus",
+      "explanations": [
+        "Latince 'primus' (birinci) kelimesinden İtalyanca üzerinden gelir."
+      ]
+    },
+    "fact": "Kelime önce mal etiketlerinde 'birinci kalite' anlamına gelen bir ticaret terimiydi. Bugün Almanlar beğendikleri her şey için 'prima!' diyebilir; Türkçedeki 'birinci sınıf' ifadesine benzer.",
+    "summary": "Yani prima, bir mal etiketinin 'birinci kalite' notunun gündelik bir övgüye dönüşmesidir."
+  },
+  {
+    "id": "de-zeitung",
+    "word": "Zeitung",
+    "lang": "de",
+    "pos": "isim",
+    "meaning": "Gazete.",
+    "journey": [
+      {
+        "lang": "Orta Yüksek Almanca",
+        "form": "zīdunge",
+        "note": "'Haber' demekti; Aşağı Almanca ve Orta Felemenkçeden geçtiği düşünülür."
+      },
+      {
+        "lang": "Erken Yeni Yüksek Almanca",
+        "form": "Zeitung",
+        "note": "'Haber, bildiri' anlamında kullanıldı."
+      },
+      {
+        "lang": "Almanca",
+        "form": "Zeitung",
+        "note": "Haberlerin basıldığı yayın, yani 'gazete' oldu."
+      }
+    ],
+    "origin": {
+      "form": "zīdunge",
+      "explanations": [
+        "Orta Yüksek Almancadaki 'zīdunge' (haber) kelimesinden gelir.",
+        "İngilizce 'tidings' (haberler) ile akrabadır."
+      ]
+    },
+    "fact": "Kelime görünüşte 'Zeit' (zaman) ile ilgiliymiş gibi durur ve gerçekten de uzak bir akrabalık olduğu düşünülür; ama doğrudan 'zaman'dan değil, 'haber' anlamındaki bir kelimeden gelir. Gazete, ilk anlamıyla 'haberlerin' kendisidir.",
+    "summary": "Yani Zeitung, kelimenin ilk anlamıyla 'haber'dir; gazete, haberleri taşıyan kâğıt olarak sonradan bu adı almıştır."
+  },
+  {
+    "id": "de-tolpatsch",
+    "word": "Tolpatsch",
+    "lang": "de",
+    "pos": "isim",
+    "meaning": "Sakar, beceriksiz kişi.",
+    "journey": [
+      {
+        "lang": "Macarca",
+        "form": "talpas",
+        "note": "'Geniş tabanlı, yassı ayaklı' demekti; 'talp' (taban) kelimesinden."
+      },
+      {
+        "lang": "Almanca",
+        "form": "Tolpatsch",
+        "note": "Önce Macar piyadeleri için alaycı bir lakap, sonra 'sakar kişi' anlamına geldi."
+      }
+    ],
+    "origin": {
+      "form": "talpas",
+      "explanations": [
+        "Macarca 'talpas' (geniş tabanlı) kelimesinden gelir.",
+        "Habsburg ordusundaki Macar piyadelerinin lakabı olduğu kabul edilir."
+      ]
+    },
+    "fact": "Kelime Almancada 'tölpisch' (hantal, kaba) ve 'Tölpel' (ahmak) kelimelerine benzediği için daha da kolay benimsendi. Bugün kimse kökenini düşünmeden sakar biri için kullanır.",
+    "summary": "Yani Tolpatsch, 'yassı tabanlı' Macar askerlerinin lakabının 'sakar' anlamına kaymasıdır."
+  },
+  {
+    "id": "de-kaserne",
+    "word": "Kaserne",
+    "lang": "de",
+    "pos": "isim",
+    "meaning": "Kışla.",
+    "journey": [
+      {
+        "lang": "Latince",
+        "form": "quaterna",
+        "note": "'Dörtlü, dörder' demekti."
+      },
+      {
+        "lang": "Provençal dili",
+        "form": "cazerna",
+        "note": "Dört askerin kaldığı küçük nöbet kulübesi anlamında kullanıldı."
+      },
+      {
+        "lang": "Fransızca",
+        "form": "caserne",
+        "note": "Askerlerin barındığı yapı, kışla."
+      },
+      {
+        "lang": "Almanca",
+        "form": "Kaserne",
+        "note": "Fransızcadan alınarak 'kışla' anlamıyla yerleşti."
+      }
+    ],
+    "origin": {
+      "form": "quaterna",
+      "explanations": [
+        "Latince 'quaterna' (dörtlü) kelimesine dayandığı kabul edilir; Provençal dili ve Fransızca üzerinden Almancaya geçmiştir."
+      ]
+    },
+    "fact": "Kelime küçücük bir yapıdan devasa bir yapıya büyümüştür: önce dört kişilik bir nöbet kulübesi, sonra yüzlerce askerin yaşadığı kışla. Türkçe 'kışla' ise 'kışlamak' (kışı geçirmek) fiilinden gelir.",
+    "summary": "Yani Kaserne, kelimenin ilk anlamıyla 'dört kişilik' bir nöbet yeridir."
   }
 ]
