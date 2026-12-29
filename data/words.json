@@ -5851,5 +5851,926 @@
     },
     "fact": "Kelime küçücük bir yapıdan devasa bir yapıya büyümüştür: önce dört kişilik bir nöbet kulübesi, sonra yüzlerce askerin yaşadığı kışla. Türkçe 'kışla' ise 'kışlamak' (kışı geçirmek) fiilinden gelir.",
     "summary": "Yani Kaserne, kelimenin ilk anlamıyla 'dört kişilik' bir nöbet yeridir."
+  },
+  {
+    "id": "tr-kalem",
+    "word": "kalem",
+    "lang": "tr",
+    "concept": "kalem",
+    "pos": "isim",
+    "meaning": "Yazı yazmaya ya da çizmeye yarayan araç.",
+    "journey": [
+      {
+        "lang": "Eski Yunanca",
+        "form": "κάλαμος (kálamos)",
+        "note": "'Kamış, saz' demekti."
+      },
+      {
+        "lang": "Arapça",
+        "form": "قَلَم (qalam)",
+        "note": "Yazı yazmak için yontulmuş kamış anlamında kullanıldı."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "kalem",
+        "note": "Her türlü yazı aracının adı oldu."
+      }
+    ],
+    "origin": {
+      "form": "kálamos",
+      "explanations": [
+        "Arapça 'qalam' kelimesinin, Eski Yunanca 'kálamos' (kamış) kelimesinden alındığı kabul edilir.",
+        "Eski çağlarda yazı, ucu yontulmuş kamışlarla yazıldığı için bitkinin adı aracın adı oldu."
+      ]
+    },
+    "fact": "Türkçede kalem yalnızca yazı aracı değildir: bir listedeki her maddeye de 'kalem' denir ('üç kalem eşya'). Taş ve maden ustalarının kullandığı keskiye de kalem denir.",
+    "summary": "Yani kalem, kelimenin ilk anlamıyla bir 'kamış'tır."
+  },
+  {
+    "id": "en-pen",
+    "word": "pen",
+    "lang": "en",
+    "concept": "kalem",
+    "pos": "isim",
+    "meaning": "Mürekkepli kalem.",
+    "journey": [
+      {
+        "lang": "Latince",
+        "form": "penna",
+        "note": "'Kuş tüyü, kanat tüyü' demekti."
+      },
+      {
+        "lang": "Eski Fransızca",
+        "form": "penne",
+        "note": "Yazı için kullanılan tüy kalem anlamına geldi."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "pen",
+        "note": "Önce tüy kalemi, sonra her türlü mürekkepli kalemi anlattı."
+      }
+    ],
+    "origin": {
+      "form": "penna",
+      "explanations": [
+        "Latince 'penna' (kuş tüyü) kelimesinden gelir."
+      ]
+    },
+    "fact": "Orta Çağ'da yazı, ucu açılmış kaz tüyleriyle yazılırdı; aracın adı da tüyden geldi. 'Pen' ile 'pencil' (kurşun kalem) ise akraba değildir: 'pencil', Latince 'penicillus' (küçük fırça) kelimesinden gelir; 'penisilin' de bu fırça kelimesinin akrabasıdır.",
+    "summary": "Yani pen, kelimenin ilk anlamıyla bir 'kuş tüyü'dür."
+  },
+  {
+    "id": "de-stift",
+    "word": "Stift",
+    "lang": "de",
+    "concept": "kalem",
+    "pos": "isim",
+    "meaning": "Kalem, kurşun kalem.",
+    "journey": [
+      {
+        "lang": "Orta Yüksek Almanca",
+        "form": "stift",
+        "note": "'Sivri uç, küçük çivi, diken' demekti."
+      },
+      {
+        "lang": "Almanca",
+        "form": "Bleistift",
+        "note": "'Kurşun' anlamındaki 'Blei' ile birleşerek 'kurşun kalem' oldu."
+      },
+      {
+        "lang": "Almanca",
+        "form": "Stift",
+        "note": "Tek başına da 'kalem' anlamında kullanılır."
+      }
+    ],
+    "origin": {
+      "form": "stift",
+      "explanations": [
+        "Orta Yüksek Almancadaki 'stift' (sivri uç, çivi) kelimesinden gelir.",
+        "Daha eski kökeni kesin değildir."
+      ]
+    },
+    "fact": "'Bleistift' kelimesi kalemin içinde kurşun olduğunu söyler, ama kurşun kalemlerde aslında grafit vardır; Türkçedeki 'kurşun kalem' de aynı eski yanılgıyı taşır. Almancada 'das Stift' (vakıf, manastır) ise 'stiften' (kurmak) fiilinden gelen ayrı bir kelimedir.",
+    "summary": "Yani Stift, kelimenin ilk anlamıyla 'sivri bir uç'tur."
+  },
+  {
+    "id": "ota-kalem",
+    "word": "قلم",
+    "lang": "ota",
+    "concept": "kalem",
+    "reading": "kalem",
+    "pos": "isim",
+    "meaning": "Yazı aracı; devlet dairesinde yazı işlerinin yürütüldüğü büro.",
+    "journey": [
+      {
+        "lang": "Arapça",
+        "form": "قَلَم (qalam)",
+        "note": "'Yazı kamışı' demekti."
+      },
+      {
+        "lang": "Osmanlı Türkçesi",
+        "form": "قلم (kalem)",
+        "note": "Hem yazı aracı hem de resmî yazışmaların yapıldığı büro anlamında kullanıldı."
+      }
+    ],
+    "origin": {
+      "form": "qalam",
+      "explanations": [
+        "Arapça 'qalam' (yazı kamışı) kelimesinden gelir.",
+        "Osmanlıcada kelime, yazı aracının yanında devlet yazışmalarının yürütüldüğü büroların adı olarak da yaygınlaştı."
+      ]
+    },
+    "fact": "Osmanlı yönetiminde yazı ve hesap işlerini yürüten memurlara 'kalemiye' denirdi. Hattatlar kalemlerini kamıştan kendileri yontar, bunun için 'kalemtıraş' adlı küçük bir bıçak kullanırdı.",
+    "summary": "Yani Osmanlıcada kalem, hem yazının aracı hem de devletin yazı yazılan odasıydı."
+  },
+  {
+    "id": "tr-hekim",
+    "word": "hekim",
+    "lang": "tr",
+    "concept": "hekim",
+    "pos": "isim",
+    "meaning": "Doktor.",
+    "journey": [
+      {
+        "lang": "Arapça",
+        "form": "حَكِيم (ḥakīm)",
+        "note": "'Bilge, hikmet sahibi' ve 'hekim' demekti."
+      },
+      {
+        "lang": "Osmanlı Türkçesi",
+        "form": "حكيم (hekîm)",
+        "note": "'Tabip, hastalıkları iyileştiren kişi' anlamında kullanıldı."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "hekim",
+        "note": "Bugün 'doktor' ile aynı anlamda kullanılır."
+      }
+    ],
+    "origin": {
+      "form": "ḥ-k-m",
+      "explanations": [
+        "Arapçada 'hüküm vermek, sağlam ve bilgece davranmak' anlamındaki ḥ-k-m kökünden türemiştir.",
+        "'Hikmet', 'hakem', 'hüküm' ve 'hükümet' kelimeleri de aynı köke dayanır."
+      ]
+    },
+    "fact": "Türkçe aynı Arapça kelimeyi iki biçimde almıştır: 'hakîm' (bilge) ve 'hekim' (doktor). Eskiden hekimlik, felsefe ve bilgelikle iç içe görülen bir bilgi dalıydı.",
+    "summary": "Yani hekim, kelimenin ilk anlamıyla bir 'bilge'dir."
+  },
+  {
+    "id": "en-doctor",
+    "word": "doctor",
+    "lang": "en",
+    "concept": "hekim",
+    "pos": "isim",
+    "meaning": "Doktor, hekim.",
+    "journey": [
+      {
+        "lang": "Latince",
+        "form": "doctor",
+        "note": "'Öğretmen' demekti; 'docere' (öğretmek) fiilinden."
+      },
+      {
+        "lang": "Eski Fransızca",
+        "form": "doctour",
+        "note": "'Bilgin, din bilgini' anlamında kullanıldı."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "doctor",
+        "note": "Önce yüksek öğrenim görmüş bilgin, sonra hekim anlamına geldi."
+      }
+    ],
+    "origin": {
+      "form": "docere",
+      "explanations": [
+        "Latince 'docere' (öğretmek) fiilinden türeyen 'doctor' (öğretmen) kelimesinden gelir.",
+        "'Doctrine' (öğreti) ve 'document' (belge) de aynı köke dayanır."
+      ]
+    },
+    "fact": "Kelime bugün de iki anlamı birden taşır: hem hekim hem de 'doktora' unvanı sahibi. Hekimlerin bu unvanla anılması, tıbbın üniversitede okutulan bir bilgi dalı olmasından gelir.",
+    "summary": "Yani doctor, kelimenin ilk anlamıyla bir 'öğretmen'dir."
+  },
+  {
+    "id": "de-arzt",
+    "word": "Arzt",
+    "lang": "de",
+    "concept": "hekim",
+    "pos": "isim",
+    "meaning": "Doktor, hekim.",
+    "journey": [
+      {
+        "lang": "Eski Yunanca",
+        "form": "ἀρχίατρος (archíatros)",
+        "note": "'Baş hekim' demekti: 'archi-' (baş) ve 'iatrós' (hekim)."
+      },
+      {
+        "lang": "Geç Latince",
+        "form": "archiater",
+        "note": "Saray hekimleri ve kentlerin resmî hekimleri için kullanıldı."
+      },
+      {
+        "lang": "Eski Yüksek Almanca",
+        "form": "arzāt",
+        "note": "Almancaya geçerek kısaldı."
+      },
+      {
+        "lang": "Almanca",
+        "form": "Arzt",
+        "note": "Her hekimin adı oldu."
+      }
+    ],
+    "origin": {
+      "form": "archíatros",
+      "explanations": [
+        "Eski Yunanca 'archíatros' (baş hekim) kelimesinden Latince üzerinden gelir."
+      ]
+    },
+    "fact": "Yüksek bir unvan zamanla sıradan bir meslek adına dönüştü: her hekim 'baş hekim' oldu. Kelimenin içindeki 'iatrós' (hekim) parçası 'psikiyatri' ve 'pediatri' gibi tıp terimlerinde yaşamaya devam eder.",
+    "summary": "Yani Arzt, aslında 'baş hekim' demek olan bir unvanın kısalmış hâlidir."
+  },
+  {
+    "id": "ota-tabib",
+    "word": "طبيب",
+    "lang": "ota",
+    "concept": "hekim",
+    "reading": "tabîb",
+    "pos": "isim",
+    "meaning": "Hekim, doktor.",
+    "journey": [
+      {
+        "lang": "Arapça",
+        "form": "طَبِيب (ṭabīb)",
+        "note": "'Tedavi eden, hekim' demekti."
+      },
+      {
+        "lang": "Osmanlı Türkçesi",
+        "form": "طبيب (tabîb)",
+        "note": "'Hekim' ile birlikte, daha resmî bir söz olarak kullanıldı."
+      }
+    ],
+    "origin": {
+      "form": "ṭ-b-b",
+      "explanations": [
+        "Arapçada 'tedavi etmek' anlamındaki ṭ-b-b kökünden türemiştir.",
+        "'Tıp' ve 'tababet' (hekimlik) kelimeleri de aynı köke dayanır."
+      ]
+    },
+    "fact": "Osmanlıcada 'tabîb' ve 'hekîm' yan yana kullanılırdı; saraydaki baş hekime 'hekimbaşı' denirdi. Bugün 'tıp', 'tabip' ve 'tabip odası' gibi sözler bu kökü yaşatır.",
+    "summary": "Yani tabîb, Osmanlıcada hekimliğin daha resmî adıydı."
+  },
+  {
+    "id": "tr-hastane",
+    "word": "hastane",
+    "lang": "tr",
+    "concept": "hastane",
+    "pos": "isim",
+    "meaning": "Hastaların tedavi edildiği kurum.",
+    "journey": [
+      {
+        "lang": "Farsça",
+        "form": "خسته (xasta)",
+        "note": "'Yorgun, bitkin, hasta' demekti."
+      },
+      {
+        "lang": "Farsça",
+        "form": "خانه (xāna)",
+        "note": "'Ev' demekti."
+      },
+      {
+        "lang": "Osmanlı Türkçesi",
+        "form": "خسته خانه (hastahâne)",
+        "note": "İki kelime birleşerek 'hasta evi' anlamında kullanıldı."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "hastane",
+        "note": "Söyleyiş kısalarak bugünkü biçimini aldı."
+      }
+    ],
+    "origin": {
+      "form": "xasta + xāna",
+      "explanations": [
+        "Farsça 'xasta' (hasta) ve 'xāna' (ev) kelimelerinin birleşmesinden oluşur."
+      ]
+    },
+    "fact": "'-hane' parçası Türkçede pek çok yer adında yaşar: kütüphane, eczane, postane, karakolhane. 'Hastahane' de zamanla kısalarak 'hastane' olmuştur.",
+    "summary": "Yani hastane, kelimenin tam anlamıyla 'hasta evi'dir."
+  },
+  {
+    "id": "en-hospital",
+    "word": "hospital",
+    "lang": "en",
+    "concept": "hastane",
+    "pos": "isim",
+    "meaning": "Hastane.",
+    "journey": [
+      {
+        "lang": "Latince",
+        "form": "hospes",
+        "note": "'Misafir; ev sahibi' demekti."
+      },
+      {
+        "lang": "Orta Çağ Latincesi",
+        "form": "hospitale",
+        "note": "'Misafirhane, konuk evi' anlamında kullanıldı."
+      },
+      {
+        "lang": "Eski Fransızca",
+        "form": "hospital",
+        "note": "Yolcuların, yoksulların ve hastaların barındığı yer."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "hospital",
+        "note": "Zamanla yalnızca hastaların tedavi edildiği kurum oldu."
+      }
+    ],
+    "origin": {
+      "form": "hospes",
+      "explanations": [
+        "Latince 'hospes' (misafir, ev sahibi) kelimesinden türeyen 'hospitale' (konuk evi) kelimesinden gelir."
+      ]
+    },
+    "fact": "'Hotel', 'hostel', 'host' (ev sahibi) ve 'hospitality' (misafirperverlik) aynı ailenin üyeleridir. Orta Çağ'da bu yapılar hacıları, yoksulları ve hastaları birlikte barındırırdı.",
+    "summary": "Yani hospital, kelimenin ilk anlamıyla bir 'misafirhane'dir."
+  },
+  {
+    "id": "de-krankenhaus",
+    "word": "Krankenhaus",
+    "lang": "de",
+    "concept": "hastane",
+    "pos": "isim",
+    "meaning": "Hastane.",
+    "journey": [
+      {
+        "lang": "Orta Yüksek Almanca",
+        "form": "kranc",
+        "note": "'Zayıf, güçsüz, ince' demekti."
+      },
+      {
+        "lang": "Almanca",
+        "form": "krank",
+        "note": "'Hasta' anlamına kaydı."
+      },
+      {
+        "lang": "Almanca",
+        "form": "Krankenhaus",
+        "note": "'Kranke' (hastalar) ve 'Haus' (ev) birleşerek 'hastaların evi' oldu."
+      }
+    ],
+    "origin": {
+      "form": "kranc",
+      "explanations": [
+        "Orta Yüksek Almancadaki 'kranc' (zayıf, güçsüz) kelimesinden türeyen 'krank' (hasta) ile 'Haus' (ev) kelimesinin birleşmesinden oluşur."
+      ]
+    },
+    "fact": "'Krank' önce yalnızca 'zayıf, güçsüz' demekti ve 'hasta' anlamını sonradan kazandı. Eskiden hasta için 'siech' kelimesi kullanılırdı; o da zamanla yerini 'krank'a bıraktı.",
+    "summary": "Yani Krankenhaus, kelimenin ilk anlamıyla 'güçsüzlerin evi'dir."
+  },
+  {
+    "id": "ota-darussifa",
+    "word": "دار الشفا",
+    "lang": "ota",
+    "concept": "hastane",
+    "reading": "dârüşşifâ",
+    "pos": "isim",
+    "meaning": "Hastane, şifa evi.",
+    "journey": [
+      {
+        "lang": "Arapça",
+        "form": "دار (dār)",
+        "note": "'Ev, yurt, yapı' demekti."
+      },
+      {
+        "lang": "Arapça",
+        "form": "شِفَاء (šifāʾ)",
+        "note": "'İyileşme, şifa' demekti."
+      },
+      {
+        "lang": "Osmanlı Türkçesi",
+        "form": "دار الشفا (dârüşşifâ)",
+        "note": "'Şifa evi', yani hastane anlamında kullanıldı."
+      }
+    ],
+    "origin": {
+      "form": "dār + šifāʾ",
+      "explanations": [
+        "Arapça 'dār' (ev) ve 'šifāʾ' (şifa) kelimelerinin birleşmesinden oluşur."
+      ]
+    },
+    "fact": "Selçuklu ve Osmanlı döneminde büyük külliyelerin parçası olan hastanelere 'darüşşifa' denirdi. Divriği'deki Ulu Cami ve Darüşşifa bunların en ünlü örneklerindendir.",
+    "summary": "Yani dârüşşifâ, kelimenin tam anlamıyla 'şifa evi'dir."
+  },
+  {
+    "id": "tr-dukkan",
+    "word": "dükkân",
+    "lang": "tr",
+    "concept": "dukkan",
+    "pos": "isim",
+    "meaning": "Mal satılan küçük yer.",
+    "journey": [
+      {
+        "lang": "Arapça",
+        "form": "دُكَّان (dukkān)",
+        "note": "'Peyke, sedir, tezgâh' ve 'dükkân' demekti."
+      },
+      {
+        "lang": "Osmanlı Türkçesi",
+        "form": "دكان (dükkân)",
+        "note": "Esnafın mal sattığı yer anlamında kullanıldı."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "dükkân",
+        "note": "Bugünkü anlamıyla yerleşti."
+      }
+    ],
+    "origin": {
+      "form": "dukkān",
+      "explanations": [
+        "Arapça 'dukkān' kelimesinden gelir.",
+        "Kelimenin Arapçaya daha eski bir dilden geçmiş olabileceği düşünülür; kesin değildir."
+      ]
+    },
+    "fact": "Eski çarşılarda esnaf, dükkânın önündeki taş ya da tahta peykede oturup malını sergilerdi. Kelimenin 'tezgâh, sedir' anlamı da bu düzenden gelir.",
+    "summary": "Yani dükkân, ilk anlamıyla esnafın oturduğu 'tezgâh'tır."
+  },
+  {
+    "id": "en-shop",
+    "word": "shop",
+    "lang": "en",
+    "concept": "dukkan",
+    "pos": "isim",
+    "meaning": "Dükkân, mağaza.",
+    "journey": [
+      {
+        "lang": "Eski İngilizce",
+        "form": "sceoppa",
+        "note": "'Kulübe, sundurma, ambar' demekti."
+      },
+      {
+        "lang": "Orta İngilizce",
+        "form": "shoppe",
+        "note": "Tezgâhlı küçük yapı, satış yeri anlamına geldi."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "shop",
+        "note": "Hem dükkân hem de atölye anlamında kullanılır."
+      }
+    ],
+    "origin": {
+      "form": "sceoppa",
+      "explanations": [
+        "Eski İngilizcedeki 'sceoppa' (kulübe, sundurma) kelimesinden gelir.",
+        "Almanca 'Schuppen' (baraka, sundurma) ile akrabadır."
+      ]
+    },
+    "fact": "Kelimenin 'iş yeri' anlamı 'workshop' (atölye) kelimesinde yaşar. 'Alışveriş yapmak' anlamındaki 'to shop' fiili ise isimden sonradan türemiştir.",
+    "summary": "Yani shop, kelimenin ilk anlamıyla bir 'sundurma'dır."
+  },
+  {
+    "id": "de-laden",
+    "word": "Laden",
+    "lang": "de",
+    "concept": "dukkan",
+    "pos": "isim",
+    "meaning": "Dükkân; kepenk, panjur.",
+    "journey": [
+      {
+        "lang": "Orta Yüksek Almanca",
+        "form": "lade",
+        "note": "'Tahta, kalas' demekti."
+      },
+      {
+        "lang": "Almanca",
+        "form": "Laden",
+        "note": "Önce 'kepenk', sonra kepengi açılan satış yeri, yani dükkân anlamına geldi."
+      }
+    ],
+    "origin": {
+      "form": "lade",
+      "explanations": [
+        "Orta Yüksek Almancadaki 'lade' (tahta, kalas) kelimesinden gelir."
+      ]
+    },
+    "fact": "Kelimenin eski anlamı 'Fensterladen' (panjur) kelimesinde yaşar. Türkçede de dükkân için 'kepenk açmak' ve 'kepenk indirmek' denir; Almanca da dükkânı kepengiyle adlandırmıştır.",
+    "summary": "Yani Laden, kelimenin ilk anlamıyla dükkânın 'tahta kepengi'dir."
+  },
+  {
+    "id": "ota-magaza",
+    "word": "مغازه",
+    "lang": "ota",
+    "concept": "dukkan",
+    "reading": "mağaza",
+    "pos": "isim",
+    "meaning": "Depo, ambar; büyük dükkân.",
+    "journey": [
+      {
+        "lang": "Arapça",
+        "form": "مَخْزَن (maḫzan)",
+        "note": "'Ambar, depo' demekti."
+      },
+      {
+        "lang": "Osmanlı Türkçesi",
+        "form": "مغازه (mağaza)",
+        "note": "Önce 'ambar, depo', sonra 'büyük dükkân' anlamında kullanıldı."
+      }
+    ],
+    "origin": {
+      "form": "ḫ-z-n",
+      "explanations": [
+        "Arapçada 'saklamak, biriktirmek' anlamındaki ḫ-z-n kökünden türeyen 'maḫzan' (depo) kelimesinden gelir.",
+        "'Hazine' ve 'hazne' kelimeleri de aynı köke dayanır."
+      ]
+    },
+    "fact": "Aynı Arapça kelime İtalyancaya 'magazzino', Fransızcaya 'magasin', İngilizceye 'magazine' olarak geçti. İngilizcede önce 'cephanelik, depo' anlamına gelen kelime, sonra 'bilgi deposu' gibi düşünülerek 'dergi' adı oldu.",
+    "summary": "Yani mağaza, kelimenin ilk anlamıyla bir 'ambar'dır."
+  },
+  {
+    "id": "tr-ayna",
+    "word": "ayna",
+    "lang": "tr",
+    "concept": "ayna",
+    "pos": "isim",
+    "meaning": "Görüntüyü yansıtan parlak yüzey.",
+    "journey": [
+      {
+        "lang": "Farsça",
+        "form": "آینه (āyina)",
+        "note": "'Ayna' demekti."
+      },
+      {
+        "lang": "Osmanlı Türkçesi",
+        "form": "آینه (âyîne)",
+        "note": "Edebî dilde 'âyîne', konuşma dilinde 'ayna' biçimiyle kullanıldı."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "ayna",
+        "note": "Bugünkü biçimini aldı."
+      }
+    ],
+    "origin": {
+      "form": "āyina",
+      "explanations": [
+        "Farsça 'āyina' (ayna) kelimesinden gelir.",
+        "Kelimenin Orta Farsçaya uzandığı düşünülür; daha eski kökeni kesin değildir."
+      ]
+    },
+    "fact": "Eski aynalar camdan değil, cilalanmış madenden yapılırdı. 'Ayna gibi' deyimi hâlâ pürüzsüz ve parlak olan şeyler için kullanılır.",
+    "summary": "Yani ayna, Türkçeye Farsçadan geçmiş ve söyleyişi kısalmış bir kelimedir."
+  },
+  {
+    "id": "en-mirror",
+    "word": "mirror",
+    "lang": "en",
+    "concept": "ayna",
+    "pos": "isim",
+    "meaning": "Ayna.",
+    "journey": [
+      {
+        "lang": "Latince",
+        "form": "mirari",
+        "note": "'Hayret etmek, şaşırarak bakmak' demekti."
+      },
+      {
+        "lang": "Eski Fransızca",
+        "form": "mireor",
+        "note": "'Bakılan şey', yani ayna anlamında kullanıldı."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "mirror",
+        "note": "Bugünkü biçimini aldı."
+      }
+    ],
+    "origin": {
+      "form": "mirari",
+      "explanations": [
+        "Latince 'mirari' (hayret etmek, bakmak) fiilinden Fransızca üzerinden gelir."
+      ]
+    },
+    "fact": "'Admire' (hayran olmak), 'miracle' (mucize) ve 'mirage' (serap) aynı ailenin üyeleridir. Ayna, kelimenin ilk anlamıyla insanın kendine şaşkınlıkla baktığı nesnedir.",
+    "summary": "Yani mirror, adını 'hayretle bakmak'tan alan bir nesnedir."
+  },
+  {
+    "id": "de-spiegel",
+    "word": "Spiegel",
+    "lang": "de",
+    "concept": "ayna",
+    "pos": "isim",
+    "meaning": "Ayna.",
+    "journey": [
+      {
+        "lang": "Latince",
+        "form": "speculum",
+        "note": "'Ayna' demekti; 'specere' (bakmak) fiilinden."
+      },
+      {
+        "lang": "Eski Yüksek Almanca",
+        "form": "spiagal",
+        "note": "Latinceden alınarak Almancaya geçti."
+      },
+      {
+        "lang": "Almanca",
+        "form": "Spiegel",
+        "note": "Bugünkü biçimini aldı."
+      }
+    ],
+    "origin": {
+      "form": "speculum",
+      "explanations": [
+        "Latince 'specere' (bakmak) fiilinden türeyen 'speculum' (ayna) kelimesinden gelir.",
+        "'Spekülasyon' ve 'spektrum' kelimeleri de aynı köke dayanır."
+      ]
+    },
+    "fact": "Almancada sahanda yumurtaya 'Spiegelei', yani 'ayna yumurta' denir; parlak sarısı bir aynayı andırır. 'Spekülasyon' da ilk anlamıyla 'gözlem, bakıp düşünme' demektir.",
+    "summary": "Yani Spiegel, Latincede 'bakılan şey' demek olan bir kelimedir."
+  },
+  {
+    "id": "ota-mirat",
+    "word": "مرآت",
+    "lang": "ota",
+    "concept": "ayna",
+    "reading": "mir'ât",
+    "pos": "isim",
+    "meaning": "Ayna (edebî dil).",
+    "journey": [
+      {
+        "lang": "Arapça",
+        "form": "مِرْآة (mirʾāh)",
+        "note": "'Ayna' demekti."
+      },
+      {
+        "lang": "Osmanlı Türkçesi",
+        "form": "مرآت (mir'ât)",
+        "note": "Özellikle edebî ve bilimsel metinlerde kullanıldı."
+      }
+    ],
+    "origin": {
+      "form": "r-ʾ-y",
+      "explanations": [
+        "Arapçada 'görmek' anlamındaki r-ʾ-y kökünden türemiştir.",
+        "'Rüya' ve 'riya' (gösteriş) kelimeleri de aynı köke dayanır."
+      ]
+    },
+    "fact": "Osmanlı yazarları eserlerine sık sık 'Mir'ât-ı …', yani '… aynası' diye ad verirdi; kitap, bir konuyu yansıtan bir ayna gibi düşünülürdü. Gündelik konuşmada ise çoğunlukla 'ayna' denirdi.",
+    "summary": "Yani mir'ât, kelimenin ilk anlamıyla 'görmeye yarayan şey'dir."
+  },
+  {
+    "id": "tr-kahvalti",
+    "word": "kahvaltı",
+    "lang": "tr",
+    "concept": "kahvalti",
+    "pos": "isim",
+    "meaning": "Sabah yenen ilk öğün.",
+    "journey": [
+      {
+        "lang": "Arapça",
+        "form": "قَهْوَة (qahwa)",
+        "note": "Kahve içeceğinin adı."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "kahve altı",
+        "note": "'Kahveden önce yenen hafif yemek' anlamında kullanıldı."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "kahvaltı",
+        "note": "İki kelime kaynaşarak tek kelime oldu."
+      }
+    ],
+    "origin": {
+      "form": "kahve altı",
+      "explanations": [
+        "'Kahve' ve 'altı' kelimelerinin birleşmesinden oluşur; 'kahveden önce, kahvenin altına yenen yemek' olarak açıklanır."
+      ]
+    },
+    "fact": "Kelime, sabah kahvesinden önce mideyi hazırlamak için bir şeyler yeme alışkanlığını anlatır. Bugün kahvaltıda kahve değil çay içilse de ad değişmemiştir.",
+    "summary": "Yani kahvaltı, kelimenin ilk anlamıyla 'kahve öncesi' yenen yemektir."
+  },
+  {
+    "id": "en-breakfast",
+    "word": "breakfast",
+    "lang": "en",
+    "concept": "kahvalti",
+    "pos": "isim",
+    "meaning": "Kahvaltı.",
+    "journey": [
+      {
+        "lang": "Orta İngilizce",
+        "form": "break + fast",
+        "note": "'Bozmak' ve 'oruç' kelimeleri: gece boyunca süren açlığı bozmak."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "breakfast",
+        "note": "Sabahın ilk öğününün adı oldu."
+      }
+    ],
+    "origin": {
+      "form": "break + fast",
+      "explanations": [
+        "'Break' (bozmak) ve 'fast' (oruç, açlık) kelimelerinin birleşmesinden oluşur."
+      ]
+    },
+    "fact": "Fransızcadaki 'déjeuner' ve İspanyolcadaki 'desayuno' da aynı fikre dayanır: 'orucu bozmak'. Gece uykuda geçen saatler, kısa bir oruç gibi düşünülmüştür.",
+    "summary": "Yani breakfast, gece boyunca tutulan 'orucu bozmak'tır."
+  },
+  {
+    "id": "de-fruehstueck",
+    "word": "Frühstück",
+    "lang": "de",
+    "concept": "kahvalti",
+    "pos": "isim",
+    "meaning": "Kahvaltı.",
+    "journey": [
+      {
+        "lang": "Orta Yüksek Almanca",
+        "form": "vruostücke",
+        "note": "'Erken yenen parça' demekti."
+      },
+      {
+        "lang": "Almanca",
+        "form": "Frühstück",
+        "note": "'Früh' (erken) ve 'Stück' (parça) kelimelerinden oluşan bugünkü biçim."
+      }
+    ],
+    "origin": {
+      "form": "früh + Stück",
+      "explanations": [
+        "'Früh' (erken) ve 'Stück' (parça) kelimelerinin birleşmesinden oluşur; ilk anlamı 'sabah erken yenen bir parça ekmek'tir."
+      ]
+    },
+    "fact": "Kelimenin içindeki 'Stück', bir parça ekmeği anlatır. Eskiden sabahları zengin bir sofra değil, işe başlamadan önce yenen bir dilim ekmek söz konusuydu.",
+    "summary": "Yani Frühstück, kelimenin ilk anlamıyla 'erken yenen bir parça'dır."
+  },
+  {
+    "id": "ota-kahvalti",
+    "word": "قهوه آلتی",
+    "lang": "ota",
+    "concept": "kahvalti",
+    "reading": "kahvaltı",
+    "pos": "isim",
+    "meaning": "Kahvaltı.",
+    "journey": [
+      {
+        "lang": "Arapça",
+        "form": "قَهْوَة (qahwa)",
+        "note": "Kahve içeceğinin adı."
+      },
+      {
+        "lang": "Osmanlı Türkçesi",
+        "form": "قهوه آلتی (kahve altı)",
+        "note": "Arapça 'kahve' ile Türkçe 'altı' kelimesi ayrı ayrı yazılırdı."
+      }
+    ],
+    "origin": {
+      "form": "qahwa",
+      "explanations": [
+        "Osmanlıcada bu bileşik, Arap harfleriyle iki ayrı kelime olarak yazılırdı: 'kahve' ve 'altı'.",
+        "Kelimenin ilk parçası Arapça 'qahwa', ikinci parçası Türkçe 'alt' kelimesidir."
+      ]
+    },
+    "fact": "Arap harfli yazımda kelimenin iki parçası açıkça görünür; bugün Latin harfleriyle tek kelime olarak yazıldığı için 'kahve altı' olduğu çoğu zaman fark edilmez. Kelime, Arapça bir kelimeyle Türkçe bir kelimenin kaynaşmasının güzel bir örneğidir.",
+    "summary": "Yani Osmanlıcada kahvaltı, yazıda hâlâ iki parçası seçilebilen bir 'kahve altı'dır."
+  },
+  {
+    "id": "tr-cuzdan",
+    "word": "cüzdan",
+    "lang": "tr",
+    "concept": "cuzdan",
+    "pos": "isim",
+    "meaning": "Para ve kart taşınan küçük kılıf.",
+    "journey": [
+      {
+        "lang": "Arapça",
+        "form": "جُزْء (juzʾ)",
+        "note": "'Parça, bölüm' demekti; Kur'an'ın otuz bölümünden her biri."
+      },
+      {
+        "lang": "Farsça",
+        "form": "جزودان (juzvdān)",
+        "note": "'-dān' (kap) ekiyle 'cüz kesesi, cüz kabı' anlamına geldi."
+      },
+      {
+        "lang": "Osmanlı Türkçesi",
+        "form": "جزدان (cüzdan)",
+        "note": "Önce cüz taşınan kese, sonra para ve evrak kılıfı oldu."
+      },
+      {
+        "lang": "Türkçe",
+        "form": "cüzdan",
+        "note": "Bugünkü anlamıyla yerleşti."
+      }
+    ],
+    "origin": {
+      "form": "juzʾ + -dān",
+      "explanations": [
+        "Arapça 'juzʾ' (parça, cüz) kelimesine Farsça '-dān' (kap, koyacak yer) ekinin eklenmesiyle oluşur."
+      ]
+    },
+    "fact": "Aynı '-dān' eki 'şamdan' (mum koyacak yer) ve 'kalemdan' (kalem kutusu) kelimelerinde de vardır. 'Nüfus cüzdanı' ifadesi, kelimenin 'evrak kılıfı' anlamını yaşatır.",
+    "summary": "Yani cüzdan, kelimenin ilk anlamıyla 'cüz kesesi'dir."
+  },
+  {
+    "id": "en-wallet",
+    "word": "wallet",
+    "lang": "en",
+    "concept": "cuzdan",
+    "pos": "isim",
+    "meaning": "Para cüzdanı.",
+    "journey": [
+      {
+        "lang": "Orta İngilizce",
+        "form": "walet",
+        "note": "'Heybe, torba', yani yolcuların eşya ve yiyecek taşıdığı çanta demekti."
+      },
+      {
+        "lang": "İngilizce",
+        "form": "wallet",
+        "note": "Kâğıt paranın yaygınlaşmasıyla küçük, katlanır para kılıfı anlamına geldi."
+      }
+    ],
+    "origin": {
+      "form": "walet",
+      "explanations": [
+        "Orta İngilizcedeki 'walet' (heybe, torba) kelimesinden gelir.",
+        "Daha eski kökeni kesin değildir."
+      ]
+    },
+    "fact": "Kelime önce omuza asılan büyükçe bir torbayı anlatırdı. Bugün ise cebe sığan küçük bir kılıf anlamına gelir; dijital ödeme uygulamalarına da 'wallet' denmesi kelimenin yeni bir kayması sayılabilir.",
+    "summary": "Yani wallet, bir 'yolcu heybesi'nin cebe sığacak kadar küçülmesidir."
+  },
+  {
+    "id": "de-portemonnaie",
+    "word": "Portemonnaie",
+    "lang": "de",
+    "concept": "cuzdan",
+    "pos": "isim",
+    "meaning": "Para cüzdanı, para kesesi.",
+    "journey": [
+      {
+        "lang": "Latince",
+        "form": "moneta",
+        "note": "Roma'da para basılan yerin ve paranın adı."
+      },
+      {
+        "lang": "Fransızca",
+        "form": "monnaie",
+        "note": "'Bozuk para, madeni para' demektir."
+      },
+      {
+        "lang": "Fransızca",
+        "form": "porte-monnaie",
+        "note": "'Porter' (taşımak) ve 'monnaie' (para) birleşerek 'para taşıyan' anlamına geldi."
+      },
+      {
+        "lang": "Almanca",
+        "form": "Portemonnaie",
+        "note": "Fransızcadan alınarak 'para cüzdanı' anlamında yerleşti."
+      }
+    ],
+    "origin": {
+      "form": "porte-monnaie",
+      "explanations": [
+        "Fransızca 'porter' (taşımak) ve 'monnaie' (para) kelimelerinden oluşan 'porte-monnaie' bileşiğinden gelir.",
+        "'Monnaie', Latince 'moneta' kelimesine dayanır."
+      ]
+    },
+    "fact": "Roma'da paralar Juno Moneta tapınağının yanında basılırdı; tanrıçanın bu sıfatı zamanla paranın adı oldu. İngilizce 'money' ve Almanca 'Münze' (madeni para) da aynı kökten gelir.",
+    "summary": "Yani Portemonnaie, kelimenin tam anlamıyla 'para taşıyan'dır."
+  },
+  {
+    "id": "ota-kese",
+    "word": "كيسه",
+    "lang": "ota",
+    "concept": "cuzdan",
+    "reading": "kîse",
+    "pos": "isim",
+    "meaning": "Kese, para kesesi; eski bir para birimi.",
+    "journey": [
+      {
+        "lang": "Farsça",
+        "form": "کیسه (kīsa)",
+        "note": "'Kese, torba' demekti."
+      },
+      {
+        "lang": "Osmanlı Türkçesi",
+        "form": "كيسه (kîse)",
+        "note": "Para kesesi ve hesapta kullanılan bir para miktarının adı oldu."
+      }
+    ],
+    "origin": {
+      "form": "kīsa",
+      "explanations": [
+        "Farsça 'kīsa' (kese, torba) kelimesinden gelir."
+      ]
+    },
+    "fact": "Osmanlı mali hesaplarında 'kese' belirli bir para miktarını anlatırdı; büyük ödemeler 'kese kese' sayılırdı. 'Kesesinden ödemek' (kendi parasıyla ödemek) deyimi de bu kullanımdan kalmıştır.",
+    "summary": "Yani kîse, Osmanlıcada hem para taşınan torba hem de bir para ölçüsüydü."
   }
 ]
