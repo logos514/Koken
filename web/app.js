@@ -4,10 +4,10 @@ const VAPID_PUBLIC_KEY =
   'BIH16StucixBqmmmRr52e5qYovB_XZflVpIGhgvhXd5wNWglBcThipppHPjIGWMbDwDKHinnfU6dyBh4M_1gX3E';
 const SECRET_URL = 'https://github.com/logos514/Koken/settings/secrets/actions/new';
 
-const LABEL = { tr: 'Türkçe', en: 'İngilizce', de: 'Almanca' };
-const FLAG = { tr: '🇹🇷', en: '🇬🇧', de: '🇩🇪' };
+const LABEL = { tr: 'Türkçe', en: 'İngilizce', de: 'Almanca', ota: 'Osmanlıca' };
+const FLAG = { tr: '🇹🇷', en: '🇬🇧', de: '🇩🇪', ota: '📜' };
 
-const LANGS = ['tr', 'en', 'de'];
+const LANGS = ['tr', 'en', 'de', 'ota'];
 const state = { words: new Map(), schedule: {}, tab: 'today', openKey: null, lang: 'tr', loaded: false, error: false };
 const $view = document.getElementById('view');
 const $back = document.getElementById('back');
@@ -72,12 +72,20 @@ async function load() {
 
 const COUNT = ['', 'Bir', 'İki', 'Üç', 'Dört', 'Beş'];
 
+/** Osmanlıca kelimeler Arap harfleriyle, sağdan sola ve okunuşuyla gösterilir */
+function wordTitle(w) {
+  if (w.lang !== 'ota') return `<h2 class="word">${esc(w.word)}</h2>`;
+  return `<h2 class="word ar" dir="rtl" lang="ota">${esc(w.word)}</h2>${
+    w.reading ? `<p class="reading">${esc(w.reading)}</p>` : ''
+  }`;
+}
+
 function heroHTML(w, key, showDate = true) {
   return `
     ${showDate ? `<p class="date">${esc(formatDate(key))}</p>` : ''}
     <article class="hero" style="--h:var(--${w.lang}-hero)">
       <span class="chip">${FLAG[w.lang]}&nbsp; ${LABEL[w.lang]}${w.pos ? ` · ${esc(w.pos)}` : ''}</span>
-      <h2 class="word">${esc(w.word)}</h2>
+      ${wordTitle(w)}
       <p class="meaning">${esc(w.meaning)}</p>
     </article>`;
 }
@@ -141,7 +149,7 @@ function renderToday() {
   const w = list.find((x) => x.lang === state.lang) || list[0];
   const switcher =
     list.length > 1
-      ? `<div class="langs" role="tablist">${list
+      ? `<div class="langs" role="tablist" style="--n:${list.length}">${list
           .map(
             (x) =>
               `<button class="lang${x === w ? ' on' : ''}" role="tab" aria-selected="${x === w}" data-lang="${x.lang}" style="--c:var(--${x.lang})">${FLAG[x.lang]}<span>${LABEL[x.lang]}</span></button>`,
@@ -164,7 +172,9 @@ function renderArchive() {
       .map(([k, w]) => {
         return `<button class="row" data-open="${k}" data-lang="${w.lang}" style="--c:var(--${w.lang})">
           <span class="badge" aria-hidden="true">${FLAG[w.lang]}</span>
-          <span class="txt"><span class="w">${esc(w.word)}</span>
+          <span class="txt"><span class="w"${w.lang === 'ota' ? ' dir="rtl" lang="ota"' : ''}>${esc(w.word)}</span>${
+            w.reading ? ` <span class="r">${esc(w.reading)}</span>` : ''
+          }
           <span class="m">${LABEL[w.lang]} · ${esc(formatDate(k))}</span></span>
           <span class="chev">›</span></button>`;
       })
@@ -202,7 +212,7 @@ function subscriptionBox(sub) {
 async function renderSettings() {
   $back.hidden = true;
   let body = `<h2 class="title">Bildirimler</h2>
-    <p class="sub">Her sabah 09:05 civarında günün üç kelimesi (Türkçe, İngilizce, Almanca) tek bildirimle telefonuna gelir.</p>`;
+    <p class="sub">Her sabah 09:05 civarında günün kelimesi dört dilde (Türkçe, İngilizce, Almanca, Osmanlıca) tek bildirimle telefonuna gelir.</p>`;
 
   if (isIOS && !isStandalone) {
     return (

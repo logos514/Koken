@@ -4,7 +4,7 @@ import { loadCachedWords, saveCachedWords } from './storage';
 /** Kelime listesinin güncel hâli; depoya her yeni kelime eklendiğinde burası değişir. */
 export const WORDS_URL = 'https://raw.githubusercontent.com/logos514/koken/main/data/words.json';
 
-const LANGS: Lang[] = ['tr', 'en', 'de'];
+const LANGS: Lang[] = ['tr', 'en', 'de', 'ota'];
 
 function isWord(x: unknown): x is Word {
   const w = x as Word;

@@ -44,9 +44,13 @@ function contentFor(list: Word[]) {
       body: `${LANG_LABEL[w.lang]} · ${w.meaning} Kökenini öğrenmek için dokun.`,
     };
   }
+  const concept = list.every((w) => w.concept && w.concept === list[0].concept);
+  const head = concept ? list.find((w) => w.lang === 'tr') ?? list[0] : null;
   return {
-    title: 'Günün kelimeleri',
-    body: `${list.map((w) => `${LANG_FLAG[w.lang]} ${w.word}`).join('  ·  ')}\nKökenlerini öğrenmek için dokun.`,
+    title: head ? `Günün kelimesi: ${head.word}` : 'Günün kelimeleri',
+    body:
+      `${list.map((w) => `${LANG_FLAG[w.lang]} ${w.word}`).join('  ·  ')}\n` +
+      (head ? 'Dört dilde kökenlerini öğrenmek için dokun.' : 'Kökenlerini öğrenmek için dokun.'),
   };
 }
 

@@ -29,7 +29,13 @@ export function WordView({ word, dateKey }: { word: Word; dateKey: string }) {
             {word.pos ? ` · ${word.pos}` : ''}
           </Text>
         </View>
-        <Text style={[styles.word, { color: t.text }]}>{word.word}</Text>
+        <Text
+          style={[styles.word, { color: t.text }, word.lang === 'ota' && styles.wordRtl]}
+          accessibilityLanguage={word.lang === 'ota' ? 'ota' : undefined}
+        >
+          {word.word}
+        </Text>
+        {word.reading ? <Text style={[styles.reading, { color: t.muted }]}>{word.reading}</Text> : null}
         <Text style={[styles.meaning, { color: t.muted }]}>{word.meaning}</Text>
       </View>
 
@@ -83,6 +89,8 @@ const styles = StyleSheet.create({
   chipText: { fontSize: 13, fontWeight: '600' },
   word: { fontFamily: serif, fontSize: 44, fontWeight: '700', marginBottom: 8 },
   meaning: { fontSize: 16, lineHeight: 23 },
+  wordRtl: { writingDirection: 'rtl', textAlign: 'left', lineHeight: 64 },
+  reading: { fontSize: 18, fontStyle: 'italic', marginTop: -4, marginBottom: 8 },
   section: { fontSize: 12, fontWeight: '700', letterSpacing: 1.4, marginBottom: 12 },
   path: { marginBottom: 28 },
   stepRow: { flexDirection: 'row', minHeight: 36 },

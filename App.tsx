@@ -228,7 +228,10 @@ function ArchiveList({
         >
           <View style={[styles.rowBar, { backgroundColor: LANG_COLOR[word.lang] }]} />
           <View style={{ flex: 1 }}>
-            <Text style={[styles.rowWord, { color: t.text }]}>{word.word}</Text>
+            <Text style={[styles.rowWord, { color: t.text }]}>
+              {word.word}
+              {word.reading ? <Text style={[styles.rowReading, { color: t.muted }]}>  {word.reading}</Text> : null}
+            </Text>
             <Text style={[styles.rowMeta, { color: t.muted }]}>
               {LANG_FLAG[word.lang]} {LANG_LABEL[word.lang]} · {formatDate(key)}
             </Text>
@@ -308,8 +311,9 @@ function SettingsView({
       )}
 
       <Text style={[styles.note, { color: t.muted }]}>
-        Her gün bir Türkçe, bir İngilizce ve bir Almanca kelime seçilir. Bir dildeki tüm kelimeler
-        bitmeden o dilde hiçbiri tekrar etmez. Kelime havuzu her hafta büyür ve uygulama yeni kelimeleri kendisi
+        Her gün bir kavram seçilir ve Türkçe, İngilizce, Almanca ve Osmanlıca kelimeleriyle birlikte
+        gösterilir. Yeni kavram kalmazsa eski kelimelerden her dilden bir tane gelir. Kelime havuzu her
+        hafta büyür ve uygulama yeni kelimeleri kendisi
         indirir (şu an {wordCount} kelime). Uygulamayı açtıkça önümüzdeki 60 günün bildirimleri
         yenilenir.
       </Text>
@@ -384,6 +388,7 @@ const styles = StyleSheet.create({
   },
   rowBar: { width: 4, alignSelf: 'stretch', borderRadius: 2 },
   rowWord: { fontFamily: serif, fontSize: 20, fontWeight: '700' },
+  rowReading: { fontSize: 15, fontWeight: '400', fontStyle: 'italic' },
   rowMeta: { fontSize: 13, marginTop: 2, textTransform: 'capitalize' },
   box: { borderWidth: 1, borderRadius: 16, padding: 18, marginTop: 14, marginBottom: 16 },
   between: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },

@@ -6,7 +6,9 @@ import type { Lang, Word } from '../data/words';
  */
 export type Plan = Record<string, string[]>;
 
-export const LANGS: Lang[] = ['tr', 'en', 'de'];
+export const LANGS: Lang[] = ['tr', 'en', 'de', 'ota'];
+/** Kavramsız eski kelimelerin dilleri */
+const OLD_LANGS: Lang[] = ['tr', 'en', 'de'];
 
 /** Eski sürümde her güne tek id (metin) yazılıyordu */
 export function idsOf(v: string | string[] | undefined): string[] {
@@ -39,12 +41,12 @@ function shuffle<T>(arr: T[]): T[] {
 }
 
 /**
- * Bugün ve önümüzdeki `daysAhead` gün için kelime planı yapar; her güne her dilden bir kelime.
- * - Bugün ve öncesi değişmez (bugünün kelimeleri zaten görülmüş/bildirilmiş olabilir);
- *   yalnızca bugün eksik kalan dil tamamlanır.
- * - Yarından itibaren, her dilde henüz hiç gösterilmemiş kelimeler rastgele sırayla dağıtılır.
- *   Böylece depoya yeni kelime eklendiğinde hemen ertesi günlere karışır.
- * - Bir dilde gösterilmemiş kelime kalmazsa, o dilde son günlerde gösterilmeyenlerden yeni bir tur başlar.
+ * Bugün ve önümüzdeki `daysAhead` gün için kelime planı yapar.
+ * - Bugün ve öncesi değişmez (bugünün kelimeleri zaten görülmüş/bildirilmiş olabilir).
+ * - Her güne önce henüz gösterilmemiş bir kavram verilir: aynı kavramın Türkçe, İngilizce,
+ *   Almanca ve Osmanlıca kelimeleri birlikte gelir.
+ * - Kavram kalmazsa yedek olarak kavramsız eski kelimelerden her dilden bir tane seçilir;
+ *   bir dilde gösterilmemiş kelime kalmazsa o dilde son gösterilmeyenlerden yeni bir tur başlar.
  */
 export function buildPlan(words: Word[], prev: Record<string, string | string[]>, today: Date, daysAhead: number): Plan {
   const todayKey = dateKey(today);
@@ -60,17 +62,27 @@ export function buildPlan(words: Word[], prev: Record<string, string | string[]>
   const shownOrdered = Object.keys(plan)
     .sort()
     .flatMap((k) => plan[k]);
+  const shown = new Set(shownOrdered);
+
+  const groups = new Map<string, string[]>();
+  for (const w of words) {
+    if (!w.concept) continue;
+    if (!groups.has(w.concept)) groups.set(w.concept, []);
+    groups.get(w.concept)!.push(w.id);
+  }
+  const freshGroups = shuffle([...groups.values()].filter((ids) => !ids.some((id) => shown.has(id))));
 
   const pickers = Object.fromEntries(
-    LANGS.map((lang) => {
-      const all = words.filter((w) => w.lang === lang).map((w) => w.id);
-      const recent = shownOrdered.filter((id) => byId.get(id)?.lang === lang);
-      const shown = new Set(recent);
-      let pool = shuffle(all.filter((id) => !shown.has(id)));
+    OLD_LANGS.map((lang) => {
+      const all = words.filter((w) => w.lang === lang && !w.concept).map((w) => w.id);
+      const recent = shownOrdered.filter((id) => byId.get(id)?.lang === lang && !byId.get(id)?.concept);
+      const seen = new Set(recent);
+      let pool = shuffle(all.filter((id) => !seen.has(id)));
       const next = (): string | undefined => {
         if (pool.length === 0) {
           // Yeni tur: en son gösterilen kelimeleri hemen tekrar etme
-          const avoid = new Set(recent.slice(-Math.min(30, Math.floor(all.length / 2))));
+          const n = Math.min(30, Math.floor(all.length / 2));
+          const avoid = new Set(n ? recent.slice(-n) : []);
           pool = shuffle(all.filter((id) => !avoid.has(id)));
         }
         const id = pool.pop();
@@ -79,21 +91,20 @@ export function buildPlan(words: Word[], prev: Record<string, string | string[]>
       };
       return [lang, next];
     }),
-  ) as Record<Lang, () => string | undefined>;
+  ) as Record<string, () => string | undefined>;
+
+  const rank = (id: string) => {
+    const lang = byId.get(id)?.lang;
+    return lang ? LANGS.indexOf(lang) : LANGS.length;
+  };
 
   for (let i = 0; i <= daysAhead; i++) {
     const key = dateKey(addDays(today, i));
-    const ids = i === 0 ? [...(plan[key] ?? [])] : [];
-    for (const lang of LANGS) {
-      if (ids.length >= LANGS.length) break;
-      if (ids.some((id) => byId.get(id)?.lang === lang)) continue;
-      const id = pickers[lang]();
-      if (id) ids.push(id);
-    }
-    const rank = (id: string) => {
-      const lang = byId.get(id)?.lang;
-      return lang ? LANGS.indexOf(lang) : LANGS.length;
-    };
+    if (i === 0 && (plan[key] ?? []).length > 0) continue;
+    let ids: string[];
+    const group = freshGroups.pop();
+    if (group) ids = [...group];
+    else ids = OLD_LANGS.map((l) => pickers[l]()).filter((id): id is string => !!id);
     plan[key] = ids.sort((a, b) => rank(a) - rank(b));
   }
   return plan;

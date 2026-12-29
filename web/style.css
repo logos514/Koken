@@ -12,11 +12,13 @@
   --tr: #F43F5E;
   --en: #2F7BF6;
   --de: #F59E0B;
+  --ota: #0D9488;
   --ok: #16A34A;
   /* Kelime kartı renkleri: iki temada da aynı, beyaz yazıya yeterli kontrast */
   --tr-hero: #E11D48;
   --en-hero: #2563EB;
   --de-hero: #D97706;
+  --ota-hero: #0F766E;
   --hero-accent: #6D4AFF;
   --shadow: 0 1px 2px rgba(20, 16, 50, .04), 0 8px 24px rgba(20, 16, 50, .06);
   --font: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', Roboto, sans-serif;
@@ -37,6 +39,7 @@
     --tr: #FB7185;
     --en: #60A5FA;
     --de: #FBBF24;
+    --ota: #2DD4BF;
     --ok: #4ADE80;
     --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 12px 32px rgba(0, 0, 0, .35);
     color-scheme: dark;
@@ -89,16 +92,21 @@ main { max-width: 640px; margin: 0 auto; padding: 8px 20px 24px; }
 
 /* Günün üç kelimesi arasında geçiş */
 .langs {
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px;
+  display: grid; grid-template-columns: repeat(var(--n, 3), 1fr); gap: 4px;
   background: var(--surface-2); border-radius: 16px; padding: 4px; margin: 0 0 14px;
 }
 .lang {
-  display: flex; align-items: center; justify-content: center; gap: 6px; min-width: 0;
-  border-radius: 12px; padding: 9px 6px; font-size: 14px; font-weight: 600; color: var(--muted);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-width: 0;
+  border-radius: 12px; padding: 7px 4px; font-size: 12.5px; font-weight: 600; color: var(--muted); line-height: 1.2;
   transition: background .15s ease, color .15s ease;
 }
-.lang span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lang span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .lang.on { background: var(--surface); color: var(--c); box-shadow: var(--shadow); }
+
+/* Osmanlıca: Arap harfleri ve okunuş */
+.ar { font-family: 'Noto Naskh Arabic', 'Geeza Pro', 'Amiri', 'Times New Roman', serif; line-height: 1.5; }
+.hero .reading { margin: -4px 0 10px; font-size: 18px; font-style: italic; opacity: .9; }
+.row .r { font-size: 14px; font-style: italic; color: var(--muted); }
 
 /* Kelime kartı */
 .hero {

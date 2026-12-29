@@ -7,8 +7,8 @@
 import { readFileSync } from 'node:fs';
 import webpush from 'web-push';
 
-const LABEL = { tr: 'Türkçe', en: 'İngilizce', de: 'Almanca' };
-const FLAG = { tr: '🇹🇷', en: '🇬🇧', de: '🇩🇪' };
+const LABEL = { tr: 'Türkçe', en: 'İngilizce', de: 'Almanca', ota: 'Osmanlıca' };
+const FLAG = { tr: '🇹🇷', en: '🇬🇧', de: '🇩🇪', ota: '📜' };
 
 const data = new URL('../../data/', import.meta.url);
 const words = JSON.parse(readFileSync(new URL('words.json', data), 'utf8'));
@@ -39,6 +39,8 @@ webpush.setVapidDetails('https://logos514.github.io/Koken/', publicKey, VAPID_PR
 let subs = JSON.parse(PUSH_SUBSCRIPTION);
 if (!Array.isArray(subs)) subs = [subs];
 
+const concept = today.length > 1 && today.every((w) => w.concept && w.concept === today[0].concept);
+const head = concept ? today.find((w) => w.lang === 'tr') ?? today[0] : null;
 const payload = JSON.stringify(
   today.length === 1
     ? {
@@ -47,8 +49,10 @@ const payload = JSON.stringify(
         date: key,
       }
     : {
-        title: 'Günün kelimeleri',
-        body: today.map((w) => `${FLAG[w.lang]} ${w.word}`).join('  ·  ') + '\nKökenlerini öğrenmek için dokun.',
+        title: head ? `Günün kelimesi: ${head.word}` : 'Günün kelimeleri',
+        body:
+          today.map((w) => `${FLAG[w.lang]} ${w.word}`).join('  ·  ') +
+          (head ? '\nDört dilde kökenlerini öğrenmek için dokun.' : '\nKökenlerini öğrenmek için dokun.'),
         date: key,
       },
 );

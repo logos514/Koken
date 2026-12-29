@@ -31,6 +31,7 @@ export const LANG_COLOR: Record<Lang, string> = {
   tr: '#C8423A',
   en: '#3B5BA9',
   de: '#C9971C',
+  ota: '#0F766E',
 };
 
 export const serif = Platform.select({ ios: 'Georgia', android: 'serif', default: 'Georgia, serif' });

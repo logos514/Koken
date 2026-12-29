@@ -1,6 +1,6 @@
-# Köken — Günün Kelimeleri
+# Köken — Günün Kelimesi
 
-Her gün **bir Türkçe 🇹🇷, bir İngilizce 🇬🇧 ve bir Almanca 🇩🇪** kelimenin etimolojik kökenini anlatan mobil uygulama (Expo / React Native). Her gün üç kelime için tek bildirim gelir.
+Her gün **bir kavramın Türkçe 🇹🇷, İngilizce 🇬🇧, Almanca 🇩🇪 ve Osmanlıca 📜** kelimelerinin etimolojik kökenini anlatan mobil uygulama (Expo / React Native). Örneğin kalem / pen / Stift / قلم. Her gün tek bildirim gelir. Gösterilmemiş kavram kalmazsa yedek olarak eski (kavramsız) kelimelerden her dilden bir tane gelir.
 
 ## Çalıştırma
 
@@ -17,7 +17,7 @@ npx expo start          # QR kodu Expo Go ile okut
 Adres: https://logos514.github.io/Koken/
 
 - `web/`: bağımlılıksız PWA (ana ekrana eklenebilir, çevrimdışı çalışır).
-- `.github/workflows/daily.yml`: her gün 09:05'te (Türkiye) `scripts/daily.mjs` ile günün üç kelimesini (her dilden bir tane) seçip `data/schedule.json`'a id dizisi olarak yazar (eski günlerde tek id bulunabilir), ardından `scripts/push/send.mjs` ile Web Push bildirimi gönderir. Gelecek günler önceden seçilmez.
+- `.github/workflows/daily.yml`: her gün 09:05'te (Türkiye) `scripts/daily.mjs` ile günün kavramını (dört dildeki kelimeleri) seçip `data/schedule.json`'a id dizisi olarak yazar (eski günlerde tek id ya da üç id bulunabilir), ardından `scripts/push/send.mjs` ile Web Push bildirimi gönderir. Gelecek günler önceden seçilmez.
 - `.github/workflows/pages.yml`: `web/` klasörünü GitHub Pages'e yayınlar.
 
 **Bir kerelik kurulum (GitHub ayarları):**
@@ -48,7 +48,9 @@ Derleme bulutta yapılır (10-20 dk); bitince verilen bağlantıyı/QR kodu tele
 
 ## Yeni kelime eklemek
 
-`data/words.json` dosyasına yeni bir nesne ekle ve doğrula. `pos` şunlardan biridir: isim, fiil, sıfat, zarf, ünlem. Uygulama bir kelimeyi şu sırayla gösterir:
+`data/words.json` dosyasına yeni bir nesne ekle ve doğrula.
+
+**Kavramlar:** Yeni kelimeler kavram kavram eklenir. Bir kavram dört kayıttan oluşur: Türkçe (`tr`), İngilizce (`en`), Almanca (`de`) ve Osmanlıca (`ota`). Dördü de aynı `concept` değerini taşır (küçük harf, rakam ve tire içeren ASCII; ör. `"kalem"`). Her kavramda her dilden tam olarak bir kayıt olmalıdır. Osmanlıca kayıtta `word` Arap harfleriyle yazılır (ör. `"قلم"`) ve `reading` alanı Latin harfleriyle okunuşu verir (ör. `"kalem"`). `concept` alanı olmayan eski kayıtlar yedek olarak kullanılır. `pos` şunlardan biridir: isim, fiil, sıfat, zarf, ünlem. Uygulama bir kelimeyi şu sırayla gösterir:
 
 1. **Kelimenin yolculuğu** (`journey`): her adımda dil, o dildeki biçim (varsa özgün yazımıyla) ve kısa açıklama.
 2. **Peki … kelimesi nereden geliyor?** (`origin`): kökün biçimi ve etimolojik açıklamalar. `lead` verilmezse açıklama sayısına göre "İki temel etimolojik açıklama var:" gibi bir giriş cümlesi kendiliğinden yazılır.
@@ -60,6 +62,7 @@ Derleme bulutta yapılır (10-20 dk); bitince verilen bağlantıyı/QR kodu tele
   "id": "tr-kahve",
   "word": "kahve",
   "lang": "tr",
+  "concept": "kahve",
   "pos": "isim",
   "meaning": "Kahve ağacının çekirdeklerinden yapılan içecek.",
   "journey": [
