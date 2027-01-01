@@ -123,5 +123,11 @@
     "en-pen",
     "de-stift",
     "ota-kalem"
+  ],
+  "2027-01-01": [
+    "tr-hastane",
+    "en-hospital",
+    "de-krankenhaus",
+    "ota-darussifa"
   ]
 }
